@@ -3,28 +3,35 @@
     {
       "channelName": "이동형TV",
       "title": "[청정구역] 11/30 생방송",
-      "viewers": 16103,
+      "viewers": 15228,
       "thumbnail": "https://i.ytimg.com/vi/AlP3PRYRWms/maxresdefault.jpg?v=6b0d515a",
       "liveUrl": "https://www.youtube.com/watch?v=AlP3PRYRWms"
     },
     {
       "channelName": "박시영TV",
       "title": "[내부자들] 민주당 폭풍전야 (징계·집회·지지율) / 김민석 사퇴 시나리오 & 유시민 등판 (ft. 박규환, 이혜연)",
-      "viewers": 14348,
+      "viewers": 14758,
       "thumbnail": "https://i.ytimg.com/vi/qEvCJtNmsdw/maxresdefault.jpg?v=6b0d46e1",
       "liveUrl": "https://www.youtube.com/watch?v=qEvCJtNmsdw"
     },
     {
       "channelName": "김어준의 겸손은힘들다 뉴스공장",
       "title": "[주기자라이브] l 민심을 무시하고 반란을 준비하는 법관들? (김예니/박지원) l 2026년 11월 30일 (월)",
-      "viewers": 3671,
+      "viewers": 3527,
       "thumbnail": "https://i.ytimg.com/vi/n_DP3QP92MQ/maxresdefault.jpg?v=6b0d438a",
       "liveUrl": "https://www.youtube.com/watch?v=n_DP3QP92MQ"
     },
     {
+      "channelName": "신인규 박영식의 시방쇼",
+      "title": "최민희 중징계에 폭발한 친청계..? 당대표 사퇴 촉구 집회에 정청래는 \"똑같은 잣대라면 반분신은?\"",
+      "viewers": 882,
+      "thumbnail": "https://i.ytimg.com/vi/L3JdRX8Upts/maxresdefault.jpg?v=6b0d55d2",
+      "liveUrl": "https://www.youtube.com/watch?v=L3JdRX8Upts"
+    },
+    {
       "channelName": "고발뉴스TV",
       "title": "이재명 대통령 7시간 끝장 산행 통했다..이재명 대통령 탄핵 거론한 김어준 왜?..이상호의 뉴스비평 2026년 11월 30일 1,541회 [ft. 정민철, 정은혜, 허재현, 노승혜",
-      "viewers": 771,
+      "viewers": 791,
       "thumbnail": "https://i.ytimg.com/vi/svFsF2vPCjE/maxresdefault.jpg?v=6b0d4dab",
       "liveUrl": "https://www.youtube.com/watch?v=svFsF2vPCjE"
     }
@@ -33,59 +40,87 @@
     {
       "channelName": "BJ톨",
       "title": "장동혁 고공행진 결정적 이유! 한씨 자폭 가처분 무식한 친한계! 안철수 큰거 했다.(261130)",
-      "viewers": 2545,
+      "viewers": 2691,
       "thumbnail": "https://i.ytimg.com/vi/Hllfh63lNHQ/sddefault.jpg?v=6b0d02ce",
       "liveUrl": "https://www.youtube.com/watch?v=Hllfh63lNHQ"
     },
     {
       "channelName": "가로세로연구소",
       "title": "[충격분노] 소고기만 드려 죄송합니다",
-      "viewers": 2530,
+      "viewers": 2424,
       "thumbnail": "https://i.ytimg.com/vi/lZkeqM3sWlQ/maxresdefault.jpg?v=6b0d28bb",
       "liveUrl": "https://www.youtube.com/watch?v=lZkeqM3sWlQ"
     },
     {
       "channelName": "홍철기TV",
       "title": "(속보) 윤석열 무죄 석방! 법관 대표회의 86% 찬성! 사법 파동 발발! 이재명 재판 재개 확실!",
-      "viewers": 1200,
+      "viewers": 1189,
       "thumbnail": "https://i.ytimg.com/vi/3OneZzcniUs/maxresdefault.jpg?v=6b0d34ee",
       "liveUrl": "https://www.youtube.com/watch?v=3OneZzcniUs"
     },
     {
       "channelName": "전광훈TV02",
       "title": "[LIVE] 나라사랑 특별 기도회 - 2026.11.30.",
-      "viewers": 802,
+      "viewers": 878,
       "thumbnail": "https://i.ytimg.com/vi/NJevWtey_sU/maxresdefault.jpg?v=6b0d299f",
       "liveUrl": "https://www.youtube.com/watch?v=NJevWtey_sU"
     },
     {
+      "channelName": "손상대TV2",
+      "title": "전국법관회의 94명 \"조희대 탄핵 추진 반대\" 결의문 찬성ㅣ'李 성남FC' 7명 전원 유죄ㅣ친한계, 말 꼬이기 시작 '68년생 한동훈의 진실'ㅣ與, 또 현금살표 [오후LIVE]",
+      "viewers": 269,
+      "thumbnail": "https://i.ytimg.com/vi/7B3zhQAI8Zo/maxresdefault.jpg?v=6b0d4d75",
+      "liveUrl": "https://www.youtube.com/watch?v=7B3zhQAI8Zo"
+    },
+    {
+      "channelName": "송국건의 혼술",
+      "title": "★속보! “감옥 각오” 이임성 뽑혔다 ★법관회의 “109명 중 94명 찬성” 난리 났다! “李 재판” 구호도? ★李 “지지율 공포증” 실토 ★韓 당게 소송의 “비밀”",
+      "viewers": 255,
+      "thumbnail": "https://i.ytimg.com/vi/X7iycOnM4LU/maxresdefault.jpg?v=6b0d4c94",
+      "liveUrl": "https://www.youtube.com/watch?v=X7iycOnM4LU"
+    },
+    {
       "channelName": "망기토TV",
       "title": "[중앙지법 LIVE] 윤석열 대통령 재판 응원, 즉각 석방하라",
-      "viewers": 239,
+      "viewers": 212,
       "thumbnail": "https://i.ytimg.com/vi/y9jMR0Wfjdk/maxresdefault.jpg?v=6b0d0cff",
       "liveUrl": "https://www.youtube.com/watch?v=y9jMR0Wfjdk"
     },
     {
       "channelName": "서울미디어",
       "title": "🔴김혜인 앵커의 시사 분석!] 국민의힘 분탕 가두리 패거리 척결 서명운동! 법관회의, 결국 ‘조희대 탄핵‘ 입장 표명하기로!",
-      "viewers": 232,
+      "viewers": 208,
       "thumbnail": "https://i.ytimg.com/vi/cvRoUouyrBM/maxresdefault.jpg?v=6b0d3f69",
       "liveUrl": "https://www.youtube.com/watch?v=cvRoUouyrBM"
     },
     {
+      "channelName": "최국튜브",
+      "title": "[라이브] 근저당으로 15억 벌었으면  등산화나 사 신지...",
+      "viewers": 192,
+      "thumbnail": "https://i.ytimg.com/vi/yIa7_OH8DoQ/maxresdefault.jpg?v=6b0d4923",
+      "liveUrl": "https://www.youtube.com/watch?v=yIa7_OH8DoQ"
+    },
+    {
       "channelName": "위풍당당이진숙",
       "title": "🔴 [LIVE] 다수 독재를 이기는 법! 국민의힘 금천구 당협 당원교육",
-      "viewers": 67,
+      "viewers": 62,
       "thumbnail": "https://i.ytimg.com/vi/9uzn6a41vxc/maxresdefault.jpg?v=6b0d35cb",
       "liveUrl": "https://www.youtube.com/watch?v=9uzn6a41vxc"
     },
     {
+      "channelName": "전여옥TV",
+      "title": "여옥대첩985:장동혁,이런 대표는 처음이지?",
+      "viewers": 47,
+      "thumbnail": "https://i.ytimg.com/vi/DYjGUAvzktY/maxresdefault.jpg?v=6b0d4ec6",
+      "liveUrl": "https://www.youtube.com/watch?v=DYjGUAvzktY"
+    },
+    {
       "channelName": "[민경욱 TV]",
       "title": "[K-Revolution | 승리의 그 날까지] 전국 방방곡곡에서 이 노래가 울려퍼지길",
-      "viewers": 8,
+      "viewers": 11,
       "thumbnail": "https://i.ytimg.com/vi/T-94yamICVc/maxresdefault.jpg?v=6b0cff76",
       "liveUrl": "https://www.youtube.com/watch?v=T-94yamICVc"
     }
   ],
-  "updatedAt": "2026-11-30T10:55:40.522Z"
+  "updatedAt": "2026-11-30T11:00:56.292Z"
 }
