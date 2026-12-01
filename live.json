@@ -1,35 +1,49 @@
 {
   "left": [
     {
-      "channelName": "[공식] 새날",
-      "title": "[+ 유시민 정필승] 4:20 뉴스종합 (+ 이윤정 이덕춘) 5:00 유시민 작가 인터뷰 * 이 인터뷰가 언론의 제목장사의 도구로 사용되지 않기를 간절히 바랍니다!",
-      "viewers": 98037,
-      "thumbnail": "https://i.ytimg.com/vi/saqID66EBFI/maxresdefault.jpg?v=6b0e452c",
-      "liveUrl": "https://www.youtube.com/watch?v=saqID66EBFI"
+      "channelName": "박시영TV",
+      "title": "[LIVE] 태풍의 눈, 유시민 발언 심층분석 (ft.최강욱, 이지은, 이혜연)",
+      "viewers": 86,
+      "thumbnail": "https://i.ytimg.com/vi/8I6CCR8W6co/maxresdefault.jpg?v=6b0e963b",
+      "liveUrl": "https://www.youtube.com/watch?v=8I6CCR8W6co"
+    },
+    {
+      "channelName": "김어준의 겸손은힘들다 뉴스공장",
+      "title": "[주기자라이브] l 내란 때 공성전을 준비해도 무죄? (김예니/박주민) l 2026년 12월 1일 (화)",
+      "viewers": 38,
+      "thumbnail": "https://i.ytimg.com/vi/hvCUQ0UyXRI/maxresdefault.jpg?v=6b0e959b",
+      "liveUrl": "https://www.youtube.com/watch?v=hvCUQ0UyXRI"
+    },
+    {
+      "channelName": "이동형TV",
+      "title": "[이동형의 촉] 12/01 생방송",
+      "viewers": 1,
+      "thumbnail": "https://i.ytimg.com/vi/xIA4Cn0Q98Q/maxresdefault.jpg?v=6b0e96db",
+      "liveUrl": "https://www.youtube.com/watch?v=xIA4Cn0Q98Q"
     }
   ],
   "right": [
     {
-      "channelName": "펜앤마이크TV",
-      "title": "민심이 돌아섰다...역대 최저 지지율 | 한동훈 폭망...더 이상 증거 공개 안한다 | 감옥에서 백악관까지...나는 아버지의 동지였다 [이것이 뉴스다]",
-      "viewers": 7887,
-      "thumbnail": "https://i.ytimg.com/vi/OFGGuiocuCo/maxresdefault.jpg?v=6b0e8e20",
-      "liveUrl": "https://www.youtube.com/watch?v=OFGGuiocuCo"
-    },
-    {
       "channelName": "박민영TV",
       "title": "[박민영의 뉴스브리핑] 2026.12.1",
-      "viewers": 7051,
+      "viewers": 7769,
       "thumbnail": "https://i.ytimg.com/vi/uZvSpCd52mU/maxresdefault.jpg?v=6b0e91e2",
       "liveUrl": "https://www.youtube.com/watch?v=uZvSpCd52mU"
     },
     {
+      "channelName": "펜앤마이크TV",
+      "title": "민심이 돌아섰다...역대 최저 지지율 | 한동훈 폭망...더 이상 증거 공개 안한다 | 감옥에서 백악관까지...나는 아버지의 동지였다 [이것이 뉴스다]",
+      "viewers": 7498,
+      "thumbnail": "https://i.ytimg.com/vi/OFGGuiocuCo/maxresdefault.jpg?v=6b0e8e20",
+      "liveUrl": "https://www.youtube.com/watch?v=OFGGuiocuCo"
+    },
+    {
       "channelName": "김태우TV",
       "title": "한동훈 당게 수사상황 노출 파장",
-      "viewers": 112,
+      "viewers": 164,
       "thumbnail": "https://i.ytimg.com/vi/uplBVt6cNxY/maxresdefault.jpg?v=6b0e95b6",
       "liveUrl": "https://www.youtube.com/watch?v=uplBVt6cNxY"
     }
   ],
-  "updatedAt": "2026-12-01T09:50:41.575Z"
+  "updatedAt": "2026-12-01T09:55:40.041Z"
 }
