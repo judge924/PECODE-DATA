@@ -3,26 +3,40 @@
     {
       "channelName": "[팟빵] 최욱의 매불쇼",
       "title": "●12월 1일 화요일 [LIVE] - 뉴스(민동기,이광철,주진우,김필성,한창민,박근형,이택수,박규환,박지원),뻗을레오(김희교,김준형,알파고),세계사(썬킴)",
-      "viewers": 64126,
+      "viewers": 65603,
       "thumbnail": "https://i.ytimg.com/vi/M4EswfBytqI/maxresdefault.jpg?v=6b0e46bf",
       "liveUrl": "https://www.youtube.com/watch?v=M4EswfBytqI"
     },
     {
       "channelName": "김용민TV",
       "title": "[뉴잼스] LIVE🔴 당원정지 2년 최민희 \"징계 당일 정청래와 술 한잔! 김민석 더 큰 징계 받아야\" / 박홍근·서영교 법사위 정면충돌!  l 박영식·신인규·조상호",
-      "viewers": 10864,
+      "viewers": 11181,
       "thumbnail": "https://i.ytimg.com/vi/uJrYyblS34c/maxresdefault.jpg?v=6b0e3c96",
       "liveUrl": "https://www.youtube.com/watch?v=uJrYyblS34c"
     }
   ],
   "right": [
     {
+      "channelName": "전광훈TV02",
+      "title": "[현장 LIVE]  자유통일당 전광훈 고문 및 고영일 전 당대표 구속영장 청구 관련,  마포경찰서 앞 현장  - 2026.12.1.",
+      "viewers": 194,
+      "thumbnail": "https://i.ytimg.com/vi/e7yAYaeJ9f8/maxresdefault.jpg?v=2",
+      "liveUrl": "https://www.youtube.com/watch?v=e7yAYaeJ9f8"
+    },
+    {
       "channelName": "김사랑작가tv",
       "title": "국힘 굿즈와 전한길 창당#장동혁#주진우#김민수#김태규#이진숙#한동훈#임이자",
-      "viewers": 128,
+      "viewers": 129,
       "thumbnail": "https://i.ytimg.com/vi/AxJlTqHpLRc/maxresdefault.jpg?v=28",
       "liveUrl": "https://www.youtube.com/watch?v=AxJlTqHpLRc"
+    },
+    {
+      "channelName": "청년의소리TV",
+      "title": "[LIVE] 대전,문경 후기/이재명 재판재개로 사법독립 수호/계몽령 2주년/창당에 이어 역대급 망언까지.. 소통 라이브",
+      "viewers": 43,
+      "thumbnail": "https://i.ytimg.com/vi/9MYXw_-Mz00/maxresdefault.jpg?v=6b0e5f2a",
+      "liveUrl": "https://www.youtube.com/watch?v=9MYXw_-Mz00"
     }
   ],
-  "updatedAt": "2026-12-01T05:45:44.058Z"
+  "updatedAt": "2026-12-01T05:50:44.610Z"
 }
