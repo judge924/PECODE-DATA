@@ -3,30 +3,30 @@
     {
       "channelName": "고발뉴스TV",
       "title": "새날 유시민 패륜 발언 파문..한줌 집회 이후 팀김어준 멘붕..이상호의 뉴스비평 2026년 12월 1일 1,542회 [ft. 강수영, 강미정, 민웅기, 김지형]",
-      "viewers": 2330,
+      "viewers": 2338,
       "thumbnail": "https://i.ytimg.com/vi/vEbc3ei7nm4/maxresdefault.jpg?v=6b0e9dfd",
       "liveUrl": "https://www.youtube.com/watch?v=vEbc3ei7nm4"
     }
   ],
   "right": [
     {
+      "channelName": "학소",
+      "title": "집에 왔어요",
+      "viewers": 540,
+      "thumbnail": "https://i.ytimg.com/vi/K9dfSg0VooM/maxresdefault.jpg?v=d",
+      "liveUrl": "https://www.youtube.com/watch?v=K9dfSg0VooM"
+    },
+    {
       "channelName": "양꾼TV",
       "title": "[ 12월 01일 ] 충격, 내란몰이, 계엄사과문 한가발이 작성!?",
-      "viewers": 545,
+      "viewers": 538,
       "thumbnail": "https://i.ytimg.com/vi/RLpL7y8JkvY/maxresdefault.jpg?v=6b0edaef",
       "liveUrl": "https://www.youtube.com/watch?v=RLpL7y8JkvY"
     },
     {
-      "channelName": "학소",
-      "title": "집에 왔어요",
-      "viewers": 512,
-      "thumbnail": "https://i.ytimg.com/vi/K9dfSg0VooM/maxresdefault.jpg?v=b",
-      "liveUrl": "https://www.youtube.com/watch?v=K9dfSg0VooM"
-    },
-    {
       "channelName": "김태우TV",
       "title": "분위기 정말 바뀌었다, 전광훈 목사 영장기각!",
-      "viewers": 99,
+      "viewers": 107,
       "thumbnail": "https://i.ytimg.com/vi/u39N3kzQfNE/maxresdefault.jpg?v=6b0ee0cd",
       "liveUrl": "https://www.youtube.com/watch?v=u39N3kzQfNE"
     },
@@ -38,5 +38,5 @@
       "liveUrl": "https://www.youtube.com/watch?v=zG2GcuzJbwc"
     }
   ],
-  "updatedAt": "2026-12-01T15:30:54.296Z"
+  "updatedAt": "2026-12-01T15:35:38.158Z"
 }
