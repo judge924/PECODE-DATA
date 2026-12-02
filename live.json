@@ -1,37 +1,30 @@
 {
   "left": [
     {
-      "channelName": "박시영TV",
-      "title": "[LIVE] 대한민국은 유시민 보유국이다 (ft. 민동기, 장인수, 이혜연)",
-      "viewers": 20947,
-      "thumbnail": "https://i.ytimg.com/vi/iucLOXUvcy8/maxresdefault.jpg?v=6b0fe720",
-      "liveUrl": "https://www.youtube.com/watch?v=iucLOXUvcy8"
-    },
-    {
       "channelName": "이동형TV",
       "title": "[이이제이] 12/02 생방송",
-      "viewers": 18984,
+      "viewers": 18022,
       "thumbnail": "https://i.ytimg.com/vi/-caJJcQ0hpM/maxresdefault.jpg?v=6b0ff437",
       "liveUrl": "https://www.youtube.com/watch?v=-caJJcQ0hpM"
     },
     {
-      "channelName": "신인규 박영식의 시방쇼",
-      "title": "이재명 대통령, SNS에 \"권력얻거나 잃을때 광인행태 보이는 사람들 안타까워\"",
-      "viewers": 1843,
-      "thumbnail": "https://i.ytimg.com/vi/V9OGV3u1akY/maxresdefault.jpg?v=6b0ff8ba",
-      "liveUrl": "https://www.youtube.com/watch?v=V9OGV3u1akY"
-    },
-    {
       "channelName": "시사타파TV",
       "title": "전당대회 김민석 '충성맹세' 거부한 이세미 성남시의원 징계청원 논란",
-      "viewers": 1723,
+      "viewers": 3016,
       "thumbnail": "https://i.ytimg.com/vi/QaVk06FY8Es/maxresdefault.jpg?v=6b0fecb3",
       "liveUrl": "https://www.youtube.com/watch?v=QaVk06FY8Es"
     },
     {
+      "channelName": "신인규 박영식의 시방쇼",
+      "title": "이재명 대통령, SNS에 \"권력얻거나 잃을때 광인행태 보이는 사람들 안타까워\"",
+      "viewers": 2399,
+      "thumbnail": "https://i.ytimg.com/vi/V9OGV3u1akY/maxresdefault.jpg?v=6b0ff8ba",
+      "liveUrl": "https://www.youtube.com/watch?v=V9OGV3u1akY"
+    },
+    {
       "channelName": "고발뉴스TV",
       "title": "이재명 대통령 개혁 드디어 날개 달았다..유시민 극언에 최민희 파국..이상호의 뉴스비평 2026년 12월 2일 1,543회 [ft. 조계원, 강미정, 허재현, 노승혜]",
-      "viewers": 1309,
+      "viewers": 1391,
       "thumbnail": "https://i.ytimg.com/vi/XFOzO_ImctU/maxresdefault.jpg?v=6b0ff0cf",
       "liveUrl": "https://www.youtube.com/watch?v=XFOzO_ImctU"
     }
@@ -40,66 +33,66 @@
     {
       "channelName": "박민영TV",
       "title": "[박민영의 뉴스브리핑] 2026.12.2",
-      "viewers": 5575,
+      "viewers": 5292,
       "thumbnail": "https://i.ytimg.com/vi/gmwnGkFPnpk/maxresdefault.jpg?v=6b0fe151",
       "liveUrl": "https://www.youtube.com/watch?v=gmwnGkFPnpk"
     },
     {
       "channelName": "손상대TV2",
       "title": "정진석 법정 폭로 '계엄 직후 한동훈의 충격 행보'ㅣ한덕수 판결문, 한동훈 탄핵 찬성 이유ㅣ기자회견 없는 한동훈 가처분ㅣ이재명vs유시민, 호남 지지율 50% 붕괴 [오후LIVE]",
-      "viewers": 3615,
+      "viewers": 4550,
       "thumbnail": "https://i.ytimg.com/vi/IK66Srayss4/maxresdefault.jpg?v=6b0ff399",
       "liveUrl": "https://www.youtube.com/watch?v=IK66Srayss4"
     },
     {
-      "channelName": "BJ톨",
-      "title": "장동혁 연임 초강력 무기 확보! 배신의 정치 똘똘말아 북송! 유시민 천기누설 발칵.(261202)",
-      "viewers": 2109,
-      "thumbnail": "https://i.ytimg.com/vi/FeQioAW9SgA/sddefault.jpg?v=6b0fcfcd",
-      "liveUrl": "https://www.youtube.com/watch?v=FeQioAW9SgA"
-    },
-    {
       "channelName": "송국건의 혼술",
       "title": "★“뒤주에 숨어든 쥐새끼 한 마리!” ★유시민 vs 이재명 “광인 전쟁” ★李 재판 멈춘 판사 12인 누구? ★李 “TK도 안고 가야” 버리려다?",
-      "viewers": 2082,
+      "viewers": 2672,
       "thumbnail": "https://i.ytimg.com/vi/z7Oz4mYmUFU/maxresdefault.jpg?v=6b0ff0c0",
       "liveUrl": "https://www.youtube.com/watch?v=z7Oz4mYmUFU"
     },
     {
+      "channelName": "BJ톨",
+      "title": "장동혁 연임 초강력 무기 확보! 배신의 정치 똘똘말아 북송! 유시민 천기누설 발칵.(261202)",
+      "viewers": 2038,
+      "thumbnail": "https://i.ytimg.com/vi/FeQioAW9SgA/sddefault.jpg?v=6b0fcfcd",
+      "liveUrl": "https://www.youtube.com/watch?v=FeQioAW9SgA"
+    },
+    {
       "channelName": "전광훈TV02",
       "title": "[LIVE] 나라사랑 수요 저녁 예배 (성막(대제사장 옷)) - 정시대 목사 2026.12.1.",
-      "viewers": 894,
+      "viewers": 897,
       "thumbnail": "https://i.ytimg.com/vi/dGhAYpCwITg/maxresdefault.jpg?v=6b0ff482",
       "liveUrl": "https://www.youtube.com/watch?v=dGhAYpCwITg"
     },
     {
       "channelName": "펜앤마이크TV",
       "title": "[현장 생중계] 헌정사상 초유의 대법원장 탄핵 사태",
-      "viewers": 697,
+      "viewers": 795,
       "thumbnail": "https://i.ytimg.com/vi/RBUNivKB53E/maxresdefault.jpg?v=6b0f964c",
       "liveUrl": "https://www.youtube.com/watch?v=RBUNivKB53E"
     },
     {
-      "channelName": "최국튜브",
-      "title": "[라이브] 유시민한테 겁나 긁힘ㅋ",
-      "viewers": 578,
-      "thumbnail": "https://i.ytimg.com/vi/Wcittj0wB2A/maxresdefault.jpg?v=6b0fec63",
-      "liveUrl": "https://www.youtube.com/watch?v=Wcittj0wB2A"
-    },
-    {
       "channelName": "전여옥TV",
       "title": "여옥대첩986:윤대통령 협박법 한모사!",
-      "viewers": 513,
+      "viewers": 786,
       "thumbnail": "https://i.ytimg.com/vi/LWF1imSJU_k/maxresdefault.jpg?v=6b0fee35",
       "liveUrl": "https://www.youtube.com/watch?v=LWF1imSJU_k"
     },
     {
+      "channelName": "최국튜브",
+      "title": "[라이브] 유시민한테 겁나 긁힘ㅋ",
+      "viewers": 763,
+      "thumbnail": "https://i.ytimg.com/vi/Wcittj0wB2A/maxresdefault.jpg?v=6b0fec63",
+      "liveUrl": "https://www.youtube.com/watch?v=Wcittj0wB2A"
+    },
+    {
       "channelName": "젊은시각",
       "title": "[🔴LIVE] 12월2일 8시 부천 신중동 보스 행진! 소수정예 빡신데 왔습니다!",
-      "viewers": 47,
+      "viewers": 66,
       "thumbnail": "https://i.ytimg.com/vi/tQRLaJI0LQM/maxresdefault.jpg?v=6b0fe21e",
       "liveUrl": "https://www.youtube.com/watch?v=tQRLaJI0LQM"
     }
   ],
-  "updatedAt": "2026-12-02T11:10:43.388Z"
+  "updatedAt": "2026-12-02T11:15:41.281Z"
 }
