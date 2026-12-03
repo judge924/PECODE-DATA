@@ -3,28 +3,28 @@
     {
       "channelName": "박시영TV",
       "title": "[LIVE] 내란 진압 못한 채 맞이한 2주기 / 시사타파 이종원 & 김민석 사퇴 (ft. 이종원, 김승현, 김대호)",
-      "viewers": 4373,
+      "viewers": 10008,
       "thumbnail": "https://i.ytimg.com/vi/XSY4luGxFSk/maxresdefault.jpg?v=6b113562",
       "liveUrl": "https://www.youtube.com/watch?v=XSY4luGxFSk"
     },
     {
       "channelName": "이동형TV",
       "title": "[이동형의 촉] 12/03 생방송",
-      "viewers": 3268,
+      "viewers": 6161,
       "thumbnail": "https://i.ytimg.com/vi/4NB6ugRONB4/maxresdefault.jpg?v=6b113c70",
       "liveUrl": "https://www.youtube.com/watch?v=4NB6ugRONB4"
     },
     {
       "channelName": "김어준의 겸손은힘들다 뉴스공장",
       "title": "[특집] 주기자라이브 l 내란 후 2년, 어쩌면 그들과 우리는 다른 멀티버스에 살고 있는게 아닐까? (한창민, 손솔, 김필성, 김은지, 김예니) l 2026년 12월 3일 (목)",
-      "viewers": 907,
+      "viewers": 1656,
       "thumbnail": "https://i.ytimg.com/vi/d0Z9yJDh01I/maxresdefault.jpg?v=6b113853",
       "liveUrl": "https://www.youtube.com/watch?v=d0Z9yJDh01I"
     },
     {
       "channelName": "뉴탐사 NewTamsa",
       "title": "【261203】[현장라이브] 12.3 국민주권의 날 기념식",
-      "viewers": 354,
+      "viewers": 587,
       "thumbnail": "https://i.ytimg.com/vi/3oX6NVZ-oXg/maxresdefault.jpg?v=6b10fc79",
       "liveUrl": "https://www.youtube.com/watch?v=3oX6NVZ-oXg"
     }
@@ -33,59 +33,66 @@
     {
       "channelName": "박민영TV",
       "title": "[박민영의 뉴스브리핑] 2026.12.3",
-      "viewers": 5906,
+      "viewers": 5966,
       "thumbnail": "https://i.ytimg.com/vi/hU9VK4R_YMM/maxresdefault.jpg?v=6b113684",
       "liveUrl": "https://www.youtube.com/watch?v=hU9VK4R_YMM"
     },
     {
+      "channelName": "가로세로연구소",
+      "title": "[경축방송] 김세의 석방",
+      "viewers": 4945,
+      "thumbnail": "https://i.ytimg.com/vi/dJpAnY7ZjFg/maxresdefault.jpg?v=5",
+      "liveUrl": "https://www.youtube.com/watch?v=dJpAnY7ZjFg"
+    },
+    {
       "channelName": "펜앤마이크TV",
       "title": "태권도 뺏겼다...UN, \"태권도는 북한 문화유산\" | 윤석열 옥중기도문,\"국민들이 깨닫게 하심에 감사\" | 중러와 등거리 외교 성공한 김정은, 왕따당한 이재명 [이것이 뉴스다]",
-      "viewers": 4390,
+      "viewers": 4389,
       "thumbnail": "https://i.ytimg.com/vi/OA3OhfuqVuY/maxresdefault.jpg?v=6b112466",
       "liveUrl": "https://www.youtube.com/watch?v=OA3OhfuqVuY"
     },
     {
-      "channelName": "가로세로연구소",
-      "title": "[경축방송] 김세의 석방",
-      "viewers": 4231,
-      "thumbnail": "https://i.ytimg.com/vi/dJpAnY7ZjFg/maxresdefault.jpg?v=4",
-      "liveUrl": "https://www.youtube.com/watch?v=dJpAnY7ZjFg"
+      "channelName": "BJ톨",
+      "title": "12.3 계엄 내란 아니다! 장동혁 판 뒤집을 모든 준비 끝났다! 윤상현, 한씨 처먹고 버렸나.(261203)",
+      "viewers": 800,
+      "thumbnail": "https://i.ytimg.com/vi/yjxNn0fyKmE/sddefault.jpg?v=6b1115c9",
+      "liveUrl": "https://www.youtube.com/watch?v=yjxNn0fyKmE"
     },
     {
       "channelName": "홍철기TV",
       "title": "이재명 관타나모! 대북송금 뇌물죄 재판 다시한다! 윤석열 기도문 공개!",
-      "viewers": 755,
+      "viewers": 748,
       "thumbnail": "https://i.ytimg.com/vi/3KhefCuoeQs/maxresdefault.jpg?v=6b111195",
       "liveUrl": "https://www.youtube.com/watch?v=3KhefCuoeQs"
     },
     {
       "channelName": "젊은시각",
       "title": "[🔴LIVE] 12.3 계몽령 2주년 윤어게인 행진ㅣ여의도 국회의사당으로!",
-      "viewers": 443,
+      "viewers": 419,
       "thumbnail": "https://i.ytimg.com/vi/41cXZ_--KUc/maxresdefault.jpg?v=6b11243d",
       "liveUrl": "https://www.youtube.com/watch?v=41cXZ_--KUc"
     },
     {
+      "channelName": "김사랑작가tv",
+      "title": "12월 3일 비상계엄 2주년 소통방송)윤석열#탄핵#내란 장동혁#주진우#이진숙#임이자#김태규#김민수#김장겸#국힘#장외집회#한동훈#조작징계#전한길#창당",
+      "viewers": 258,
+      "thumbnail": "https://i.ytimg.com/vi/ToFGEWqSDGU/maxresdefault.jpg?v=2",
+      "liveUrl": "https://www.youtube.com/watch?v=ToFGEWqSDGU"
+    },
+    {
       "channelName": "망기토TV",
       "title": "[국회 LIVE] 비상계엄 2주년, 윤석열 대통령이 옳았다",
-      "viewers": 199,
+      "viewers": 190,
       "thumbnail": "https://i.ytimg.com/vi/ecSSJwctIyk/maxresdefault.jpg?v=6b10efc7",
       "liveUrl": "https://www.youtube.com/watch?v=ecSSJwctIyk"
     },
     {
-      "channelName": "김사랑작가tv",
-      "title": "12월 3일 비상계엄 2주년 소통방송)윤석열#탄핵#내란 장동혁#주진우#이진숙#임이자#김태규#김민수#김장겸#국힘#장외집회#한동훈#조작징계#전한길#창당",
-      "viewers": 163,
-      "thumbnail": "https://i.ytimg.com/vi/ToFGEWqSDGU/maxresdefault.jpg?v=1",
-      "liveUrl": "https://www.youtube.com/watch?v=ToFGEWqSDGU"
-    },
-    {
-      "channelName": "BJ톨",
-      "title": "12.3 계엄 내란 아니다! 장동혁 판 뒤집을 모든 준비 끝났다! 윤상현, 한씨 처먹고 버렸나.(261203)",
-      "viewers": 88,
-      "thumbnail": "https://i.ytimg.com/vi/yjxNn0fyKmE/sddefault.jpg?v=6b1115c9",
-      "liveUrl": "https://www.youtube.com/watch?v=yjxNn0fyKmE"
+      "channelName": "서울미디어",
+      "title": "[🔴김혜인 앵커의 시사 분석!] 12.3 계몽절 장외투쟁 생생후기! 20대의 시선으로, 계몽절 하루 정리합니다!",
+      "viewers": 49,
+      "thumbnail": "https://i.ytimg.com/vi/76DqeLN9FDY/maxresdefault.jpg?v=6b10044d",
+      "liveUrl": "https://www.youtube.com/watch?v=76DqeLN9FDY"
     }
   ],
-  "updatedAt": "2026-12-03T10:00:55.855Z"
+  "updatedAt": "2026-12-03T10:05:37.358Z"
 }
