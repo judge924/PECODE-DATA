@@ -1,48 +1,63 @@
 {
-  "left": [],
+  "left": [
+    {
+      "channelName": "뉴탐사 NewTamsa",
+      "title": "【261203】[현장라이브] 12.3 국민주권의 날 기념식",
+      "viewers": 136,
+      "thumbnail": "https://i.ytimg.com/vi/3oX6NVZ-oXg/maxresdefault.jpg?v=6b10fc79",
+      "liveUrl": "https://www.youtube.com/watch?v=3oX6NVZ-oXg"
+    }
+  ],
   "right": [
     {
       "channelName": "박민영TV",
       "title": "[박민영의 뉴스브리핑] 2026.12.3",
-      "viewers": 5253,
+      "viewers": 5570,
       "thumbnail": "https://i.ytimg.com/vi/hU9VK4R_YMM/maxresdefault.jpg?v=6b113684",
       "liveUrl": "https://www.youtube.com/watch?v=hU9VK4R_YMM"
     },
     {
       "channelName": "펜앤마이크TV",
       "title": "태권도 뺏겼다...UN, \"태권도는 북한 문화유산\" | 윤석열 옥중기도문,\"국민들이 깨닫게 하심에 감사\" | 중러와 등거리 외교 성공한 김정은, 왕따당한 이재명 [이것이 뉴스다]",
-      "viewers": 4796,
+      "viewers": 4856,
       "thumbnail": "https://i.ytimg.com/vi/OA3OhfuqVuY/maxresdefault.jpg?v=6b112466",
       "liveUrl": "https://www.youtube.com/watch?v=OA3OhfuqVuY"
     },
     {
       "channelName": "가로세로연구소",
       "title": "[경축방송] 김세의 석방",
-      "viewers": 2563,
-      "thumbnail": "https://i.ytimg.com/vi/dJpAnY7ZjFg/maxresdefault.jpg?v=2",
+      "viewers": 3238,
+      "thumbnail": "https://i.ytimg.com/vi/dJpAnY7ZjFg/maxresdefault.jpg?v=3",
       "liveUrl": "https://www.youtube.com/watch?v=dJpAnY7ZjFg"
     },
     {
       "channelName": "홍철기TV",
       "title": "이재명 관타나모! 대북송금 뇌물죄 재판 다시한다! 윤석열 기도문 공개!",
-      "viewers": 828,
+      "viewers": 789,
       "thumbnail": "https://i.ytimg.com/vi/3KhefCuoeQs/maxresdefault.jpg?v=6b111195",
       "liveUrl": "https://www.youtube.com/watch?v=3KhefCuoeQs"
     },
     {
+      "channelName": "젊은시각",
+      "title": "[🔴LIVE] 12.3 계몽령 2주년 윤어게인 행진ㅣ여의도 국회의사당으로!",
+      "viewers": 331,
+      "thumbnail": "https://i.ytimg.com/vi/41cXZ_--KUc/maxresdefault.jpg?v=6b11243d",
+      "liveUrl": "https://www.youtube.com/watch?v=41cXZ_--KUc"
+    },
+    {
       "channelName": "망기토TV",
       "title": "[국회 LIVE] 비상계엄 2주년, 윤석열 대통령이 옳았다",
-      "viewers": 250,
+      "viewers": 234,
       "thumbnail": "https://i.ytimg.com/vi/ecSSJwctIyk/maxresdefault.jpg?v=6b10efc7",
       "liveUrl": "https://www.youtube.com/watch?v=ecSSJwctIyk"
     },
     {
-      "channelName": "젊은시각",
-      "title": "[🔴LIVE] 12.3 계몽령 2주년 윤어게인 행진ㅣ여의도 국회의사당으로!",
-      "viewers": 205,
-      "thumbnail": "https://i.ytimg.com/vi/41cXZ_--KUc/maxresdefault.jpg?v=6b11243d",
-      "liveUrl": "https://www.youtube.com/watch?v=41cXZ_--KUc"
+      "channelName": "김사랑작가tv",
+      "title": "12월 3일 비상계엄 2주년 소통방송)윤석열#탄핵#내란 장동혁#주진우#이진숙#임이자#김태규#김민수#김장겸#국힘#장외집회#한동훈#조작징계#전한길#창당",
+      "viewers": 99,
+      "thumbnail": "https://i.ytimg.com/vi/ToFGEWqSDGU/maxresdefault.jpg",
+      "liveUrl": "https://www.youtube.com/watch?v=ToFGEWqSDGU"
     }
   ],
-  "updatedAt": "2026-12-03T09:50:44.152Z"
+  "updatedAt": "2026-12-03T09:55:36.522Z"
 }
