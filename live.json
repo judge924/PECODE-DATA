@@ -1,49 +1,48 @@
 {
-  "left": [
-    {
-      "channelName": "고발뉴스TV",
-      "title": "이재명 대통령 12.3 그 밤 새로운 진실..최민희 징계 여론 압도적 이유는?..이상호의 뉴스비평 2026년 12월 3일 1,544회 [ft. 이광희,양희삼,박태훈,정은혜,김지형]",
-      "viewers": 4573,
-      "thumbnail": "https://i.ytimg.com/vi/CyR9smGdgnM/maxresdefault.jpg?v=6b11198b",
-      "liveUrl": "https://www.youtube.com/watch?v=CyR9smGdgnM"
-    }
-  ],
+  "left": [],
   "right": [
-    {
-      "channelName": "펜앤마이크TV",
-      "title": "태권도 뺏겼다...UN, \"태권도는 북한 문화유산\" | 윤석열 옥중기도문,\"국민들이 깨닫게 하심에 감사\" | 중러와 등거리 외교 성공한 김정은, 왕따당한 이재명 [이것이 뉴스다]",
-      "viewers": 4894,
-      "thumbnail": "https://i.ytimg.com/vi/OA3OhfuqVuY/maxresdefault.jpg?v=6b112466",
-      "liveUrl": "https://www.youtube.com/watch?v=OA3OhfuqVuY"
-    },
     {
       "channelName": "박민영TV",
       "title": "[박민영의 뉴스브리핑] 2026.12.3",
-      "viewers": 4497,
+      "viewers": 5253,
       "thumbnail": "https://i.ytimg.com/vi/hU9VK4R_YMM/maxresdefault.jpg?v=6b113684",
       "liveUrl": "https://www.youtube.com/watch?v=hU9VK4R_YMM"
     },
     {
+      "channelName": "펜앤마이크TV",
+      "title": "태권도 뺏겼다...UN, \"태권도는 북한 문화유산\" | 윤석열 옥중기도문,\"국민들이 깨닫게 하심에 감사\" | 중러와 등거리 외교 성공한 김정은, 왕따당한 이재명 [이것이 뉴스다]",
+      "viewers": 4796,
+      "thumbnail": "https://i.ytimg.com/vi/OA3OhfuqVuY/maxresdefault.jpg?v=6b112466",
+      "liveUrl": "https://www.youtube.com/watch?v=OA3OhfuqVuY"
+    },
+    {
       "channelName": "가로세로연구소",
       "title": "[경축방송] 김세의 석방",
-      "viewers": 1500,
-      "thumbnail": "https://i.ytimg.com/vi/dJpAnY7ZjFg/maxresdefault.jpg?v=1",
+      "viewers": 2563,
+      "thumbnail": "https://i.ytimg.com/vi/dJpAnY7ZjFg/maxresdefault.jpg?v=2",
       "liveUrl": "https://www.youtube.com/watch?v=dJpAnY7ZjFg"
     },
     {
       "channelName": "홍철기TV",
       "title": "이재명 관타나모! 대북송금 뇌물죄 재판 다시한다! 윤석열 기도문 공개!",
-      "viewers": 774,
+      "viewers": 828,
       "thumbnail": "https://i.ytimg.com/vi/3KhefCuoeQs/maxresdefault.jpg?v=6b111195",
       "liveUrl": "https://www.youtube.com/watch?v=3KhefCuoeQs"
     },
     {
       "channelName": "망기토TV",
       "title": "[국회 LIVE] 비상계엄 2주년, 윤석열 대통령이 옳았다",
-      "viewers": 310,
+      "viewers": 250,
       "thumbnail": "https://i.ytimg.com/vi/ecSSJwctIyk/maxresdefault.jpg?v=6b10efc7",
       "liveUrl": "https://www.youtube.com/watch?v=ecSSJwctIyk"
+    },
+    {
+      "channelName": "젊은시각",
+      "title": "[🔴LIVE] 12.3 계몽령 2주년 윤어게인 행진ㅣ여의도 국회의사당으로!",
+      "viewers": 205,
+      "thumbnail": "https://i.ytimg.com/vi/41cXZ_--KUc/maxresdefault.jpg?v=6b11243d",
+      "liveUrl": "https://www.youtube.com/watch?v=41cXZ_--KUc"
     }
   ],
-  "updatedAt": "2026-12-03T09:45:45.361Z"
+  "updatedAt": "2026-12-03T09:50:44.152Z"
 }
