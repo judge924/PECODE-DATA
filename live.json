@@ -1,35 +1,35 @@
 {
   "left": [
     {
-      "channelName": "고발뉴스TV",
-      "title": "하이라이트] 도망자 김어준 답해야할 질문들..유시민 망언 최민희 발목 잡았다",
-      "viewers": 675,
-      "thumbnail": "https://i.ytimg.com/vi/lP9Z5aE-YVQ/maxresdefault.jpg?v=6b124d4a",
-      "liveUrl": "https://www.youtube.com/watch?v=lP9Z5aE-YVQ"
-    },
-    {
       "channelName": "1일0식",
       "title": "[박영식 라이브] 한준호가 학교를 숨기고 싶어했다???",
-      "viewers": 531,
+      "viewers": 1160,
       "thumbnail": "https://i.ytimg.com/vi/bKwKW08_3xk/maxresdefault.jpg?v=6b12ec52",
       "liveUrl": "https://www.youtube.com/watch?v=bKwKW08_3xk"
+    },
+    {
+      "channelName": "고발뉴스TV",
+      "title": "하이라이트] 도망자 김어준 답해야할 질문들..유시민 망언 최민희 발목 잡았다",
+      "viewers": 642,
+      "thumbnail": "https://i.ytimg.com/vi/lP9Z5aE-YVQ/maxresdefault.jpg?v=6b124d4a",
+      "liveUrl": "https://www.youtube.com/watch?v=lP9Z5aE-YVQ"
     }
   ],
   "right": [
     {
       "channelName": "고성국TV",
       "title": "[고성국TV 생방송 26년 12월 5일 (토) 생방송] 장동혁 “당게 사태, 셧다운 지시가 핵심”",
-      "viewers": 15121,
+      "viewers": 15631,
       "thumbnail": "https://i.ytimg.com/vi/xocPhfa3ocI/maxresdefault.jpg?v=6b13447e",
       "liveUrl": "https://www.youtube.com/watch?v=xocPhfa3ocI"
     },
     {
       "channelName": "뉴스엔진 정답은없다",
       "title": "[🔴LIVE] 장동혁, 조만간 당게사건 브리핑 한다!? 심각한 범죄행위? / 한동훈, 한국갤럽 차기 지도자 1위!",
-      "viewers": 289,
+      "viewers": 271,
       "thumbnail": "https://i.ytimg.com/vi/iUTSX1SACaM/maxresdefault.jpg?v=6b12bde9",
       "liveUrl": "https://www.youtube.com/watch?v=iUTSX1SACaM"
     }
   ],
-  "updatedAt": "2026-12-04T23:50:40.993Z"
+  "updatedAt": "2026-12-04T23:55:35.961Z"
 }
