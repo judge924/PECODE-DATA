@@ -1,28 +1,20 @@
 {
   "left": [
     {
-      "channelName": "고발뉴스TV",
-      "title": "하이라이트] 도망자 김어준 답해야할 질문들..유시민 망언 최민희 발목 잡았다",
-      "viewers": 866,
-      "thumbnail": "https://i.ytimg.com/vi/lP9Z5aE-YVQ/maxresdefault.jpg?v=6b124d4a",
-      "liveUrl": "https://www.youtube.com/watch?v=lP9Z5aE-YVQ"
-    },
-    {
       "channelName": "시사타파TV",
       "title": "[MUSIC LIVE] - 그때가 그리워지는 '올드팝' 음악에 취해 잠들다.",
-      "viewers": 832,
+      "viewers": 866,
       "thumbnail": "https://i.ytimg.com/vi/0mUw0ZX_4vc/maxresdefault.jpg?v=6b12d33c",
       "liveUrl": "https://www.youtube.com/watch?v=0mUw0ZX_4vc"
-    }
-  ],
-  "right": [
+    },
     {
-      "channelName": "양꾼TV",
-      "title": "[ 12월 04일 ] 한뚜껑 허위사실 나불나불 ㅋ 창당, 술은 마셨지만 음주운전 아니다 ㅋ",
-      "viewers": 1025,
-      "thumbnail": "https://i.ytimg.com/vi/33zlwYphDMc/maxresdefault.jpg?v=6b12d000",
-      "liveUrl": "https://www.youtube.com/watch?v=33zlwYphDMc"
+      "channelName": "고발뉴스TV",
+      "title": "하이라이트] 도망자 김어준 답해야할 질문들..유시민 망언 최민희 발목 잡았다",
+      "viewers": 862,
+      "thumbnail": "https://i.ytimg.com/vi/lP9Z5aE-YVQ/maxresdefault.jpg?v=6b124d4a",
+      "liveUrl": "https://www.youtube.com/watch?v=lP9Z5aE-YVQ"
     }
   ],
-  "updatedAt": "2026-12-04T16:45:45.221Z"
+  "right": [],
+  "updatedAt": "2026-12-04T16:50:41.437Z"
 }
