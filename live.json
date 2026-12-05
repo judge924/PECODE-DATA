@@ -3,14 +3,14 @@
     {
       "channelName": "김두일tv",
       "title": "토요라이브 268회: 김작가에게 무엇이든 물어보세요",
-      "viewers": 2298,
+      "viewers": 2245,
       "thumbnail": "https://i.ytimg.com/vi/iRcPruHnMps/maxresdefault.jpg?v=6b136754",
       "liveUrl": "https://www.youtube.com/watch?v=iRcPruHnMps"
     },
     {
       "channelName": "고발뉴스TV",
       "title": "하이라이트] 도망자 김어준 답해야할 질문들..유시민 망언 최민희 발목 잡았다",
-      "viewers": 219,
+      "viewers": 201,
       "thumbnail": "https://i.ytimg.com/vi/lP9Z5aE-YVQ/maxresdefault.jpg?v=6b124d4a",
       "liveUrl": "https://www.youtube.com/watch?v=lP9Z5aE-YVQ"
     }
@@ -19,59 +19,87 @@
     {
       "channelName": "펜앤마이크TV",
       "title": "[경북 영주] 이재명 탈옥법 영주 규탄대회",
-      "viewers": 1578,
+      "viewers": 1486,
       "thumbnail": "https://i.ytimg.com/vi/257yoEn85Tk/maxresdefault.jpg?v=6b136dfa",
       "liveUrl": "https://www.youtube.com/watch?v=257yoEn85Tk"
     },
     {
       "channelName": "BJ톨",
       "title": "역대 최초! 장동혁 풍기 인삼시장 및 봉화 민생 탐방! 감동의 물결.(261205)",
-      "viewers": 491,
+      "viewers": 622,
       "thumbnail": "https://i.ytimg.com/vi/T6TI1lFxtJI/sddefault.jpg?v=6b135214",
       "liveUrl": "https://www.youtube.com/watch?v=T6TI1lFxtJI"
     },
     {
-      "channelName": "망기토TV",
-      "title": "[서울구치소 LIVE] 비상계엄 2주년 집회, 윤대통령 즉각 석방하라",
-      "viewers": 428,
-      "thumbnail": "https://i.ytimg.com/vi/B7iN-hNkJbY/maxresdefault.jpg?v=6b139790",
-      "liveUrl": "https://www.youtube.com/watch?v=B7iN-hNkJbY"
-    },
-    {
       "channelName": "국민의힘TV",
       "title": "[Live] 12월 5일 장동혁 당 대표 풍기 인삼시장 순방",
-      "viewers": 420,
+      "viewers": 577,
       "thumbnail": "https://i.ytimg.com/vi/cySGYfSGftE/maxresdefault.jpg?v=6b11e69e",
       "liveUrl": "https://www.youtube.com/watch?v=cySGYfSGftE"
     },
     {
-      "channelName": "VON뉴스",
-      "title": "NPK VON 2026 Gathering | 261205 | 흰물결아트센터 예술극장",
-      "viewers": 143,
-      "thumbnail": "https://i.ytimg.com/vi/y9iAtDYqZ7c/maxresdefault.jpg?v=6b128bea",
-      "liveUrl": "https://www.youtube.com/watch?v=y9iAtDYqZ7c"
+      "channelName": "망기토TV",
+      "title": "[서울구치소 LIVE] 비상계엄 2주년 집회, 윤대통령 즉각 석방하라",
+      "viewers": 489,
+      "thumbnail": "https://i.ytimg.com/vi/B7iN-hNkJbY/maxresdefault.jpg?v=6b139790",
+      "liveUrl": "https://www.youtube.com/watch?v=B7iN-hNkJbY"
+    },
+    {
+      "channelName": "신의한수",
+      "title": "(긴급 라이브) 윤석열 무죄 석방! / 2026.12.05",
+      "viewers": 275,
+      "thumbnail": "https://i.ytimg.com/vi/TS4uI3ngn5U/maxresdefault.jpg?v=6b13868e",
+      "liveUrl": "https://www.youtube.com/watch?v=TS4uI3ngn5U"
     },
     {
       "channelName": "김사랑작가tv",
       "title": "역대최초)장동혁대표 풍기시장 떳다 #영주 #영양# 봉화#국힘#장동혁 #주진우 #이진숙 #임이자#김태규#김민수#김장겸#임종득#나경원#국힘#한동훈전한길#창당",
-      "viewers": 130,
-      "thumbnail": "https://i.ytimg.com/vi/Bs3PKBWgjQg/maxresdefault.jpg?v=1",
+      "viewers": 159,
+      "thumbnail": "https://i.ytimg.com/vi/Bs3PKBWgjQg/maxresdefault.jpg?v=3",
       "liveUrl": "https://www.youtube.com/watch?v=Bs3PKBWgjQg"
-    },
-    {
-      "channelName": "뉴스엔진 정답은없다",
-      "title": "[🔴LIVE] 장동혁, 조만간 당게사건 브리핑 한다!? 심각한 범죄행위? / 한동훈, 한국갤럽 차기 지도자 1위!",
-      "viewers": 100,
-      "thumbnail": "https://i.ytimg.com/vi/iUTSX1SACaM/maxresdefault.jpg?v=6b12bde9",
-      "liveUrl": "https://www.youtube.com/watch?v=iUTSX1SACaM"
     },
     {
       "channelName": "젊은시각",
       "title": "[🔴LIVE] 12.3 계몽령 2주년 두번째 윤어게인 행진ㅣ비도 못막는 청년들!",
-      "viewers": 93,
+      "viewers": 149,
       "thumbnail": "https://i.ytimg.com/vi/ltdfwBsjH8I/maxresdefault.jpg?v=6b137af5",
       "liveUrl": "https://www.youtube.com/watch?v=ltdfwBsjH8I"
+    },
+    {
+      "channelName": "VON뉴스",
+      "title": "NPK VON 2026 Gathering | 261205 | 흰물결아트센터 예술극장",
+      "viewers": 103,
+      "thumbnail": "https://i.ytimg.com/vi/y9iAtDYqZ7c/maxresdefault.jpg?v=6b128bea",
+      "liveUrl": "https://www.youtube.com/watch?v=y9iAtDYqZ7c"
+    },
+    {
+      "channelName": "뉴스엔진 정답은없다",
+      "title": "[🔴LIVE] 장동혁, 조만간 당게사건 브리핑 한다!? 심각한 범죄행위? / 한동훈, 한국갤럽 차기 지도자 1위!",
+      "viewers": 76,
+      "thumbnail": "https://i.ytimg.com/vi/iUTSX1SACaM/maxresdefault.jpg?v=6b12bde9",
+      "liveUrl": "https://www.youtube.com/watch?v=iUTSX1SACaM"
+    },
+    {
+      "channelName": "청년의소리TV",
+      "title": "[LIVE] 계엄은 정당했다. 비상계엄 2주년 행진 청년단체 집결",
+      "viewers": 58,
+      "thumbnail": "https://i.ytimg.com/vi/mtOa1lGozcc/maxresdefault.jpg?v=6b13999a",
+      "liveUrl": "https://www.youtube.com/watch?v=mtOa1lGozcc"
+    },
+    {
+      "channelName": "자유대한호국단",
+      "title": "[실시간] 10차 이재명 파기환송심 재판 재개하라!_강남역_20261205_자유대한호국단",
+      "viewers": 23,
+      "thumbnail": "https://i.ytimg.com/vi/0EzlWTzixQs/maxresdefault.jpg?v=1",
+      "liveUrl": "https://www.youtube.com/watch?v=0EzlWTzixQs"
+    },
+    {
+      "channelName": "홍철기TV",
+      "title": "현장중계) 윤석열 무죄!",
+      "viewers": 11,
+      "thumbnail": "https://i.ytimg.com/vi/eb3X3T4ARbI/maxresdefault.jpg?v=6b139a4c",
+      "liveUrl": "https://www.youtube.com/watch?v=eb3X3T4ARbI"
     }
   ],
-  "updatedAt": "2026-12-05T04:55:36.180Z"
+  "updatedAt": "2026-12-05T05:00:54.666Z"
 }
