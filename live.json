@@ -1,28 +1,28 @@
 {
   "left": [
     {
-      "channelName": "시사의품격",
-      "title": "[주말이슈브리핑] 2부 우리가 다시 만날 세계 [2026.12.06]",
-      "viewers": 1239,
-      "thumbnail": "https://i.ytimg.com/vi/-YmYuNfG__o/maxresdefault.jpg?v=6b15884d",
-      "liveUrl": "https://www.youtube.com/watch?v=-YmYuNfG__o"
-    },
-    {
       "channelName": "고발뉴스TV",
       "title": "하이라이트] 도망자 김어준 답해야할 질문들..유시민 망언 최민희 발목 잡았다",
-      "viewers": 465,
+      "viewers": 456,
       "thumbnail": "https://i.ytimg.com/vi/lP9Z5aE-YVQ/maxresdefault.jpg?v=6b124d4a",
       "liveUrl": "https://www.youtube.com/watch?v=lP9Z5aE-YVQ"
+    },
+    {
+      "channelName": "띵굴TV",
+      "title": "[261207] 한준호, 점점 커지는 논란",
+      "viewers": 28,
+      "thumbnail": "https://i.ytimg.com/vi/nNe50mx0jQk/maxresdefault.jpg?v=6b15c9a4",
+      "liveUrl": "https://www.youtube.com/watch?v=nNe50mx0jQk"
     }
   ],
   "right": [
     {
       "channelName": "전광훈TV02",
       "title": "[LIVE] 나라사랑 새벽 예배 (나의 열심을 내려놓고 주님의 뜻을 붙잡으라!) - 이영한 목사 2026.12.7.",
-      "viewers": 356,
-      "thumbnail": "https://i.ytimg.com/vi/DJHw91lVS2U/maxresdefault.jpg?v=b",
+      "viewers": 344,
+      "thumbnail": "https://i.ytimg.com/vi/DJHw91lVS2U/maxresdefault.jpg?v=c",
       "liveUrl": "https://www.youtube.com/watch?v=DJHw91lVS2U"
     }
   ],
-  "updatedAt": "2026-12-06T20:45:37.139Z"
+  "updatedAt": "2026-12-06T20:50:37.416Z"
 }
