@@ -3,54 +3,61 @@
     {
       "channelName": "최한욱TV",
       "title": "반분신 정청래 난가병/양아치와 손 잡은 최강욱/딴고리즘 갇힌 정청래, 나락 간다 등/압도적 까리스마 까왕쇼 68화",
-      "viewers": 5743,
+      "viewers": 6427,
       "thumbnail": "https://i.ytimg.com/vi/hdb5rLf3Xr8/maxresdefault.jpg?v=6b14f417",
       "liveUrl": "https://www.youtube.com/watch?v=hdb5rLf3Xr8"
     },
     {
       "channelName": "알리미 황희두",
       "title": "[Live] \"유시민 고립 작전은 실화!\" 뉴이재명 총공격 역풍 / 곽상언 만행, 노무현재단 나온 이유 / 뉴영희 망신.. 깃발든 정청래, 문재인 전 대통령 근황",
-      "viewers": 2858,
+      "viewers": 3294,
       "thumbnail": "https://i.ytimg.com/vi/wQcY-T37p7Q/maxresdefault.jpg?v=6b14e4f4",
       "liveUrl": "https://www.youtube.com/watch?v=wQcY-T37p7Q"
     },
     {
       "channelName": "고발뉴스TV",
       "title": "하이라이트] 도망자 김어준 답해야할 질문들..유시민 망언 최민희 발목 잡았다",
-      "viewers": 203,
+      "viewers": 194,
       "thumbnail": "https://i.ytimg.com/vi/lP9Z5aE-YVQ/maxresdefault.jpg?v=6b124d4a",
       "liveUrl": "https://www.youtube.com/watch?v=lP9Z5aE-YVQ"
+    },
+    {
+      "channelName": "뉴스토마토",
+      "title": "🔴LIVE :: \"미국이라고 무조건 옳은가?\" 미국의 요구와 한국의 국익…송영길의 해법은 달랐다 (송영길 김창현) #이재명 #대통령 #정치 #국방 #국익 #트럼프 (1206_일)",
+      "viewers": 13,
+      "thumbnail": "https://i.ytimg.com/vi/NuSa0sT0cYU/maxresdefault.jpg?v=6b14f399",
+      "liveUrl": "https://www.youtube.com/watch?v=NuSa0sT0cYU"
     }
   ],
   "right": [
     {
       "channelName": "BJ톨",
       "title": "장동혁 강명구 김태규 초대박 쳤다! 구미 역대급 인파 난리났다.(261206)",
-      "viewers": 2878,
+      "viewers": 2715,
       "thumbnail": "https://i.ytimg.com/vi/gADPkK7g0iM/sddefault.jpg?v=6b14a54e",
       "liveUrl": "https://www.youtube.com/watch?v=gADPkK7g0iM"
     },
     {
       "channelName": "펜앤마이크TV",
       "title": "[🚨긴급] 주진우,한준호 석사논문 오류 관련 긴급 기자회견",
-      "viewers": 2626,
+      "viewers": 2505,
       "thumbnail": "https://i.ytimg.com/vi/RqBD3EDvnnM/maxresdefault.jpg?v=6b14ede2",
       "liveUrl": "https://www.youtube.com/watch?v=RqBD3EDvnnM"
     },
     {
-      "channelName": "청년의소리TV",
-      "title": "[LIVE] 국민의힘 이재명 탈옥법 규탄대회 구미",
-      "viewers": 148,
-      "thumbnail": "https://i.ytimg.com/vi/zUpcMKZ2Tug/maxresdefault.jpg?v=6b14df34",
-      "liveUrl": "https://www.youtube.com/watch?v=zUpcMKZ2Tug"
-    },
-    {
       "channelName": "뉴스엔진 정답은없다",
       "title": "[🔴LIVE] 한동훈 영주 강연! 장동혁 영주 집회! 왜 하필 그 날 영주에서..?",
-      "viewers": 142,
+      "viewers": 197,
       "thumbnail": "https://i.ytimg.com/vi/EbSXrV7_mDU/maxresdefault.jpg?v=6b14a5bd",
       "liveUrl": "https://www.youtube.com/watch?v=EbSXrV7_mDU"
+    },
+    {
+      "channelName": "청년의소리TV",
+      "title": "[LIVE] 국민의힘 이재명 탈옥법 규탄대회 구미",
+      "viewers": 112,
+      "thumbnail": "https://i.ytimg.com/vi/zUpcMKZ2Tug/maxresdefault.jpg?v=6b14df34",
+      "liveUrl": "https://www.youtube.com/watch?v=zUpcMKZ2Tug"
     }
   ],
-  "updatedAt": "2026-12-06T06:15:43.135Z"
+  "updatedAt": "2026-12-06T06:20:41.434Z"
 }
