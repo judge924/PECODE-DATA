@@ -3,11 +3,19 @@
     {
       "channelName": "고발뉴스TV",
       "title": "이게 검증인가? 한준호 공격 이유는?..친문 커넥션 정청래의 난..이상호의 뉴스비평 2026년 12월 7일 1,545회 [ft. 정민철, 정은혜, 허재현, 노승혜]",
-      "viewers": 585,
+      "viewers": 606,
       "thumbnail": "https://i.ytimg.com/vi/_T9vM5yHQrs/maxresdefault.jpg?v=6b168acd",
       "liveUrl": "https://www.youtube.com/watch?v=_T9vM5yHQrs"
     }
   ],
-  "right": [],
-  "updatedAt": "2026-12-07T19:35:35.073Z"
+  "right": [
+    {
+      "channelName": "전광훈TV02",
+      "title": "[LIVE] 나라사랑 새벽 예배 (생수의 강이 흐르게 하라) - 이양우 목사 2026.12.8.",
+      "viewers": 6,
+      "thumbnail": "https://i.ytimg.com/vi/0rzvAC0JNy0/maxresdefault.jpg",
+      "liveUrl": "https://www.youtube.com/watch?v=0rzvAC0JNy0"
+    }
+  ],
+  "updatedAt": "2026-12-07T19:40:44.768Z"
 }
