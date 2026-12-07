@@ -3,68 +3,82 @@
     {
       "channelName": "이동형TV",
       "title": "[경제라운지] 12/07 생방송",
-      "viewers": 6256,
+      "viewers": 5743,
       "thumbnail": "https://i.ytimg.com/vi/9JcMgCsqzRg/maxresdefault.jpg?v=6b169a5c",
       "liveUrl": "https://www.youtube.com/watch?v=9JcMgCsqzRg"
     },
     {
       "channelName": "신인규 박영식의 시방쇼",
       "title": "이재명 대통령, 오늘 김민석·정청래 등 與 4선들과 청와대 만찬...만찬 전날 반기 든 정청래?!",
-      "viewers": 5136,
+      "viewers": 4956,
       "thumbnail": "https://i.ytimg.com/vi/iFxykP_G8FI/maxresdefault.jpg?v=6b168ecb",
       "liveUrl": "https://www.youtube.com/watch?v=iFxykP_G8FI"
     },
     {
       "channelName": "고발뉴스TV",
       "title": "이게 검증인가? 한준호 공격 이유는?..친문 커넥션 정청래의 난..이상호의 뉴스비평 2026년 12월 7일 1,545회 [ft. 정민철, 정은혜, 허재현, 노승혜]",
-      "viewers": 1278,
+      "viewers": 1324,
       "thumbnail": "https://i.ytimg.com/vi/_T9vM5yHQrs/maxresdefault.jpg?v=6b168acd",
       "liveUrl": "https://www.youtube.com/watch?v=_T9vM5yHQrs"
+    },
+    {
+      "channelName": "김어준의 겸손은힘들다 뉴스공장",
+      "title": "[정준희의 논] 구자욱 이별의 예의, 한준호 거짓말 의혹ㅣ이봉우 연구원ㅣ2026년 12월 7일 월요일",
+      "viewers": 389,
+      "thumbnail": "https://i.ytimg.com/vi/aPfhdVlhg4M/maxresdefault.jpg?v=6b1693c4",
+      "liveUrl": "https://www.youtube.com/watch?v=aPfhdVlhg4M"
+    },
+    {
+      "channelName": "최한욱TV",
+      "title": "정두광의 반붕신전략, 하루 만에 완전히 뽀록났다/들통난 척척석사 유광인의 지식사기극/청와대 만찬, 정청래의 자리는 없다/이부진도 이재명 대통령에 반했다 등/독썰나이트 946화",
+      "viewers": 378,
+      "thumbnail": "https://i.ytimg.com/vi/XbsPfYvf9gM/sddefault.jpg?v=6b169986",
+      "liveUrl": "https://www.youtube.com/watch?v=XbsPfYvf9gM"
     }
   ],
   "right": [
     {
       "channelName": "송국건의 혼술",
       "title": "★“0 대 100”? 이재명 기절초풍! 특수부 검사장들 총집결! 뭔 일? ★한준호의 “흉흉한 소문들” ★李 51억짜리 아방궁 이사",
-      "viewers": 9457,
+      "viewers": 9500,
       "thumbnail": "https://i.ytimg.com/vi/j9ccLb2IWIA/maxresdefault.jpg?v=6b1687a2",
       "liveUrl": "https://www.youtube.com/watch?v=j9ccLb2IWIA"
     },
     {
       "channelName": "손상대TV2",
       "title": "한준호 \"아버지 공무원\", 공무원 아니었다ㅣ'아나운서·파일럿 합격' 모두 거짓말ㅣ'결혼 시점'·'만남 경위'도 제각각ㅣ한동훈 '팀 북구' 폭행 파문, 뒤로 끌고가 [오후LIVE]",
-      "viewers": 7563,
+      "viewers": 7663,
       "thumbnail": "https://i.ytimg.com/vi/7u_SLOFAcfQ/maxresdefault.jpg?v=6b1689f7",
       "liveUrl": "https://www.youtube.com/watch?v=7u_SLOFAcfQ"
     },
     {
       "channelName": "최국튜브",
       "title": "[라이브] 미친 세상에 미친 인간들 천지네 진짜ㅋ",
-      "viewers": 1495,
+      "viewers": 1552,
       "thumbnail": "https://i.ytimg.com/vi/EhJ4Hbq8Y_o/maxresdefault.jpg?v=6b16845a",
       "liveUrl": "https://www.youtube.com/watch?v=EhJ4Hbq8Y_o"
     },
     {
       "channelName": "전여옥TV",
       "title": "여옥대첩988:유승수,인조인간 박살낸다!",
-      "viewers": 1390,
+      "viewers": 1435,
       "thumbnail": "https://i.ytimg.com/vi/WXw7kV9WYsg/maxresdefault.jpg?v=6b168712",
       "liveUrl": "https://www.youtube.com/watch?v=WXw7kV9WYsg"
     },
     {
       "channelName": "전광훈TV02",
       "title": "[LIVE] 나라사랑 저녁 예배 (예수님을 주인으로 고백할 때 축복) - 정원식 목사 2026.12.7.",
-      "viewers": 725,
+      "viewers": 721,
       "thumbnail": "https://i.ytimg.com/vi/KUB0T5RvGAk/maxresdefault.jpg?v=6b16774c",
       "liveUrl": "https://www.youtube.com/watch?v=KUB0T5RvGAk"
     },
     {
       "channelName": "김사랑작가tv",
       "title": "장동혁 대표의 달라졌어요# 만사혁통#공구리1호#청년 고소하는 전한길?",
-      "viewers": 431,
-      "thumbnail": "https://i.ytimg.com/vi/KbOH4OIvEvg/maxresdefault.jpg?v=22",
+      "viewers": 436,
+      "thumbnail": "https://i.ytimg.com/vi/KbOH4OIvEvg/maxresdefault.jpg?v=23",
       "liveUrl": "https://www.youtube.com/watch?v=KbOH4OIvEvg"
     }
   ],
-  "updatedAt": "2026-12-07T11:50:39.481Z"
+  "updatedAt": "2026-12-07T11:55:41.103Z"
 }
