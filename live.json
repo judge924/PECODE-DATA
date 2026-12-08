@@ -1,48 +1,70 @@
 {
-  "left": [],
-  "right": [
+  "left": [
     {
-      "channelName": "주진우의 이슈해설",
-      "title": "[주진우의 5후 LIVE] 한준호 인사청문회, 주진우 출격",
-      "viewers": 7895,
-      "thumbnail": "https://i.ytimg.com/vi/NU_wg6bLbyw/maxresdefault.jpg?v=6b17aaff",
-      "liveUrl": "https://www.youtube.com/watch?v=NU_wg6bLbyw"
+      "channelName": "박시영TV",
+      "title": "[LIVE] 김민석, 사과가 아닌 사퇴해야 / 한준호 임명 강행 시 파장은? (ft.최강욱, 이지은, 이혜연)",
+      "viewers": 991,
+      "thumbnail": "https://i.ytimg.com/vi/-AOsZoKNX4c/maxresdefault.jpg?v=6b17ca0d",
+      "liveUrl": "https://www.youtube.com/watch?v=-AOsZoKNX4c"
     },
+    {
+      "channelName": "김어준의 겸손은힘들다 뉴스공장",
+      "title": "[주기자라이브] l 조희대 탄핵 추진을 유신 전야와 비교하는 판사들 (김예니 / 박주민) l 2026년 12월 8일 (화)",
+      "viewers": 60,
+      "thumbnail": "https://i.ytimg.com/vi/4GT_7A7UEDo/maxresdefault.jpg?v=6b17d05e",
+      "liveUrl": "https://www.youtube.com/watch?v=4GT_7A7UEDo"
+    },
+    {
+      "channelName": "이동형TV",
+      "title": "[이동형의 촉] 12/08 생방송",
+      "viewers": 7,
+      "thumbnail": "https://i.ytimg.com/vi/-drGhftxUG8/maxresdefault.jpg?v=6b17d3ca",
+      "liveUrl": "https://www.youtube.com/watch?v=-drGhftxUG8"
+    }
+  ],
+  "right": [
     {
       "channelName": "펜앤마이크TV",
       "title": "민주당, 조희대 대법원장 탄핵안 9일 발의 | 국민들도, 판사들도 반대!...이재명도 대통령직 걸어라 | 이재명, \"상습적으로 거짓말하는 머슴, 절대 안돼\" [이것이 뉴스다]",
-      "viewers": 6219,
+      "viewers": 6779,
       "thumbnail": "https://i.ytimg.com/vi/_2tIKA6Z6k4/maxresdefault.jpg?v=6b17c0ab",
       "liveUrl": "https://www.youtube.com/watch?v=_2tIKA6Z6k4"
     },
     {
       "channelName": "박민영TV",
       "title": "[박민영의 뉴스브리핑] 2026.12.8",
-      "viewers": 4416,
+      "viewers": 4988,
       "thumbnail": "https://i.ytimg.com/vi/xf4WjmygWXU/maxresdefault.jpg?v=6b17c822",
       "liveUrl": "https://www.youtube.com/watch?v=xf4WjmygWXU"
     },
     {
+      "channelName": "주진우의 이슈해설",
+      "title": "[주진우의 5후 LIVE] 한준호 인사청문회, 주진우 출격",
+      "viewers": 3886,
+      "thumbnail": "https://i.ytimg.com/vi/NU_wg6bLbyw/maxresdefault.jpg?v=6b17aaff",
+      "liveUrl": "https://www.youtube.com/watch?v=NU_wg6bLbyw"
+    },
+    {
       "channelName": "김사랑작가tv",
       "title": "특별 인터뷰#전한길측에 고소협박 당하는 고창식 청년",
-      "viewers": 816,
-      "thumbnail": "https://i.ytimg.com/vi/gn5MH10Z2ms/maxresdefault.jpg?v=b",
+      "viewers": 861,
+      "thumbnail": "https://i.ytimg.com/vi/gn5MH10Z2ms/maxresdefault.jpg?v=c",
       "liveUrl": "https://www.youtube.com/watch?v=gn5MH10Z2ms"
     },
     {
       "channelName": "반공사관학교",
       "title": "반공사관학교 라이브 스트리밍 중",
-      "viewers": 320,
+      "viewers": 312,
       "thumbnail": "https://i.ytimg.com/vi/ap4D47tY2hY/maxresdefault.jpg?v=6b17bf2b",
       "liveUrl": "https://www.youtube.com/watch?v=ap4D47tY2hY"
     },
     {
       "channelName": "망기토TV",
       "title": "[중앙지법 LIVE] 윤석열 대통령 재판 응원, 즉각 석방하라",
-      "viewers": 217,
+      "viewers": 212,
       "thumbnail": "https://i.ytimg.com/vi/esPRRVqWxKw/maxresdefault.jpg?v=6b17a27a",
       "liveUrl": "https://www.youtube.com/watch?v=esPRRVqWxKw"
     }
   ],
-  "updatedAt": "2026-12-08T09:50:43.814Z"
+  "updatedAt": "2026-12-08T09:55:36.901Z"
 }
