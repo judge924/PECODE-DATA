@@ -103,7 +103,7 @@
         "staff": {
           "aide": "",
           "chief_secretary": "",
-          "secretary": ", 박미순"
+          "secretary": ""
         }
       },
       {
@@ -464,7 +464,7 @@
         "staff": {
           "aide": "강나루, 서동호",
           "chief_secretary": "신지수",
-          "secretary": "조욱, 김예닮, 김현미, 이승준"
+          "secretary": "조욱, 김예닮, 이연지, 김현미, 이승준"
         }
       },
       {
@@ -563,7 +563,7 @@
         "email": "015miae@naver.com",
         "aide": "",
         "chief_secretary": "",
-        "secretary": ", 박미순"
+        "secretary": ""
       },
       {
         "member_name": "김민전",
@@ -763,7 +763,7 @@
         "email": "eunsu.asan@gmail.com",
         "aide": "강나루, 서동호",
         "chief_secretary": "신지수",
-        "secretary": "조욱, 김예닮, 김현미, 이승준"
+        "secretary": "조욱, 김예닮, 이연지, 김현미, 이승준"
       },
       {
         "member_name": "정점식",
@@ -869,7 +869,7 @@
           "ROOM_NO": "716호",
           "STAFF": null,
           "SECRETARY": null,
-          "SECRETARY2": ", 박미순",
+          "SECRETARY2": null,
           "MONA_CD": "3BC6890E"
         },
         {
@@ -1189,7 +1189,7 @@
           "ROOM_NO": "1005호",
           "STAFF": "강나루, 서동호",
           "SECRETARY": "신지수",
-          "SECRETARY2": "조욱, 김예닮, 김현미, 이승준",
+          "SECRETARY2": "조욱, 김예닮, 이연지, 김현미, 이승준",
           "MONA_CD": "FYG6302V"
         },
         {
@@ -1290,7 +1290,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.325Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   },
   {
     "dept_cd": "9700006",
@@ -1533,6 +1533,25 @@
         }
       },
       {
+        "member_id": "N4R2421C",
+        "name": "박덕흠",
+        "hanja_name": "朴德欽",
+        "party": "국민의힘",
+        "district": "충북 보은군옥천군영동군괴산군",
+        "role": "위원",
+        "photo_url": "https://abzpnwujausyyxxwyscb.supabase.co/storage/v1/object/public/members/thumb/N4R2421C.jpg",
+        "contact": {
+          "phone": "02-784-6550",
+          "email": "parkdukhyum@naver.com",
+          "room_no": "604호"
+        },
+        "staff": {
+          "aide": "사정아, 유대종",
+          "chief_secretary": "신송규, 이동구",
+          "secretary": "한상관, 장영란, 임성민, 송혁준, 김현주"
+        }
+      },
+      {
         "member_id": "1A82234K",
         "name": "박은정",
         "hanja_name": "朴恩貞",
@@ -1625,25 +1644,6 @@
           "aide": "김경수, 심대철",
           "chief_secretary": "이경태, 정인호",
           "secretary": "조형빈, 민효진, 김진석, 이원철, 김유리"
-        }
-      },
-      {
-        "member_id": "GJK57930",
-        "name": "주진우",
-        "hanja_name": "朱晋佑",
-        "party": "국민의힘",
-        "district": "부산 해운대구갑",
-        "role": "위원",
-        "photo_url": "https://abzpnwujausyyxxwyscb.supabase.co/storage/v1/object/public/members/thumb/GJK57930.jpg",
-        "contact": {
-          "phone": "02-784-9423",
-          "email": "joo_jinwoo@naver.com",
-          "room_no": "339호"
-        },
-        "staff": {
-          "aide": "이시우, 장태준",
-          "chief_secretary": "김대원, 소재평",
-          "secretary": "최주연, 강지수, 김재헌, 최해인, 김도희"
         }
       }
     ],
@@ -1749,6 +1749,16 @@
         "secretary": "김알이, 강바람, 서소라, 강윤호, 박기봉"
       },
       {
+        "member_name": "박덕흠",
+        "party": "국민의힘",
+        "room_no": "604호",
+        "phone": "02-784-6550",
+        "email": "parkdukhyum@naver.com",
+        "aide": "사정아, 유대종",
+        "chief_secretary": "신송규, 이동구",
+        "secretary": "한상관, 장영란, 임성민, 송혁준, 김현주"
+      },
+      {
         "member_name": "박은정",
         "party": "조국혁신당",
         "room_no": "517호",
@@ -1817,16 +1827,6 @@
         "aide": "김경수, 심대철",
         "chief_secretary": "이경태, 정인호",
         "secretary": "조형빈, 민효진, 김진석, 이원철, 김유리"
-      },
-      {
-        "member_name": "주진우",
-        "party": "국민의힘",
-        "room_no": "339호",
-        "phone": "02-784-9423",
-        "email": "joo_jinwoo@naver.com",
-        "aide": "이시우, 장태준",
-        "chief_secretary": "김대원, 소재평",
-        "secretary": "최주연, 강지수, 김재헌, 최해인, 김도희"
       }
     ],
     "raw_data": {
@@ -2007,6 +2007,22 @@
           "DEPT_CD": "9700006",
           "DEPT_NM": "법제사법위원회",
           "JOB_RES_NM": "위원",
+          "HG_NM": "박덕흠",
+          "ORIG_NM": "충북 보은군옥천군영동군괴산군",
+          "POLY_NM": "국민의힘",
+          "ASSEM_TEL": "02-784-6550",
+          "ASSEM_EMAIL": "parkdukhyum@naver.com",
+          "HJ_NM": "朴德欽",
+          "ROOM_NO": "604호",
+          "STAFF": "사정아, 유대종",
+          "SECRETARY": "신송규, 이동구",
+          "SECRETARY2": "한상관, 장영란, 임성민, 송혁준, 김현주",
+          "MONA_CD": "N4R2421C"
+        },
+        {
+          "DEPT_CD": "9700006",
+          "DEPT_NM": "법제사법위원회",
+          "JOB_RES_NM": "위원",
           "HG_NM": "박은정",
           "ORIG_NM": "비례대표",
           "POLY_NM": "조국혁신당",
@@ -2114,26 +2130,10 @@
           "SECRETARY": "이경태, 정인호",
           "SECRETARY2": "조형빈, 민효진, 김진석, 이원철, 김유리",
           "MONA_CD": "N2P9317N"
-        },
-        {
-          "DEPT_CD": "9700006",
-          "DEPT_NM": "법제사법위원회",
-          "JOB_RES_NM": "위원",
-          "HG_NM": "주진우",
-          "ORIG_NM": "부산 해운대구갑",
-          "POLY_NM": "국민의힘",
-          "ASSEM_TEL": "02-784-9423",
-          "ASSEM_EMAIL": "joo_jinwoo@naver.com",
-          "HJ_NM": "朱晋佑",
-          "ROOM_NO": "339호",
-          "STAFF": "이시우, 장태준",
-          "SECRETARY": "김대원, 소재평",
-          "SECRETARY2": "최주연, 강지수, 김재헌, 최해인, 김도희",
-          "MONA_CD": "GJK57930"
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.326Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   },
   {
     "dept_cd": "9700008",
@@ -3246,7 +3246,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.326Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   },
   {
     "dept_cd": "9700590",
@@ -3523,7 +3523,7 @@
         "staff": {
           "aide": "김정일, 장준명",
           "chief_secretary": "신동승",
-          "secretary": "방나래, 정희돈, 김원준"
+          "secretary": "방나래, 정희돈, 김원준, 노하은"
         }
       },
       {
@@ -3561,7 +3561,7 @@
         "staff": {
           "aide": "김규범, 정효진",
           "chief_secretary": "김관수, 장강빈",
-          "secretary": "나유경, 손서현, 전희수, 유정희, 이하린"
+          "secretary": "나유경, 손서현, 김상주, 유정희, 이하린"
         }
       },
       {
@@ -3808,7 +3808,7 @@
         "email": "7844861@naver.com",
         "aide": "김정일, 장준명",
         "chief_secretary": "신동승",
-        "secretary": "방나래, 정희돈, 김원준"
+        "secretary": "방나래, 정희돈, 김원준, 노하은"
       },
       {
         "member_name": "윤후덕",
@@ -3828,7 +3828,7 @@
         "email": "hanamkap@gmail.com",
         "aide": "김규범, 정효진",
         "chief_secretary": "김관수, 장강빈",
-        "secretary": "나유경, 손서현, 전희수, 유정희, 이하린"
+        "secretary": "나유경, 손서현, 김상주, 유정희, 이하린"
       },
       {
         "member_name": "이종욱",
@@ -4120,7 +4120,7 @@
           "ROOM_NO": "941호",
           "STAFF": "김정일, 장준명",
           "SECRETARY": "신동승",
-          "SECRETARY2": "방나래, 정희돈, 김원준",
+          "SECRETARY2": "방나래, 정희돈, 김원준, 노하은",
           "MONA_CD": "9VR65006"
         },
         {
@@ -4152,7 +4152,7 @@
           "ROOM_NO": "701호",
           "STAFF": "김규범, 정효진",
           "SECRETARY": "김관수, 장강빈",
-          "SECRETARY2": "나유경, 손서현, 전희수, 유정희, 이하린",
+          "SECRETARY2": "나유경, 손서현, 김상주, 유정희, 이하린",
           "MONA_CD": "4A067125"
         },
         {
@@ -4269,7 +4269,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.326Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   },
   {
     "dept_cd": "9700512",
@@ -4487,7 +4487,7 @@
           "room_no": "807호"
         },
         "staff": {
-          "aide": "유윤진, 정주영",
+          "aide": "유윤진, 이정수",
           "chief_secretary": "김준태, 나호선",
           "secretary": "심재용, 김혜원, 길창룡, 김준희, 이현성"
         }
@@ -4685,7 +4685,7 @@
         "room_no": "807호",
         "phone": "02-784-4180",
         "email": "intoan429@gmail.com",
-        "aide": "유윤진, 정주영",
+        "aide": "유윤진, 이정수",
         "chief_secretary": "김준태, 나호선",
         "secretary": "심재용, 김혜원, 길창룡, 김준희, 이현성"
       },
@@ -4919,7 +4919,7 @@
           "ASSEM_EMAIL": "intoan429@gmail.com",
           "HJ_NM": "安圭伯",
           "ROOM_NO": "807호",
-          "STAFF": "유윤진, 정주영",
+          "STAFF": "유윤진, 이정수",
           "SECRETARY": "김준태, 나호선",
           "SECRETARY2": "심재용, 김혜원, 길창룡, 김준희, 이현성",
           "MONA_CD": "TST4507I"
@@ -5022,7 +5022,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.326Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   },
   {
     "dept_cd": "9700479",
@@ -5054,6 +5054,25 @@
     },
     "secretaries": [
       {
+        "member_id": "QHL3248U",
+        "name": "김남국",
+        "hanja_name": "金南局",
+        "party": "더불어민주당",
+        "district": "경기 안산시갑",
+        "role": "간사",
+        "photo_url": "https://abzpnwujausyyxxwyscb.supabase.co/storage/v1/object/public/members/thumb/QHL3248U.jpg",
+        "contact": {
+          "phone": "02-784-9640",
+          "email": "lawmaker0415@daum.net",
+          "room_no": "640호"
+        },
+        "staff": {
+          "aide": "안성영, 최진호",
+          "chief_secretary": "우숭민, 이성민",
+          "secretary": "윤경민, 장병준, 이시현, 이규헌"
+        }
+      },
+      {
         "member_id": "A0P4646G",
         "name": "최형두",
         "hanja_name": "崔炯斗",
@@ -5071,47 +5090,9 @@
           "chief_secretary": "김태환, 안준모",
           "secretary": "장대현, 주보라, 손예라, 김봉준, 최수빈"
         }
-      },
-      {
-        "member_id": "BCQ55105",
-        "name": "한준호",
-        "hanja_name": "韓俊鎬",
-        "party": "더불어민주당",
-        "district": "경기 고양시을",
-        "role": "간사",
-        "photo_url": "https://abzpnwujausyyxxwyscb.supabase.co/storage/v1/object/public/members/thumb/BCQ55105.jpg",
-        "contact": {
-          "phone": "02-784-9160",
-          "email": "juno.news2020@gmail.com",
-          "room_no": "920호"
-        },
-        "staff": {
-          "aide": "김도형, 박정환",
-          "chief_secretary": "박진환, 선중욱, 이가람",
-          "secretary": "조지형, 배용찬, 정서연, 도승범, 김유경"
-        }
       }
     ],
     "members": [
-      {
-        "member_id": "QHL3248U",
-        "name": "김남국",
-        "hanja_name": "金南局",
-        "party": "더불어민주당",
-        "district": "경기 안산시갑",
-        "role": "위원",
-        "photo_url": "https://abzpnwujausyyxxwyscb.supabase.co/storage/v1/object/public/members/thumb/QHL3248U.jpg",
-        "contact": {
-          "phone": "02-784-9640",
-          "email": "lawmaker0415@daum.net",
-          "room_no": "640호"
-        },
-        "staff": {
-          "aide": "안성영, 최진호",
-          "chief_secretary": "우숭민, 이성민",
-          "secretary": "윤경민, 장병준, 이시현, 이규헌"
-        }
-      },
       {
         "member_id": "7GW5372Y",
         "name": "김선민",
@@ -5379,6 +5360,25 @@
         }
       },
       {
+        "member_id": "BCQ55105",
+        "name": "한준호",
+        "hanja_name": "韓俊鎬",
+        "party": "더불어민주당",
+        "district": "경기 고양시을",
+        "role": "위원",
+        "photo_url": "https://abzpnwujausyyxxwyscb.supabase.co/storage/v1/object/public/members/thumb/BCQ55105.jpg",
+        "contact": {
+          "phone": "02-784-9160",
+          "email": "juno.news2020@gmail.com",
+          "room_no": "920호"
+        },
+        "staff": {
+          "aide": "김도형, 박정환",
+          "chief_secretary": "박진환, 선중욱, 이가람",
+          "secretary": "조지형, 배용찬, 정서연, 도승범, 김유경"
+        }
+      },
+      {
         "member_id": "T6A6557F",
         "name": "황정아",
         "hanja_name": "黃靖雅",
@@ -5597,7 +5597,7 @@
         "HR_DEPT_CD": "9700479",
         "COMMITTEE_NAME": "과학기술정보방송통신위원회",
         "HG_NM": "송기헌 (더불어민주당)",
-        "HG_NM_LIST": "한준호 (더불어민주당),최형두 (국민의힘)",
+        "HG_NM_LIST": "김남국 (더불어민주당),최형두 (국민의힘)",
         "LIMIT_CNT": 20,
         "CURR_CNT": 19,
         "POLY99_CNT": 2,
@@ -5607,7 +5607,7 @@
         {
           "DEPT_CD": "9700479",
           "DEPT_NM": "과학기술정보방송통신위원회",
-          "JOB_RES_NM": "위원",
+          "JOB_RES_NM": "간사",
           "HG_NM": "김남국",
           "ORIG_NM": "경기 안산시갑",
           "POLY_NM": "더불어민주당",
@@ -5879,7 +5879,7 @@
         {
           "DEPT_CD": "9700479",
           "DEPT_NM": "과학기술정보방송통신위원회",
-          "JOB_RES_NM": "간사",
+          "JOB_RES_NM": "위원",
           "HG_NM": "한준호",
           "ORIG_NM": "경기 고양시을",
           "POLY_NM": "더불어민주당",
@@ -5910,7 +5910,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.326Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   },
   {
     "dept_cd": "9700409",
@@ -5936,7 +5936,7 @@
       },
       "staff": {
         "aide": "김종현, 박범영",
-        "chief_secretary": "김정규",
+        "chief_secretary": "김정규, 한승주",
         "secretary": "박명서, 나종국, 김율, 황현규, 윤정민"
       }
     },
@@ -6432,7 +6432,7 @@
         "phone": "02-784-3161",
         "email": "734ssj@gmail.com",
         "aide": "김종현, 박범영",
-        "chief_secretary": "김정규",
+        "chief_secretary": "김정규, 한승주",
         "secretary": "박명서, 나종국, 김율, 황현규, 윤정민"
       },
       {
@@ -6722,7 +6722,7 @@
           "HJ_NM": "宋錫俊",
           "ROOM_NO": "734호",
           "STAFF": "김종현, 박범영",
-          "SECRETARY": "김정규",
+          "SECRETARY": "김정규, 한승주",
           "SECRETARY2": "박명서, 나종국, 김율, 황현규, 윤정민",
           "MONA_CD": "CNW5754J"
         },
@@ -6888,7 +6888,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.326Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   },
   {
     "dept_cd": "9700019",
@@ -6975,7 +6975,7 @@
         "staff": {
           "aide": "최근대",
           "chief_secretary": "조중엽, 최우찬",
-          "secretary": "임계영, 장은성, 김성열, 허은서"
+          "secretary": "임계영, 장은성, 김성열, 허은서, 정성희"
         }
       },
       {
@@ -6993,8 +6993,8 @@
         },
         "staff": {
           "aide": "김지성, 이현성",
-          "chief_secretary": "정한범, 조성윤",
-          "secretary": "배영규, 나혜영, 이종오, 조아연"
+          "chief_secretary": "나혜영, 정한범",
+          "secretary": "배영규, 조성윤, 이종오, 조아연, 정태인"
         }
       },
       {
@@ -7235,7 +7235,7 @@
         "email": "335kang@naver.com",
         "aide": "최근대",
         "chief_secretary": "조중엽, 최우찬",
-        "secretary": "임계영, 장은성, 김성열, 허은서"
+        "secretary": "임계영, 장은성, 김성열, 허은서, 정성희"
       },
       {
         "member_name": "김병기",
@@ -7244,8 +7244,8 @@
         "phone": "02-784-1322",
         "email": "the.kim.weapon@gmail.com",
         "aide": "김지성, 이현성",
-        "chief_secretary": "정한범, 조성윤",
-        "secretary": "배영규, 나혜영, 이종오, 조아연"
+        "chief_secretary": "나혜영, 정한범",
+        "secretary": "배영규, 조성윤, 이종오, 조아연, 정태인"
       },
       {
         "member_name": "김병주",
@@ -7425,7 +7425,7 @@
           "ROOM_NO": "335호",
           "STAFF": "최근대",
           "SECRETARY": "조중엽, 최우찬",
-          "SECRETARY2": "임계영, 장은성, 김성열, 허은서",
+          "SECRETARY2": "임계영, 장은성, 김성열, 허은서, 정성희",
           "MONA_CD": "NQO7187X"
         },
         {
@@ -7440,8 +7440,8 @@
           "HJ_NM": "金炳基",
           "ROOM_NO": "920호",
           "STAFF": "김지성, 이현성",
-          "SECRETARY": "정한범, 조성윤",
-          "SECRETARY2": "배영규, 나혜영, 이종오, 조아연",
+          "SECRETARY": "나혜영, 정한범",
+          "SECRETARY2": "배영규, 조성윤, 이종오, 조아연, 정태인",
           "MONA_CD": "8Q88373R"
         },
         {
@@ -7686,7 +7686,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.326Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   },
   {
     "dept_cd": "9700480",
@@ -7815,25 +7815,6 @@
         }
       },
       {
-        "member_id": "N4R2421C",
-        "name": "박덕흠",
-        "hanja_name": "朴德欽",
-        "party": "국민의힘",
-        "district": "충북 보은군옥천군영동군괴산군",
-        "role": "위원",
-        "photo_url": "https://abzpnwujausyyxxwyscb.supabase.co/storage/v1/object/public/members/thumb/N4R2421C.jpg",
-        "contact": {
-          "phone": "02-784-6550",
-          "email": "parkdukhyum@naver.com",
-          "room_no": "604호"
-        },
-        "staff": {
-          "aide": "사정아, 유대종",
-          "chief_secretary": "신송규, 이동구",
-          "secretary": "한상관, 장영란, 임성민, 송혁준, 김현주"
-        }
-      },
-      {
         "member_id": "VA04150X",
         "name": "박상웅",
         "hanja_name": "朴相雄",
@@ -7888,25 +7869,6 @@
           "aide": "서지원, 송동민",
           "chief_secretary": "송창현, 조형연",
           "secretary": "김영진, 유지현, 김현지, 류오선, 윤성용"
-        }
-      },
-      {
-        "member_id": "S824682L",
-        "name": "박홍근",
-        "hanja_name": "朴洪根",
-        "party": "더불어민주당",
-        "district": "서울 중랑구을",
-        "role": "위원",
-        "photo_url": "https://abzpnwujausyyxxwyscb.supabase.co/storage/v1/object/public/members/thumb/S824682L.jpg",
-        "contact": {
-          "phone": "02-784-8370",
-          "email": "maumgil88@gmail.com",
-          "room_no": "641호"
-        },
-        "staff": {
-          "aide": "나바다, 천준호",
-          "chief_secretary": "김동균, 장서현",
-          "secretary": "최광원, 곽동현, 이장용, 김수진"
         }
       },
       {
@@ -8043,6 +8005,25 @@
         }
       },
       {
+        "member_id": "TJW93720",
+        "name": "전용기",
+        "hanja_name": "田溶冀",
+        "party": "더불어민주당",
+        "district": "경기 화성시정",
+        "role": "위원",
+        "photo_url": "https://abzpnwujausyyxxwyscb.supabase.co/storage/v1/object/public/members/thumb/TJW93720.jpg",
+        "contact": {
+          "phone": "02-784-2843",
+          "email": "braveplane@gmail.com",
+          "room_no": "1001호"
+        },
+        "staff": {
+          "aide": "강병정, 김태완",
+          "chief_secretary": "김성준, 이원준",
+          "secretary": "송지현, 조유리, 임성호, 김미소, 박찬형"
+        }
+      },
+      {
         "member_id": "XG348314",
         "name": "정춘생",
         "hanja_name": "鄭春生",
@@ -8059,6 +8040,25 @@
           "aide": "백수현, 신수진",
           "chief_secretary": "구윤아, 김세은, 우수연",
           "secretary": "김현숙, 서규성, 변윤섭, 배승현, 임지은"
+        }
+      },
+      {
+        "member_id": "GJK57930",
+        "name": "주진우",
+        "hanja_name": "朱晋佑",
+        "party": "국민의힘",
+        "district": "부산 해운대구갑",
+        "role": "위원",
+        "photo_url": "https://abzpnwujausyyxxwyscb.supabase.co/storage/v1/object/public/members/thumb/GJK57930.jpg",
+        "contact": {
+          "phone": "02-784-9423",
+          "email": "joo_jinwoo@naver.com",
+          "room_no": "339호"
+        },
+        "staff": {
+          "aide": "이시우, 장태준",
+          "chief_secretary": "김대원, 소재평",
+          "secretary": "최주연, 강지수, 김재헌, 최해인, 김도희"
         }
       },
       {
@@ -8171,16 +8171,6 @@
         "secretary": "박종성, 정찬길, 정우림, 고상영, 송예진"
       },
       {
-        "member_name": "박덕흠",
-        "party": "국민의힘",
-        "room_no": "604호",
-        "phone": "02-784-6550",
-        "email": "parkdukhyum@naver.com",
-        "aide": "사정아, 유대종",
-        "chief_secretary": "신송규, 이동구",
-        "secretary": "한상관, 장영란, 임성민, 송혁준, 김현주"
-      },
-      {
         "member_name": "박상웅",
         "party": "국민의힘",
         "room_no": "828호",
@@ -8209,16 +8199,6 @@
         "aide": "서지원, 송동민",
         "chief_secretary": "송창현, 조형연",
         "secretary": "김영진, 유지현, 김현지, 류오선, 윤성용"
-      },
-      {
-        "member_name": "박홍근",
-        "party": "더불어민주당",
-        "room_no": "641호",
-        "phone": "02-784-8370",
-        "email": "maumgil88@gmail.com",
-        "aide": "나바다, 천준호",
-        "chief_secretary": "김동균, 장서현",
-        "secretary": "최광원, 곽동현, 이장용, 김수진"
       },
       {
         "member_name": "서명옥",
@@ -8301,6 +8281,16 @@
         "secretary": "김준성, 임희식, 서호영, 박서연, 이예진"
       },
       {
+        "member_name": "전용기",
+        "party": "더불어민주당",
+        "room_no": "1001호",
+        "phone": "02-784-2843",
+        "email": "braveplane@gmail.com",
+        "aide": "강병정, 김태완",
+        "chief_secretary": "김성준, 이원준",
+        "secretary": "송지현, 조유리, 임성호, 김미소, 박찬형"
+      },
+      {
         "member_name": "정춘생",
         "party": "조국혁신당",
         "room_no": "513호",
@@ -8309,6 +8299,16 @@
         "aide": "백수현, 신수진",
         "chief_secretary": "구윤아, 김세은, 우수연",
         "secretary": "김현숙, 서규성, 변윤섭, 배승현, 임지은"
+      },
+      {
+        "member_name": "주진우",
+        "party": "국민의힘",
+        "room_no": "339호",
+        "phone": "02-784-9423",
+        "email": "joo_jinwoo@naver.com",
+        "aide": "이시우, 장태준",
+        "chief_secretary": "김대원, 소재평",
+        "secretary": "최주연, 강지수, 김재헌, 최해인, 김도희"
       },
       {
         "member_name": "주호영",
@@ -8439,22 +8439,6 @@
           "DEPT_CD": "9700480",
           "DEPT_NM": "행정안전위원회",
           "JOB_RES_NM": "위원",
-          "HG_NM": "박덕흠",
-          "ORIG_NM": "충북 보은군옥천군영동군괴산군",
-          "POLY_NM": "국민의힘",
-          "ASSEM_TEL": "02-784-6550",
-          "ASSEM_EMAIL": "parkdukhyum@naver.com",
-          "HJ_NM": "朴德欽",
-          "ROOM_NO": "604호",
-          "STAFF": "사정아, 유대종",
-          "SECRETARY": "신송규, 이동구",
-          "SECRETARY2": "한상관, 장영란, 임성민, 송혁준, 김현주",
-          "MONA_CD": "N4R2421C"
-        },
-        {
-          "DEPT_CD": "9700480",
-          "DEPT_NM": "행정안전위원회",
-          "JOB_RES_NM": "위원",
           "HG_NM": "박상웅",
           "ORIG_NM": "경남 밀양시의령군함안군창녕군",
           "POLY_NM": "국민의힘",
@@ -8498,22 +8482,6 @@
           "SECRETARY": "송창현, 조형연",
           "SECRETARY2": "김영진, 유지현, 김현지, 류오선, 윤성용",
           "MONA_CD": "6AU2417B"
-        },
-        {
-          "DEPT_CD": "9700480",
-          "DEPT_NM": "행정안전위원회",
-          "JOB_RES_NM": "위원",
-          "HG_NM": "박홍근",
-          "ORIG_NM": "서울 중랑구을",
-          "POLY_NM": "더불어민주당",
-          "ASSEM_TEL": "02-784-8370",
-          "ASSEM_EMAIL": "maumgil88@gmail.com",
-          "HJ_NM": "朴洪根",
-          "ROOM_NO": "641호",
-          "STAFF": "나바다, 천준호",
-          "SECRETARY": "김동균, 장서현",
-          "SECRETARY2": "최광원, 곽동현, 이장용, 김수진",
-          "MONA_CD": "S824682L"
         },
         {
           "DEPT_CD": "9700480",
@@ -8647,6 +8615,22 @@
           "DEPT_CD": "9700480",
           "DEPT_NM": "행정안전위원회",
           "JOB_RES_NM": "위원",
+          "HG_NM": "전용기",
+          "ORIG_NM": "경기 화성시정",
+          "POLY_NM": "더불어민주당",
+          "ASSEM_TEL": "02-784-2843",
+          "ASSEM_EMAIL": "braveplane@gmail.com",
+          "HJ_NM": "田溶冀",
+          "ROOM_NO": "1001호",
+          "STAFF": "강병정, 김태완",
+          "SECRETARY": "김성준, 이원준",
+          "SECRETARY2": "송지현, 조유리, 임성호, 김미소, 박찬형",
+          "MONA_CD": "TJW93720"
+        },
+        {
+          "DEPT_CD": "9700480",
+          "DEPT_NM": "행정안전위원회",
+          "JOB_RES_NM": "위원",
           "HG_NM": "정춘생",
           "ORIG_NM": "비례대표",
           "POLY_NM": "조국혁신당",
@@ -8658,6 +8642,22 @@
           "SECRETARY": "구윤아, 김세은, 우수연",
           "SECRETARY2": "김현숙, 서규성, 변윤섭, 배승현, 임지은",
           "MONA_CD": "XG348314"
+        },
+        {
+          "DEPT_CD": "9700480",
+          "DEPT_NM": "행정안전위원회",
+          "JOB_RES_NM": "위원",
+          "HG_NM": "주진우",
+          "ORIG_NM": "부산 해운대구갑",
+          "POLY_NM": "국민의힘",
+          "ASSEM_TEL": "02-784-9423",
+          "ASSEM_EMAIL": "joo_jinwoo@naver.com",
+          "HJ_NM": "朱晋佑",
+          "ROOM_NO": "339호",
+          "STAFF": "이시우, 장태준",
+          "SECRETARY": "김대원, 소재평",
+          "SECRETARY2": "최주연, 강지수, 김재헌, 최해인, 김도희",
+          "MONA_CD": "GJK57930"
         },
         {
           "DEPT_CD": "9700480",
@@ -8709,7 +8709,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.326Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   },
   {
     "dept_cd": "9700513",
@@ -8734,7 +8734,7 @@
         "room_no": "543호"
       },
       "staff": {
-        "aide": "박충훈, 이성용",
+        "aide": "박충훈",
         "chief_secretary": "김수철, 김홍일",
         "secretary": "고나형, 기영기, 서다은, 안지민"
       }
@@ -9105,7 +9105,7 @@
         "room_no": "543호",
         "phone": "02-784-1366",
         "email": "leejjlaw@gmail.com",
-        "aide": "박충훈, 이성용",
+        "aide": "박충훈",
         "chief_secretary": "김수철, 김홍일",
         "secretary": "고나형, 기영기, 서다은, 안지민"
       },
@@ -9327,7 +9327,7 @@
           "ASSEM_EMAIL": "leejjlaw@gmail.com",
           "HJ_NM": "李在汀",
           "ROOM_NO": "543호",
-          "STAFF": "박충훈, 이성용",
+          "STAFF": "박충훈",
           "SECRETARY": "김수철, 김홍일",
           "SECRETARY2": "고나형, 기영기, 서다은, 안지민",
           "MONA_CD": "UQ282145"
@@ -9462,7 +9462,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.326Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   },
   {
     "dept_cd": "9700408",
@@ -10350,7 +10350,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.326Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   },
   {
     "dept_cd": "9700481",
@@ -10722,7 +10722,7 @@
         "staff": {
           "aide": "강나루, 서동호",
           "chief_secretary": "신지수",
-          "secretary": "조욱, 김예닮, 김현미, 이승준"
+          "secretary": "조욱, 김예닮, 이연지, 김현미, 이승준"
         }
       },
       {
@@ -11010,7 +11010,7 @@
         "email": "eunsu.asan@gmail.com",
         "aide": "강나루, 서동호",
         "chief_secretary": "신지수",
-        "secretary": "조욱, 김예닮, 김현미, 이승준"
+        "secretary": "조욱, 김예닮, 이연지, 김현미, 이승준"
       },
       {
         "member_name": "정진욱",
@@ -11378,7 +11378,7 @@
           "ROOM_NO": "1005호",
           "STAFF": "강나루, 서동호",
           "SECRETARY": "신지수",
-          "SECRETARY2": "조욱, 김예닮, 김현미, 이승준",
+          "SECRETARY2": "조욱, 김예닮, 이연지, 김현미, 이승준",
           "MONA_CD": "FYG6302V"
         },
         {
@@ -11463,7 +11463,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.326Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   },
   {
     "dept_cd": "9700341",
@@ -12576,7 +12576,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.326Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   },
   {
     "dept_cd": "9700585",
@@ -12663,7 +12663,7 @@
         "staff": {
           "aide": "오기철, 이지현",
           "chief_secretary": "정고은나래, 정희영",
-          "secretary": "장상호, 박세영, 김슬찬, 조은이"
+          "secretary": "장상호, 박세영, 김슬찬, 조은이, 김규리"
         }
       },
       {
@@ -12795,7 +12795,7 @@
         },
         "staff": {
           "aide": "김광인, 채영권",
-          "chief_secretary": "남윤경, 송현제",
+          "chief_secretary": "송현제, 임창현",
           "secretary": "한진영, 김선아, 김지욱, 강슬기, 이휘연"
         }
       },
@@ -12872,7 +12872,7 @@
         "staff": {
           "aide": "진병우, 허익수",
           "chief_secretary": "안지영, 한석",
-          "secretary": "안효직, 유진, 정유진, 민지호"
+          "secretary": "안효직, 유진, 김나영, 정유진, 민지호"
         }
       },
       {
@@ -13094,7 +13094,7 @@
         "email": "jongno.kwak@gmail.com",
         "aide": "오기철, 이지현",
         "chief_secretary": "정고은나래, 정희영",
-        "secretary": "장상호, 박세영, 김슬찬, 조은이"
+        "secretary": "장상호, 박세영, 김슬찬, 조은이, 김규리"
       },
       {
         "member_name": "김기현",
@@ -13183,7 +13183,7 @@
         "phone": "02-784-8975",
         "email": "nakw63@naver.com",
         "aide": "김광인, 채영권",
-        "chief_secretary": "남윤경, 송현제",
+        "chief_secretary": "송현제, 임창현",
         "secretary": "한진영, 김선아, 김지욱, 강슬기, 이휘연"
       },
       {
@@ -13224,7 +13224,7 @@
         "email": "new_ansan@naver.com",
         "aide": "진병우, 허익수",
         "chief_secretary": "안지영, 한석",
-        "secretary": "안효직, 유진, 정유진, 민지호"
+        "secretary": "안효직, 유진, 김나영, 정유진, 민지호"
       },
       {
         "member_name": "서왕진",
@@ -13374,7 +13374,7 @@
           "ROOM_NO": "327호",
           "STAFF": "오기철, 이지현",
           "SECRETARY": "정고은나래, 정희영",
-          "SECRETARY2": "장상호, 박세영, 김슬찬, 조은이",
+          "SECRETARY2": "장상호, 박세영, 김슬찬, 조은이, 김규리",
           "MONA_CD": "FIE6569O"
         },
         {
@@ -13517,7 +13517,7 @@
           "HJ_NM": "羅景垣",
           "ROOM_NO": "706호",
           "STAFF": "김광인, 채영권",
-          "SECRETARY": "남윤경, 송현제",
+          "SECRETARY": "송현제, 임창현",
           "SECRETARY2": "한진영, 김선아, 김지욱, 강슬기, 이휘연",
           "MONA_CD": "SLW27496"
         },
@@ -13582,7 +13582,7 @@
           "ROOM_NO": "930호",
           "STAFF": "진병우, 허익수",
           "SECRETARY": "안지영, 한석",
-          "SECRETARY2": "안효직, 유진, 정유진, 민지호",
+          "SECRETARY2": "안효직, 유진, 김나영, 정유진, 민지호",
           "MONA_CD": "E2B3753X"
         },
         {
@@ -13779,7 +13779,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.326Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   },
   {
     "dept_cd": "9700407",
@@ -13923,7 +13923,7 @@
         "staff": {
           "aide": "",
           "chief_secretary": "",
-          "secretary": ", 박미순"
+          "secretary": ""
         }
       },
       {
@@ -14019,6 +14019,25 @@
           "aide": "신희성, 홍헌영",
           "chief_secretary": "이민주",
           "secretary": "예성민, 이수빈, 김재현, 이지아, 김종현"
+        }
+      },
+      {
+        "member_id": "S824682L",
+        "name": "박홍근",
+        "hanja_name": "朴洪根",
+        "party": "더불어민주당",
+        "district": "서울 중랑구을",
+        "role": "위원",
+        "photo_url": "https://abzpnwujausyyxxwyscb.supabase.co/storage/v1/object/public/members/thumb/S824682L.jpg",
+        "contact": {
+          "phone": "02-784-8370",
+          "email": "maumgil88@gmail.com",
+          "room_no": "641호"
+        },
+        "staff": {
+          "aide": "나바다, 천준호",
+          "chief_secretary": "김동균, 장서현",
+          "secretary": "최광원, 곽동현, 이장용, 김수진"
         }
       },
       {
@@ -14231,25 +14250,6 @@
         }
       },
       {
-        "member_id": "TJW93720",
-        "name": "전용기",
-        "hanja_name": "田溶冀",
-        "party": "더불어민주당",
-        "district": "경기 화성시정",
-        "role": "위원",
-        "photo_url": "https://abzpnwujausyyxxwyscb.supabase.co/storage/v1/object/public/members/thumb/TJW93720.jpg",
-        "contact": {
-          "phone": "02-784-2843",
-          "email": "braveplane@gmail.com",
-          "room_no": "1001호"
-        },
-        "staff": {
-          "aide": "강병정, 김태완",
-          "chief_secretary": "김성준, 이원준",
-          "secretary": "송지현, 조유리, 임성호, 김미소, 박찬형"
-        }
-      },
-      {
         "member_id": "LT72093S",
         "name": "정일영",
         "hanja_name": "鄭日永",
@@ -14403,7 +14403,7 @@
         "email": "015miae@naver.com",
         "aide": "",
         "chief_secretary": "",
-        "secretary": ", 박미순"
+        "secretary": ""
       },
       {
         "member_name": "김은혜",
@@ -14454,6 +14454,16 @@
         "aide": "신희성, 홍헌영",
         "chief_secretary": "이민주",
         "secretary": "예성민, 이수빈, 김재현, 이지아, 김종현"
+      },
+      {
+        "member_name": "박홍근",
+        "party": "더불어민주당",
+        "room_no": "641호",
+        "phone": "02-784-8370",
+        "email": "maumgil88@gmail.com",
+        "aide": "나바다, 천준호",
+        "chief_secretary": "김동균, 장서현",
+        "secretary": "최광원, 곽동현, 이장용, 김수진"
       },
       {
         "member_name": "복기왕",
@@ -14584,16 +14594,6 @@
         "aide": "김민홍, 최혜원",
         "chief_secretary": "백정기, 오인숙",
         "secretary": "김민철, 김창관, 성현성, 공오윤, 이종원"
-      },
-      {
-        "member_name": "전용기",
-        "party": "더불어민주당",
-        "room_no": "1001호",
-        "phone": "02-784-2843",
-        "email": "braveplane@gmail.com",
-        "aide": "강병정, 김태완",
-        "chief_secretary": "김성준, 이원준",
-        "secretary": "송지현, 조유리, 임성호, 김미소, 박찬형"
       },
       {
         "member_name": "정동만",
@@ -14741,7 +14741,7 @@
           "ROOM_NO": "716호",
           "STAFF": null,
           "SECRETARY": null,
-          "SECRETARY2": ", 박미순",
+          "SECRETARY2": null,
           "MONA_CD": "3BC6890E"
         },
         {
@@ -14823,6 +14823,22 @@
           "SECRETARY": "이민주",
           "SECRETARY2": "예성민, 이수빈, 김재현, 이지아, 김종현",
           "MONA_CD": "GOC54665"
+        },
+        {
+          "DEPT_CD": "9700407",
+          "DEPT_NM": "국토교통위원회",
+          "JOB_RES_NM": "위원",
+          "HG_NM": "박홍근",
+          "ORIG_NM": "서울 중랑구을",
+          "POLY_NM": "더불어민주당",
+          "ASSEM_TEL": "02-784-8370",
+          "ASSEM_EMAIL": "maumgil88@gmail.com",
+          "HJ_NM": "朴洪根",
+          "ROOM_NO": "641호",
+          "STAFF": "나바다, 천준호",
+          "SECRETARY": "김동균, 장서현",
+          "SECRETARY2": "최광원, 곽동현, 이장용, 김수진",
+          "MONA_CD": "S824682L"
         },
         {
           "DEPT_CD": "9700407",
@@ -15035,22 +15051,6 @@
         {
           "DEPT_CD": "9700407",
           "DEPT_NM": "국토교통위원회",
-          "JOB_RES_NM": "위원",
-          "HG_NM": "전용기",
-          "ORIG_NM": "경기 화성시정",
-          "POLY_NM": "더불어민주당",
-          "ASSEM_TEL": "02-784-2843",
-          "ASSEM_EMAIL": "braveplane@gmail.com",
-          "HJ_NM": "田溶冀",
-          "ROOM_NO": "1001호",
-          "STAFF": "강병정, 김태완",
-          "SECRETARY": "김성준, 이원준",
-          "SECRETARY2": "송지현, 조유리, 임성호, 김미소, 박찬형",
-          "MONA_CD": "TJW93720"
-        },
-        {
-          "DEPT_CD": "9700407",
-          "DEPT_NM": "국토교통위원회",
           "JOB_RES_NM": "간사",
           "HG_NM": "정동만",
           "ORIG_NM": "부산 기장군",
@@ -15162,7 +15162,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.326Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   },
   {
     "dept_cd": "9700047",
@@ -15735,7 +15735,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.326Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   },
   {
     "dept_cd": "9700586",
@@ -15782,7 +15782,7 @@
         "staff": {
           "aide": "최근대",
           "chief_secretary": "조중엽, 최우찬",
-          "secretary": "임계영, 장은성, 김성열, 허은서"
+          "secretary": "임계영, 장은성, 김성열, 허은서, 정성희"
         }
       },
       {
@@ -15822,7 +15822,7 @@
         "staff": {
           "aide": "오기철, 이지현",
           "chief_secretary": "정고은나래, 정희영",
-          "secretary": "장상호, 박세영, 김슬찬, 조은이"
+          "secretary": "장상호, 박세영, 김슬찬, 조은이, 김규리"
         }
       },
       {
@@ -16031,7 +16031,7 @@
         "staff": {
           "aide": "강나루, 서동호",
           "chief_secretary": "신지수",
-          "secretary": "조욱, 김예닮, 김현미, 이승준"
+          "secretary": "조욱, 김예닮, 이연지, 김현미, 이승준"
         }
       },
       {
@@ -16082,7 +16082,7 @@
         "email": "335kang@naver.com",
         "aide": "최근대",
         "chief_secretary": "조중엽, 최우찬",
-        "secretary": "임계영, 장은성, 김성열, 허은서"
+        "secretary": "임계영, 장은성, 김성열, 허은서, 정성희"
       },
       {
         "member_name": "곽상언",
@@ -16092,7 +16092,7 @@
         "email": "jongno.kwak@gmail.com",
         "aide": "오기철, 이지현",
         "chief_secretary": "정고은나래, 정희영",
-        "secretary": "장상호, 박세영, 김슬찬, 조은이"
+        "secretary": "장상호, 박세영, 김슬찬, 조은이, 김규리"
       },
       {
         "member_name": "김건",
@@ -16222,7 +16222,7 @@
         "email": "eunsu.asan@gmail.com",
         "aide": "강나루, 서동호",
         "chief_secretary": "신지수",
-        "secretary": "조욱, 김예닮, 김현미, 이승준"
+        "secretary": "조욱, 김예닮, 이연지, 김현미, 이승준"
       },
       {
         "member_name": "정춘생",
@@ -16272,7 +16272,7 @@
           "ROOM_NO": "335호",
           "STAFF": "최근대",
           "SECRETARY": "조중엽, 최우찬",
-          "SECRETARY2": "임계영, 장은성, 김성열, 허은서",
+          "SECRETARY2": "임계영, 장은성, 김성열, 허은서, 정성희",
           "MONA_CD": "NQO7187X"
         },
         {
@@ -16288,7 +16288,7 @@
           "ROOM_NO": "327호",
           "STAFF": "오기철, 이지현",
           "SECRETARY": "정고은나래, 정희영",
-          "SECRETARY2": "장상호, 박세영, 김슬찬, 조은이",
+          "SECRETARY2": "장상호, 박세영, 김슬찬, 조은이, 김규리",
           "MONA_CD": "FIE6569O"
         },
         {
@@ -16496,7 +16496,7 @@
           "ROOM_NO": "1005호",
           "STAFF": "강나루, 서동호",
           "SECRETARY": "신지수",
-          "SECRETARY2": "조욱, 김예닮, 김현미, 이승준",
+          "SECRETARY2": "조욱, 김예닮, 이연지, 김현미, 이승준",
           "MONA_CD": "FYG6302V"
         },
         {
@@ -16533,7 +16533,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.326Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   },
   {
     "dept_cd": "9700049",
@@ -16560,7 +16560,7 @@
       "staff": {
         "aide": "김규범, 정효진",
         "chief_secretary": "김관수, 장강빈",
-        "secretary": "나유경, 손서현, 전희수, 유정희, 이하린"
+        "secretary": "나유경, 손서현, 김상주, 유정희, 이하린"
       }
     },
     "secretaries": [
@@ -16828,7 +16828,7 @@
         },
         "staff": {
           "aide": "김광인, 채영권",
-          "chief_secretary": "남윤경, 송현제",
+          "chief_secretary": "송현제, 임창현",
           "secretary": "한진영, 김선아, 김지욱, 강슬기, 이휘연"
         }
       },
@@ -17616,7 +17616,7 @@
         "phone": "02-784-8975",
         "email": "nakw63@naver.com",
         "aide": "김광인, 채영권",
-        "chief_secretary": "남윤경, 송현제",
+        "chief_secretary": "송현제, 임창현",
         "secretary": "한진영, 김선아, 김지욱, 강슬기, 이휘연"
       },
       {
@@ -17817,7 +17817,7 @@
         "email": "hanamkap@gmail.com",
         "aide": "김규범, 정효진",
         "chief_secretary": "김관수, 장강빈",
-        "secretary": "나유경, 손서현, 전희수, 유정희, 이하린"
+        "secretary": "나유경, 손서현, 김상주, 유정희, 이하린"
       },
       {
         "member_name": "이기헌",
@@ -18202,7 +18202,7 @@
           "HJ_NM": "羅景垣",
           "ROOM_NO": "706호",
           "STAFF": "김광인, 채영권",
-          "SECRETARY": "남윤경, 송현제",
+          "SECRETARY": "송현제, 임창현",
           "SECRETARY2": "한진영, 김선아, 김지욱, 강슬기, 이휘연",
           "MONA_CD": "SLW27496"
         },
@@ -18523,7 +18523,7 @@
           "ROOM_NO": "701호",
           "STAFF": "김규범, 정효진",
           "SECRETARY": "김관수, 장강빈",
-          "SECRETARY2": "나유경, 손서현, 전희수, 유정희, 이하린",
+          "SECRETARY2": "나유경, 손서현, 김상주, 유정희, 이하린",
           "MONA_CD": "4A067125"
         },
         {
@@ -18816,7 +18816,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.326Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   },
   {
     "dept_cd": "9700572",
@@ -18997,7 +18997,7 @@
         },
         "staff": {
           "aide": "김종현, 박범영",
-          "chief_secretary": "김정규",
+          "chief_secretary": "김정규, 한승주",
           "secretary": "박명서, 나종국, 김율, 황현규, 윤정민"
         }
       },
@@ -19261,7 +19261,7 @@
         "phone": "02-784-3161",
         "email": "734ssj@gmail.com",
         "aide": "김종현, 박범영",
-        "chief_secretary": "김정규",
+        "chief_secretary": "김정규, 한승주",
         "secretary": "박명서, 나종국, 김율, 황현규, 윤정민"
       },
       {
@@ -19509,7 +19509,7 @@
           "HJ_NM": "宋錫俊",
           "ROOM_NO": "734호",
           "STAFF": "김종현, 박범영",
-          "SECRETARY": "김정규",
+          "SECRETARY": "김정규, 한승주",
           "SECRETARY2": "박명서, 나종국, 김율, 황현규, 윤정민",
           "MONA_CD": "CNW5754J"
         },
@@ -19659,7 +19659,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.326Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   },
   {
     "dept_cd": "9700600",
@@ -20502,7 +20502,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.326Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   },
   {
     "dept_cd": "9700581",
@@ -20529,7 +20529,7 @@
       "staff": {
         "aide": "김정일, 장준명",
         "chief_secretary": "신동승",
-        "secretary": "방나래, 정희돈, 김원준"
+        "secretary": "방나래, 정희돈, 김원준, 노하은"
       }
     },
     "secretaries": [
@@ -20883,7 +20883,7 @@
         "email": "7844861@naver.com",
         "aide": "김정일, 장준명",
         "chief_secretary": "신동승",
-        "secretary": "방나래, 정희돈, 김원준"
+        "secretary": "방나래, 정희돈, 김원준, 노하은"
       },
       {
         "member_name": "전종덕",
@@ -21099,7 +21099,7 @@
           "ROOM_NO": "941호",
           "STAFF": "김정일, 장준명",
           "SECRETARY": "신동승",
-          "SECRETARY2": "방나래, 정희돈, 김원준",
+          "SECRETARY2": "방나래, 정희돈, 김원준, 노하은",
           "MONA_CD": "9VR65006"
         },
         {
@@ -21120,6 +21120,6 @@
         }
       ]
     },
-    "updated_at": "2026-12-08T06:11:56.326Z"
+    "updated_at": "2026-12-11T09:20:39.792Z"
   }
 ]
