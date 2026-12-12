@@ -3,21 +3,21 @@
     {
       "channelName": "김두일tv",
       "title": "토요라이브 269회: 김작가에게 무엇이든 물어보세요",
-      "viewers": 3168,
+      "viewers": 3179,
       "thumbnail": "https://i.ytimg.com/vi/BGP2a0hZ0fQ/maxresdefault.jpg?v=6b1ca61a",
       "liveUrl": "https://www.youtube.com/watch?v=BGP2a0hZ0fQ"
     },
     {
       "channelName": "강성범tv",
       "title": "[대천 라이브] 우럭낚시, 리턴 투 푸바호",
-      "viewers": 258,
+      "viewers": 342,
       "thumbnail": "https://i.ytimg.com/vi/T16wsRlJ4hg/maxresdefault.jpg?v=6b1cc745",
       "liveUrl": "https://www.youtube.com/watch?v=T16wsRlJ4hg"
     },
     {
       "channelName": "고발뉴스TV",
       "title": "하이라이트] 한준호 청문회 넘어섰다..국민의힘-조국혁신당 원팀 어느 정도?",
-      "viewers": 242,
+      "viewers": 228,
       "thumbnail": "https://i.ytimg.com/vi/ntR1ShKNyGk/maxresdefault.jpg?v=6b1ba652",
       "liveUrl": "https://www.youtube.com/watch?v=ntR1ShKNyGk"
     }
@@ -26,31 +26,38 @@
     {
       "channelName": "전광훈TV02",
       "title": "[광화문 현장 LIVE] 2026 12.12 국민대회, \"이재명은 하야하라!!\" - 2026.12.12",
-      "viewers": 2835,
+      "viewers": 2845,
       "thumbnail": "https://i.ytimg.com/vi/Q6MOE9X8Bxk/maxresdefault.jpg?v=6b1c2433",
       "liveUrl": "https://www.youtube.com/watch?v=Q6MOE9X8Bxk"
     },
     {
-      "channelName": "김사랑작가tv",
-      "title": "울산 상공회의소2) 이재명 탈옥법  #조희대 탄핵#규탄대회#국힘 #장동혁#주진우#김민수#김장겸#이진숙#김태규#박성민#한기호#한동훈",
-      "viewers": 202,
-      "thumbnail": "https://i.ytimg.com/vi/33ujQ4FO90E/maxresdefault.jpg?v=1",
-      "liveUrl": "https://www.youtube.com/watch?v=33ujQ4FO90E"
-    },
-    {
       "channelName": "젊은시각",
       "title": "[🔴LIVE]12.12 분노! 자유우파청년연합 행진 시청역ㅣ가자 청와대로!!",
-      "viewers": 158,
+      "viewers": 269,
       "thumbnail": "https://i.ytimg.com/vi/e0eoj_jvJvA/maxresdefault.jpg?v=6b1cb787",
       "liveUrl": "https://www.youtube.com/watch?v=e0eoj_jvJvA"
     },
     {
+      "channelName": "김사랑작가tv",
+      "title": "울산 상공회의소2) 이재명 탈옥법  #조희대 탄핵#규탄대회#국힘 #장동혁#주진우#김민수#김장겸#이진숙#김태규#박성민#한기호#한동훈",
+      "viewers": 259,
+      "thumbnail": "https://i.ytimg.com/vi/33ujQ4FO90E/maxresdefault.jpg?v=2",
+      "liveUrl": "https://www.youtube.com/watch?v=33ujQ4FO90E"
+    },
+    {
       "channelName": "뉴스엔진 정답은없다",
       "title": "[🔴LIVE] 조희대 탄핵! TV토론회 한동훈 판정승! / 대학가 시국선언! 이재명과 민주당 식겁!! / 호응하는 한동훈! 대학가에서도 대선주자 1위!!",
-      "viewers": 111,
+      "viewers": 102,
       "thumbnail": "https://i.ytimg.com/vi/nIKYPysCMj8/maxresdefault.jpg?v=6b1cadec",
       "liveUrl": "https://www.youtube.com/watch?v=nIKYPysCMj8"
+    },
+    {
+      "channelName": "청년의소리TV",
+      "title": "[LIVE] 대한민국 삼권분립은  사망했습니다. 그 죄를 물으러 청와대로 행진합니다. 청년단체 연합 행진",
+      "viewers": 97,
+      "thumbnail": "https://i.ytimg.com/vi/KpFLSwyDmMY/maxresdefault.jpg?v=6b1ccac4",
+      "liveUrl": "https://www.youtube.com/watch?v=KpFLSwyDmMY"
     }
   ],
-  "updatedAt": "2026-12-12T04:15:41.006Z"
+  "updatedAt": "2026-12-12T04:20:45.973Z"
 }
