@@ -1290,7 +1290,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   },
   {
     "dept_cd": "9700006",
@@ -2133,7 +2133,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   },
   {
     "dept_cd": "9700008",
@@ -3246,7 +3246,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   },
   {
     "dept_cd": "9700590",
@@ -4269,7 +4269,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   },
   {
     "dept_cd": "9700512",
@@ -5022,7 +5022,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   },
   {
     "dept_cd": "9700479",
@@ -5910,7 +5910,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   },
   {
     "dept_cd": "9700409",
@@ -6888,7 +6888,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   },
   {
     "dept_cd": "9700019",
@@ -6976,6 +6976,25 @@
           "aide": "최근대",
           "chief_secretary": "조중엽, 최우찬",
           "secretary": "임계영, 장은성, 김성열, 허은서, 정성희"
+        }
+      },
+      {
+        "member_id": "MLH1404S",
+        "name": "김민석",
+        "hanja_name": "金民錫",
+        "party": "더불어민주당",
+        "district": "서울 영등포구을",
+        "role": "위원",
+        "photo_url": "https://abzpnwujausyyxxwyscb.supabase.co/storage/v1/object/public/members/thumb/MLH1404S.jpg",
+        "contact": {
+          "phone": "02-784-2390",
+          "email": "newkms2030@gmail.com",
+          "room_no": "506호"
+        },
+        "staff": {
+          "aide": "이주헌",
+          "chief_secretary": "김종대, 송종무",
+          "secretary": "이진주, 문영백, 이지오, 이민경"
         }
       },
       {
@@ -7131,25 +7150,6 @@
         }
       },
       {
-        "member_id": "K5F2023J",
-        "name": "이학영",
-        "hanja_name": "李學永",
-        "party": "더불어민주당",
-        "district": "경기 군포시",
-        "role": "위원",
-        "photo_url": "https://abzpnwujausyyxxwyscb.supabase.co/storage/v1/object/public/members/thumb/K5F2023J.jpg",
-        "contact": {
-          "phone": "02-784-8051",
-          "email": "youngcamp1@gmail.com",
-          "room_no": "331호"
-        },
-        "staff": {
-          "aide": "",
-          "chief_secretary": "",
-          "secretary": ""
-        }
-      },
-      {
         "member_id": "A494529E",
         "name": "천준호",
         "hanja_name": "千俊鎬",
@@ -7236,6 +7236,16 @@
         "aide": "최근대",
         "chief_secretary": "조중엽, 최우찬",
         "secretary": "임계영, 장은성, 김성열, 허은서, 정성희"
+      },
+      {
+        "member_name": "김민석",
+        "party": "더불어민주당",
+        "room_no": "506호",
+        "phone": "02-784-2390",
+        "email": "newkms2030@gmail.com",
+        "aide": "이주헌",
+        "chief_secretary": "김종대, 송종무",
+        "secretary": "이진주, 문영백, 이지오, 이민경"
       },
       {
         "member_name": "김병기",
@@ -7328,16 +7338,6 @@
         "secretary": "박상욱, 전지선, 조우주, 이재영, 김지현"
       },
       {
-        "member_name": "이학영",
-        "party": "더불어민주당",
-        "room_no": "331호",
-        "phone": "02-784-8051",
-        "email": "youngcamp1@gmail.com",
-        "aide": "",
-        "chief_secretary": "",
-        "secretary": ""
-      },
-      {
         "member_name": "임종득",
         "party": "국민의힘",
         "room_no": "909호",
@@ -7427,6 +7427,22 @@
           "SECRETARY": "조중엽, 최우찬",
           "SECRETARY2": "임계영, 장은성, 김성열, 허은서, 정성희",
           "MONA_CD": "NQO7187X"
+        },
+        {
+          "DEPT_CD": "9700019",
+          "DEPT_NM": "국방위원회",
+          "JOB_RES_NM": "위원",
+          "HG_NM": "김민석",
+          "ORIG_NM": "서울 영등포구을",
+          "POLY_NM": "더불어민주당",
+          "ASSEM_TEL": "02-784-2390",
+          "ASSEM_EMAIL": "newkms2030@gmail.com",
+          "HJ_NM": "金民錫",
+          "ROOM_NO": "506호",
+          "STAFF": "이주헌",
+          "SECRETARY": "김종대, 송종무",
+          "SECRETARY2": "이진주, 문영백, 이지오, 이민경",
+          "MONA_CD": "MLH1404S"
         },
         {
           "DEPT_CD": "9700019",
@@ -7575,22 +7591,6 @@
         {
           "DEPT_CD": "9700019",
           "DEPT_NM": "국방위원회",
-          "JOB_RES_NM": "위원",
-          "HG_NM": "이학영",
-          "ORIG_NM": "경기 군포시",
-          "POLY_NM": "더불어민주당",
-          "ASSEM_TEL": "02-784-8051",
-          "ASSEM_EMAIL": "youngcamp1@gmail.com",
-          "HJ_NM": "李學永",
-          "ROOM_NO": "331호",
-          "STAFF": null,
-          "SECRETARY": null,
-          "SECRETARY2": null,
-          "MONA_CD": "K5F2023J"
-        },
-        {
-          "DEPT_CD": "9700019",
-          "DEPT_NM": "국방위원회",
           "JOB_RES_NM": "간사",
           "HG_NM": "임종득",
           "ORIG_NM": "경북 영주시영양군봉화군",
@@ -7686,7 +7686,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   },
   {
     "dept_cd": "9700480",
@@ -8709,7 +8709,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   },
   {
     "dept_cd": "9700513",
@@ -9462,7 +9462,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   },
   {
     "dept_cd": "9700408",
@@ -10350,7 +10350,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   },
   {
     "dept_cd": "9700481",
@@ -11463,7 +11463,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   },
   {
     "dept_cd": "9700341",
@@ -12576,7 +12576,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   },
   {
     "dept_cd": "9700585",
@@ -12686,25 +12686,6 @@
         }
       },
       {
-        "member_id": "MLH1404S",
-        "name": "김민석",
-        "hanja_name": "金民錫",
-        "party": "더불어민주당",
-        "district": "서울 영등포구을",
-        "role": "위원",
-        "photo_url": "https://abzpnwujausyyxxwyscb.supabase.co/storage/v1/object/public/members/thumb/MLH1404S.jpg",
-        "contact": {
-          "phone": "02-784-2390",
-          "email": "newkms2030@gmail.com",
-          "room_no": "506호"
-        },
-        "staff": {
-          "aide": "이주헌",
-          "chief_secretary": "김종대, 송종무",
-          "secretary": "이진주, 문영백, 이지오, 이민경"
-        }
-      },
-      {
         "member_id": "1SR94244",
         "name": "김소희",
         "hanja_name": "金素熙",
@@ -12795,7 +12776,7 @@
         },
         "staff": {
           "aide": "김광인, 채영권",
-          "chief_secretary": "송현제, 임창현",
+          "chief_secretary": "김경훈, 송현제, 임창현",
           "secretary": "한진영, 김선아, 김지욱, 강슬기, 이휘연"
         }
       },
@@ -13047,6 +13028,25 @@
         }
       },
       {
+        "member_id": "K5F2023J",
+        "name": "이학영",
+        "hanja_name": "李學永",
+        "party": "더불어민주당",
+        "district": "경기 군포시",
+        "role": "위원",
+        "photo_url": "https://abzpnwujausyyxxwyscb.supabase.co/storage/v1/object/public/members/thumb/K5F2023J.jpg",
+        "contact": {
+          "phone": "02-784-8051",
+          "email": "youngcamp1@gmail.com",
+          "room_no": "331호"
+        },
+        "staff": {
+          "aide": "",
+          "chief_secretary": "",
+          "secretary": ""
+        }
+      },
+      {
         "member_id": "EVH1507C",
         "name": "이헌승",
         "hanja_name": "李憲昇",
@@ -13105,16 +13105,6 @@
         "aide": "김용환, 황규환",
         "chief_secretary": "권영경, 김차영",
         "secretary": "이상찬, 류보라, 이소리, 허정범, 권기욱, 김정은"
-      },
-      {
-        "member_name": "김민석",
-        "party": "더불어민주당",
-        "room_no": "506호",
-        "phone": "02-784-2390",
-        "email": "newkms2030@gmail.com",
-        "aide": "이주헌",
-        "chief_secretary": "김종대, 송종무",
-        "secretary": "이진주, 문영백, 이지오, 이민경"
       },
       {
         "member_name": "김소희",
@@ -13183,7 +13173,7 @@
         "phone": "02-784-8975",
         "email": "nakw63@naver.com",
         "aide": "김광인, 채영권",
-        "chief_secretary": "송현제, 임창현",
+        "chief_secretary": "김경훈, 송현제, 임창현",
         "secretary": "한진영, 김선아, 김지욱, 강슬기, 이휘연"
       },
       {
@@ -13317,6 +13307,16 @@
         "secretary": "심다솔, 이광희, 김순희, 임도연, 황선경, 이진영"
       },
       {
+        "member_name": "이학영",
+        "party": "더불어민주당",
+        "room_no": "331호",
+        "phone": "02-784-8051",
+        "email": "youngcamp1@gmail.com",
+        "aide": "",
+        "chief_secretary": "",
+        "secretary": ""
+      },
+      {
         "member_name": "이헌승",
         "party": "국민의힘",
         "room_no": "425호",
@@ -13392,22 +13392,6 @@
           "SECRETARY": "권영경, 김차영",
           "SECRETARY2": "이상찬, 류보라, 이소리, 허정범, 권기욱, 김정은",
           "MONA_CD": "X7I4680R"
-        },
-        {
-          "DEPT_CD": "9700585",
-          "DEPT_NM": "기후에너지환경노동위원회",
-          "JOB_RES_NM": "위원",
-          "HG_NM": "김민석",
-          "ORIG_NM": "서울 영등포구을",
-          "POLY_NM": "더불어민주당",
-          "ASSEM_TEL": "02-784-2390",
-          "ASSEM_EMAIL": "newkms2030@gmail.com",
-          "HJ_NM": "金民錫",
-          "ROOM_NO": "506호",
-          "STAFF": "이주헌",
-          "SECRETARY": "김종대, 송종무",
-          "SECRETARY2": "이진주, 문영백, 이지오, 이민경",
-          "MONA_CD": "MLH1404S"
         },
         {
           "DEPT_CD": "9700585",
@@ -13517,7 +13501,7 @@
           "HJ_NM": "羅景垣",
           "ROOM_NO": "706호",
           "STAFF": "김광인, 채영권",
-          "SECRETARY": "송현제, 임창현",
+          "SECRETARY": "김경훈, 송현제, 임창현",
           "SECRETARY2": "한진영, 김선아, 김지욱, 강슬기, 이휘연",
           "MONA_CD": "SLW27496"
         },
@@ -13733,6 +13717,22 @@
           "DEPT_CD": "9700585",
           "DEPT_NM": "기후에너지환경노동위원회",
           "JOB_RES_NM": "위원",
+          "HG_NM": "이학영",
+          "ORIG_NM": "경기 군포시",
+          "POLY_NM": "더불어민주당",
+          "ASSEM_TEL": "02-784-8051",
+          "ASSEM_EMAIL": "youngcamp1@gmail.com",
+          "HJ_NM": "李學永",
+          "ROOM_NO": "331호",
+          "STAFF": null,
+          "SECRETARY": null,
+          "SECRETARY2": null,
+          "MONA_CD": "K5F2023J"
+        },
+        {
+          "DEPT_CD": "9700585",
+          "DEPT_NM": "기후에너지환경노동위원회",
+          "JOB_RES_NM": "위원",
           "HG_NM": "이헌승",
           "ORIG_NM": "부산 부산진구을",
           "POLY_NM": "국민의힘",
@@ -13779,7 +13779,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   },
   {
     "dept_cd": "9700407",
@@ -15162,7 +15162,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   },
   {
     "dept_cd": "9700047",
@@ -15735,7 +15735,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   },
   {
     "dept_cd": "9700586",
@@ -16533,7 +16533,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   },
   {
     "dept_cd": "9700049",
@@ -16828,7 +16828,7 @@
         },
         "staff": {
           "aide": "김광인, 채영권",
-          "chief_secretary": "송현제, 임창현",
+          "chief_secretary": "김경훈, 송현제, 임창현",
           "secretary": "한진영, 김선아, 김지욱, 강슬기, 이휘연"
         }
       },
@@ -17616,7 +17616,7 @@
         "phone": "02-784-8975",
         "email": "nakw63@naver.com",
         "aide": "김광인, 채영권",
-        "chief_secretary": "송현제, 임창현",
+        "chief_secretary": "김경훈, 송현제, 임창현",
         "secretary": "한진영, 김선아, 김지욱, 강슬기, 이휘연"
       },
       {
@@ -18202,7 +18202,7 @@
           "HJ_NM": "羅景垣",
           "ROOM_NO": "706호",
           "STAFF": "김광인, 채영권",
-          "SECRETARY": "송현제, 임창현",
+          "SECRETARY": "김경훈, 송현제, 임창현",
           "SECRETARY2": "한진영, 김선아, 김지욱, 강슬기, 이휘연",
           "MONA_CD": "SLW27496"
         },
@@ -18816,7 +18816,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   },
   {
     "dept_cd": "9700572",
@@ -19659,7 +19659,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   },
   {
     "dept_cd": "9700600",
@@ -20502,7 +20502,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   },
   {
     "dept_cd": "9700581",
@@ -21120,6 +21120,6 @@
         }
       ]
     },
-    "updated_at": "2026-12-11T09:20:39.792Z"
+    "updated_at": "2026-12-12T09:50:23.646Z"
   }
 ]
