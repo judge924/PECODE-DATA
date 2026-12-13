@@ -3,19 +3,26 @@
     {
       "channelName": "고발뉴스TV",
       "title": "하이라이트] 한준호 청문회 넘어섰다..국민의힘-조국혁신당 원팀 어느 정도?",
-      "viewers": 269,
+      "viewers": 277,
       "thumbnail": "https://i.ytimg.com/vi/ntR1ShKNyGk/maxresdefault.jpg?v=6b1ba652",
       "liveUrl": "https://www.youtube.com/watch?v=ntR1ShKNyGk"
+    },
+    {
+      "channelName": "띵굴TV",
+      "title": "[261214] 한준호 임명 강행?",
+      "viewers": 33,
+      "thumbnail": "https://i.ytimg.com/vi/QPFweiTfND4/maxresdefault.jpg?v=6b1f040c",
+      "liveUrl": "https://www.youtube.com/watch?v=QPFweiTfND4"
     }
   ],
   "right": [
     {
       "channelName": "전광훈TV02",
       "title": "[LIVE] 나라사랑 새벽 예배 (나를 지키는 신앙인가, 진리를 지키는 신앙인가?!) - 이영한 목사 2026.12.14.",
-      "viewers": 360,
-      "thumbnail": "https://i.ytimg.com/vi/jVCDTB-8uIA/maxresdefault.jpg?v=b",
+      "viewers": 329,
+      "thumbnail": "https://i.ytimg.com/vi/jVCDTB-8uIA/maxresdefault.jpg?v=c",
       "liveUrl": "https://www.youtube.com/watch?v=jVCDTB-8uIA"
     }
   ],
-  "updatedAt": "2026-12-13T20:45:38.990Z"
+  "updatedAt": "2026-12-13T20:50:38.109Z"
 }
