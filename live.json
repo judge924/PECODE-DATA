@@ -3,11 +3,19 @@
     {
       "channelName": "고발뉴스TV",
       "title": "댓글의 역습..김어준 멘붕..이재명 대통령 미국발 사이다 한준호 임명..이상호의 뉴스비평 2026년 12월 14일 1,549회 [ft. 정민철, 정은혜, 허재현, 노승혜]",
-      "viewers": 1019,
+      "viewers": 1011,
       "thumbnail": "https://i.ytimg.com/vi/aeVhCo2cdc8/maxresdefault.jpg?v=6b1fc6a8",
       "liveUrl": "https://www.youtube.com/watch?v=aeVhCo2cdc8"
     }
   ],
-  "right": [],
-  "updatedAt": "2026-12-14T19:50:39.233Z"
+  "right": [
+    {
+      "channelName": "전광훈TV02",
+      "title": "[LIVE] 나라사랑 새벽 예배 (배필의 축복) - 이양우 목사 2026.12.15.",
+      "viewers": 57,
+      "thumbnail": "https://i.ytimg.com/vi/8KlUeARauUI/maxresdefault.jpg?v=1",
+      "liveUrl": "https://www.youtube.com/watch?v=8KlUeARauUI"
+    }
+  ],
+  "updatedAt": "2026-12-14T19:55:31.520Z"
 }
