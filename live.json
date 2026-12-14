@@ -3,26 +3,40 @@
     {
       "channelName": "고발뉴스TV",
       "title": "댓글의 역습..김어준 멘붕..이재명 대통령 미국발 사이다 한준호 임명..이상호의 뉴스비평 2026년 12월 14일 1,549회 [ft. 정민철, 정은혜, 허재현, 노승혜]",
-      "viewers": 1008,
+      "viewers": 1005,
       "thumbnail": "https://i.ytimg.com/vi/aeVhCo2cdc8/maxresdefault.jpg?v=6b1fc6a8",
       "liveUrl": "https://www.youtube.com/watch?v=aeVhCo2cdc8"
     },
     {
       "channelName": "띵굴TV",
       "title": "[261215] 한준호 임명 강행 … 이재명 정부 어디로 가나",
-      "viewers": 338,
+      "viewers": 635,
       "thumbnail": "https://i.ytimg.com/vi/MXwBF97UYGc/maxresdefault.jpg?v=6b2055f9",
       "liveUrl": "https://www.youtube.com/watch?v=MXwBF97UYGc"
+    },
+    {
+      "channelName": "뉴스한땀",
+      "title": "[2026년 12월 15일] 한준호 장관 임명 다음 날 아침, 신문 사설은 뭐라고 썼나? #새벽브리핑, 오늘의 뉴스- 어제부터 읽다! #뉴스한땀 #국대토크",
+      "viewers": 9,
+      "thumbnail": "https://i.ytimg.com/vi/PS519JESusQ/maxresdefault.jpg?v=6b20514b",
+      "liveUrl": "https://www.youtube.com/watch?v=PS519JESusQ"
     }
   ],
   "right": [
     {
       "channelName": "전광훈TV02",
       "title": "[LIVE] 나라사랑 새벽 예배 (배필의 축복) - 이양우 목사 2026.12.15.",
-      "viewers": 277,
-      "thumbnail": "https://i.ytimg.com/vi/8KlUeARauUI/maxresdefault.jpg?v=d",
+      "viewers": 239,
+      "thumbnail": "https://i.ytimg.com/vi/8KlUeARauUI/maxresdefault.jpg?v=e",
       "liveUrl": "https://www.youtube.com/watch?v=8KlUeARauUI"
+    },
+    {
+      "channelName": "박상규의 직설",
+      "title": "박상규의 직설 오전 라이브 (12월 15일)",
+      "viewers": 22,
+      "thumbnail": "https://i.ytimg.com/vi/OeTKYoq14sI/maxresdefault.jpg?v=6b2058d5",
+      "liveUrl": "https://www.youtube.com/watch?v=OeTKYoq14sI"
     }
   ],
-  "updatedAt": "2026-12-14T20:55:32.091Z"
+  "updatedAt": "2026-12-14T21:00:54.324Z"
 }
