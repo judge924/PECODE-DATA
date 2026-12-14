@@ -1,34 +1,42 @@
 {
-  "left": [],
+  "left": [
+    {
+      "channelName": "이동형TV",
+      "title": "[이동형의 촉] 12/14 생방송",
+      "viewers": 2,
+      "thumbnail": "https://i.ytimg.com/vi/OjxT44wU3Mg/maxresdefault.jpg?v=6b1fbb67",
+      "liveUrl": "https://www.youtube.com/watch?v=OjxT44wU3Mg"
+    }
+  ],
   "right": [
     {
       "channelName": "펜앤마이크TV",
       "title": "한준호 임명 강행...국민과 싸우자는 이재명 | 20%대로 추락한 지지율, 이제 17%까지 폭락한다 | 교수도 학생도 거리로...전국으로 번지는 시국선언 [이것이 뉴스다]",
-      "viewers": 7740,
+      "viewers": 7988,
       "thumbnail": "https://i.ytimg.com/vi/dJtKVgkDyok/maxresdefault.jpg?v=6b1faec7",
       "liveUrl": "https://www.youtube.com/watch?v=dJtKVgkDyok"
     },
     {
       "channelName": "박민영TV",
       "title": "[박민영의 뉴스브리핑] 2026.12.14",
-      "viewers": 4708,
+      "viewers": 5078,
       "thumbnail": "https://i.ytimg.com/vi/VtVTsTBx3vY/maxresdefault.jpg?v=6b1fb3f1",
       "liveUrl": "https://www.youtube.com/watch?v=VtVTsTBx3vY"
     },
     {
       "channelName": "정의구현 박완석",
       "title": "현장취재) 국회 앞 난리 난 실제상황! 2030 청년들이 몰려들기 시작했다! 민주 벌벌, 이게 진짜 민심이다!!",
-      "viewers": 1358,
+      "viewers": 1330,
       "thumbnail": "https://i.ytimg.com/vi/sRLf80z9F04/maxresdefault.jpg?v=6b1f89ab",
       "liveUrl": "https://www.youtube.com/watch?v=sRLf80z9F04"
     },
     {
       "channelName": "김사랑작가tv",
       "title": "소통방송)",
-      "viewers": 146,
-      "thumbnail": "https://i.ytimg.com/vi/P9XoF9ITbVk/maxresdefault.jpg?v=1",
+      "viewers": 204,
+      "thumbnail": "https://i.ytimg.com/vi/P9XoF9ITbVk/maxresdefault.jpg?v=2",
       "liveUrl": "https://www.youtube.com/watch?v=P9XoF9ITbVk"
     }
   ],
-  "updatedAt": "2026-12-14T09:50:39.491Z"
+  "updatedAt": "2026-12-14T09:55:33.416Z"
 }
