@@ -1290,7 +1290,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.148Z"
+    "updated_at": "2026-12-15T14:17:20.033Z"
   },
   {
     "dept_cd": "9700006",
@@ -1533,25 +1533,6 @@
         }
       },
       {
-        "member_id": "N4R2421C",
-        "name": "박덕흠",
-        "hanja_name": "朴德欽",
-        "party": "국민의힘",
-        "district": "충북 보은군옥천군영동군괴산군",
-        "role": "위원",
-        "photo_url": "https://abzpnwujausyyxxwyscb.supabase.co/storage/v1/object/public/members/thumb/N4R2421C.jpg",
-        "contact": {
-          "phone": "02-784-6550",
-          "email": "parkdukhyum@naver.com",
-          "room_no": "604호"
-        },
-        "staff": {
-          "aide": "사정아, 유대종",
-          "chief_secretary": "신송규, 이동구",
-          "secretary": "한상관, 장영란, 임성민, 송혁준, 김현주"
-        }
-      },
-      {
         "member_id": "1A82234K",
         "name": "박은정",
         "hanja_name": "朴恩貞",
@@ -1644,6 +1625,25 @@
           "aide": "김경수, 심대철",
           "chief_secretary": "이경태, 정인호",
           "secretary": "조형빈, 민효진, 김진석, 이원철, 김유리"
+        }
+      },
+      {
+        "member_id": "GJK57930",
+        "name": "주진우",
+        "hanja_name": "朱晋佑",
+        "party": "국민의힘",
+        "district": "부산 해운대구갑",
+        "role": "위원",
+        "photo_url": "https://abzpnwujausyyxxwyscb.supabase.co/storage/v1/object/public/members/thumb/GJK57930.jpg",
+        "contact": {
+          "phone": "02-784-9423",
+          "email": "joo_jinwoo@naver.com",
+          "room_no": "339호"
+        },
+        "staff": {
+          "aide": "이시우, 장태준",
+          "chief_secretary": "김대원, 소재평",
+          "secretary": "최주연, 강지수, 김재헌, 최해인, 김도희"
         }
       }
     ],
@@ -1749,16 +1749,6 @@
         "secretary": "김알이, 강바람, 서소라, 강윤호, 박기봉"
       },
       {
-        "member_name": "박덕흠",
-        "party": "국민의힘",
-        "room_no": "604호",
-        "phone": "02-784-6550",
-        "email": "parkdukhyum@naver.com",
-        "aide": "사정아, 유대종",
-        "chief_secretary": "신송규, 이동구",
-        "secretary": "한상관, 장영란, 임성민, 송혁준, 김현주"
-      },
-      {
         "member_name": "박은정",
         "party": "조국혁신당",
         "room_no": "517호",
@@ -1827,6 +1817,16 @@
         "aide": "김경수, 심대철",
         "chief_secretary": "이경태, 정인호",
         "secretary": "조형빈, 민효진, 김진석, 이원철, 김유리"
+      },
+      {
+        "member_name": "주진우",
+        "party": "국민의힘",
+        "room_no": "339호",
+        "phone": "02-784-9423",
+        "email": "joo_jinwoo@naver.com",
+        "aide": "이시우, 장태준",
+        "chief_secretary": "김대원, 소재평",
+        "secretary": "최주연, 강지수, 김재헌, 최해인, 김도희"
       }
     ],
     "raw_data": {
@@ -2007,22 +2007,6 @@
           "DEPT_CD": "9700006",
           "DEPT_NM": "법제사법위원회",
           "JOB_RES_NM": "위원",
-          "HG_NM": "박덕흠",
-          "ORIG_NM": "충북 보은군옥천군영동군괴산군",
-          "POLY_NM": "국민의힘",
-          "ASSEM_TEL": "02-784-6550",
-          "ASSEM_EMAIL": "parkdukhyum@naver.com",
-          "HJ_NM": "朴德欽",
-          "ROOM_NO": "604호",
-          "STAFF": "사정아, 유대종",
-          "SECRETARY": "신송규, 이동구",
-          "SECRETARY2": "한상관, 장영란, 임성민, 송혁준, 김현주",
-          "MONA_CD": "N4R2421C"
-        },
-        {
-          "DEPT_CD": "9700006",
-          "DEPT_NM": "법제사법위원회",
-          "JOB_RES_NM": "위원",
           "HG_NM": "박은정",
           "ORIG_NM": "비례대표",
           "POLY_NM": "조국혁신당",
@@ -2130,10 +2114,26 @@
           "SECRETARY": "이경태, 정인호",
           "SECRETARY2": "조형빈, 민효진, 김진석, 이원철, 김유리",
           "MONA_CD": "N2P9317N"
+        },
+        {
+          "DEPT_CD": "9700006",
+          "DEPT_NM": "법제사법위원회",
+          "JOB_RES_NM": "위원",
+          "HG_NM": "주진우",
+          "ORIG_NM": "부산 해운대구갑",
+          "POLY_NM": "국민의힘",
+          "ASSEM_TEL": "02-784-9423",
+          "ASSEM_EMAIL": "joo_jinwoo@naver.com",
+          "HJ_NM": "朱晋佑",
+          "ROOM_NO": "339호",
+          "STAFF": "이시우, 장태준",
+          "SECRETARY": "김대원, 소재평",
+          "SECRETARY2": "최주연, 강지수, 김재헌, 최해인, 김도희",
+          "MONA_CD": "GJK57930"
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.148Z"
+    "updated_at": "2026-12-15T14:17:20.033Z"
   },
   {
     "dept_cd": "9700008",
@@ -3246,7 +3246,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.148Z"
+    "updated_at": "2026-12-15T14:17:20.033Z"
   },
   {
     "dept_cd": "9700590",
@@ -4269,7 +4269,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.148Z"
+    "updated_at": "2026-12-15T14:17:20.033Z"
   },
   {
     "dept_cd": "9700512",
@@ -5022,7 +5022,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.148Z"
+    "updated_at": "2026-12-15T14:17:20.033Z"
   },
   {
     "dept_cd": "9700479",
@@ -5910,7 +5910,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.148Z"
+    "updated_at": "2026-12-15T14:17:20.033Z"
   },
   {
     "dept_cd": "9700409",
@@ -6888,7 +6888,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.148Z"
+    "updated_at": "2026-12-15T14:17:20.033Z"
   },
   {
     "dept_cd": "9700019",
@@ -7686,7 +7686,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.148Z"
+    "updated_at": "2026-12-15T14:17:20.033Z"
   },
   {
     "dept_cd": "9700480",
@@ -7812,6 +7812,25 @@
           "aide": "이가연, 황동연",
           "chief_secretary": "윤혜지, 임선정",
           "secretary": "박종성, 정찬길, 정우림, 고상영, 송예진"
+        }
+      },
+      {
+        "member_id": "N4R2421C",
+        "name": "박덕흠",
+        "hanja_name": "朴德欽",
+        "party": "국민의힘",
+        "district": "충북 보은군옥천군영동군괴산군",
+        "role": "위원",
+        "photo_url": "https://abzpnwujausyyxxwyscb.supabase.co/storage/v1/object/public/members/thumb/N4R2421C.jpg",
+        "contact": {
+          "phone": "02-784-6550",
+          "email": "parkdukhyum@naver.com",
+          "room_no": "604호"
+        },
+        "staff": {
+          "aide": "사정아, 유대종",
+          "chief_secretary": "신송규, 이동구",
+          "secretary": "한상관, 장영란, 임성민, 송혁준, 김현주"
         }
       },
       {
@@ -8043,25 +8062,6 @@
         }
       },
       {
-        "member_id": "GJK57930",
-        "name": "주진우",
-        "hanja_name": "朱晋佑",
-        "party": "국민의힘",
-        "district": "부산 해운대구갑",
-        "role": "위원",
-        "photo_url": "https://abzpnwujausyyxxwyscb.supabase.co/storage/v1/object/public/members/thumb/GJK57930.jpg",
-        "contact": {
-          "phone": "02-784-9423",
-          "email": "joo_jinwoo@naver.com",
-          "room_no": "339호"
-        },
-        "staff": {
-          "aide": "이시우, 장태준",
-          "chief_secretary": "김대원, 소재평",
-          "secretary": "최주연, 강지수, 김재헌, 최해인, 김도희"
-        }
-      },
-      {
         "member_id": "8SV6917G",
         "name": "주호영",
         "hanja_name": "朱豪英",
@@ -8169,6 +8169,16 @@
         "aide": "이가연, 황동연",
         "chief_secretary": "윤혜지, 임선정",
         "secretary": "박종성, 정찬길, 정우림, 고상영, 송예진"
+      },
+      {
+        "member_name": "박덕흠",
+        "party": "국민의힘",
+        "room_no": "604호",
+        "phone": "02-784-6550",
+        "email": "parkdukhyum@naver.com",
+        "aide": "사정아, 유대종",
+        "chief_secretary": "신송규, 이동구",
+        "secretary": "한상관, 장영란, 임성민, 송혁준, 김현주"
       },
       {
         "member_name": "박상웅",
@@ -8301,16 +8311,6 @@
         "secretary": "김현숙, 서규성, 변윤섭, 배승현, 임지은"
       },
       {
-        "member_name": "주진우",
-        "party": "국민의힘",
-        "room_no": "339호",
-        "phone": "02-784-9423",
-        "email": "joo_jinwoo@naver.com",
-        "aide": "이시우, 장태준",
-        "chief_secretary": "김대원, 소재평",
-        "secretary": "최주연, 강지수, 김재헌, 최해인, 김도희"
-      },
-      {
         "member_name": "주호영",
         "party": "국민의힘",
         "room_no": "704호",
@@ -8434,6 +8434,22 @@
           "SECRETARY": "윤혜지, 임선정",
           "SECRETARY2": "박종성, 정찬길, 정우림, 고상영, 송예진",
           "MONA_CD": "CNZ51556"
+        },
+        {
+          "DEPT_CD": "9700480",
+          "DEPT_NM": "행정안전위원회",
+          "JOB_RES_NM": "위원",
+          "HG_NM": "박덕흠",
+          "ORIG_NM": "충북 보은군옥천군영동군괴산군",
+          "POLY_NM": "국민의힘",
+          "ASSEM_TEL": "02-784-6550",
+          "ASSEM_EMAIL": "parkdukhyum@naver.com",
+          "HJ_NM": "朴德欽",
+          "ROOM_NO": "604호",
+          "STAFF": "사정아, 유대종",
+          "SECRETARY": "신송규, 이동구",
+          "SECRETARY2": "한상관, 장영란, 임성민, 송혁준, 김현주",
+          "MONA_CD": "N4R2421C"
         },
         {
           "DEPT_CD": "9700480",
@@ -8647,22 +8663,6 @@
           "DEPT_CD": "9700480",
           "DEPT_NM": "행정안전위원회",
           "JOB_RES_NM": "위원",
-          "HG_NM": "주진우",
-          "ORIG_NM": "부산 해운대구갑",
-          "POLY_NM": "국민의힘",
-          "ASSEM_TEL": "02-784-9423",
-          "ASSEM_EMAIL": "joo_jinwoo@naver.com",
-          "HJ_NM": "朱晋佑",
-          "ROOM_NO": "339호",
-          "STAFF": "이시우, 장태준",
-          "SECRETARY": "김대원, 소재평",
-          "SECRETARY2": "최주연, 강지수, 김재헌, 최해인, 김도희",
-          "MONA_CD": "GJK57930"
-        },
-        {
-          "DEPT_CD": "9700480",
-          "DEPT_NM": "행정안전위원회",
-          "JOB_RES_NM": "위원",
           "HG_NM": "주호영",
           "ORIG_NM": "대구 수성구갑",
           "POLY_NM": "국민의힘",
@@ -8709,7 +8709,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.148Z"
+    "updated_at": "2026-12-15T14:17:20.033Z"
   },
   {
     "dept_cd": "9700513",
@@ -9462,7 +9462,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.148Z"
+    "updated_at": "2026-12-15T14:17:20.033Z"
   },
   {
     "dept_cd": "9700408",
@@ -10350,7 +10350,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.149Z"
+    "updated_at": "2026-12-15T14:17:20.034Z"
   },
   {
     "dept_cd": "9700481",
@@ -11463,7 +11463,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.149Z"
+    "updated_at": "2026-12-15T14:17:20.034Z"
   },
   {
     "dept_cd": "9700341",
@@ -12576,7 +12576,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.149Z"
+    "updated_at": "2026-12-15T14:17:20.034Z"
   },
   {
     "dept_cd": "9700585",
@@ -13779,7 +13779,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.149Z"
+    "updated_at": "2026-12-15T14:17:20.034Z"
   },
   {
     "dept_cd": "9700407",
@@ -15162,7 +15162,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.149Z"
+    "updated_at": "2026-12-15T14:17:20.034Z"
   },
   {
     "dept_cd": "9700047",
@@ -15735,7 +15735,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.149Z"
+    "updated_at": "2026-12-15T14:17:20.034Z"
   },
   {
     "dept_cd": "9700586",
@@ -16533,7 +16533,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.149Z"
+    "updated_at": "2026-12-15T14:17:20.034Z"
   },
   {
     "dept_cd": "9700049",
@@ -18816,7 +18816,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.149Z"
+    "updated_at": "2026-12-15T14:17:20.034Z"
   },
   {
     "dept_cd": "9700572",
@@ -19659,7 +19659,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.149Z"
+    "updated_at": "2026-12-15T14:17:20.034Z"
   },
   {
     "dept_cd": "9700600",
@@ -20502,7 +20502,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.149Z"
+    "updated_at": "2026-12-15T14:17:20.034Z"
   },
   {
     "dept_cd": "9700581",
@@ -21120,6 +21120,6 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T07:39:50.149Z"
+    "updated_at": "2026-12-15T14:17:20.034Z"
   }
 ]
