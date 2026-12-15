@@ -1,77 +1,91 @@
 {
   "left": [
     {
-      "channelName": "고발뉴스TV",
-      "title": "세무조사 김어준 세대 갈라치기..긴급 점검, 모두의 AI..이상호의 뉴스비평 2026년 12월 15일 1,550회 [ft. 임문영, 강수영, 강미정, 민웅기, 김지형]",
-      "viewers": 4769,
-      "thumbnail": "https://i.ytimg.com/vi/4_odrfXtTiE/maxresdefault.jpg?v=6b20f2a7",
-      "liveUrl": "https://www.youtube.com/watch?v=4_odrfXtTiE"
-    },
-    {
-      "channelName": "백브리핑",
-      "title": "[긴급] 저들의 사전에 '설마'란 없었다!",
-      "viewers": 2936,
-      "thumbnail": "https://i.ytimg.com/vi/7wuXVyQiwhc/maxresdefault.jpg?v=6b20f38a",
-      "liveUrl": "https://www.youtube.com/watch?v=7wuXVyQiwhc"
-    },
-    {
       "channelName": "박시영TV",
       "title": "[LIVE] 당원 심리상태 & 진보 진영 스탠스 / 당장 무엇을 시작할 것인가? (ft.최강욱, 이지은, 이혜연)",
-      "viewers": 958,
+      "viewers": 3807,
       "thumbnail": "https://i.ytimg.com/vi/gjDBSTxMWKs/maxresdefault.jpg?v=6b210ae6",
       "liveUrl": "https://www.youtube.com/watch?v=gjDBSTxMWKs"
+    },
+    {
+      "channelName": "이동형TV",
+      "title": "[이동형의 촉] 12/15 생방송",
+      "viewers": 3728,
+      "thumbnail": "https://i.ytimg.com/vi/ouDkY55nDN8/maxresdefault.jpg?v=6b210c5d",
+      "liveUrl": "https://www.youtube.com/watch?v=ouDkY55nDN8"
+    },
+    {
+      "channelName": "김어준의 겸손은힘들다 뉴스공장",
+      "title": "[주기자라이브] l 국민의힘과 극우세력은 ‘희대교’ 신자들인가? (김예니/박주민) l 2026년 12월 15일 (화)",
+      "viewers": 1192,
+      "thumbnail": "https://i.ytimg.com/vi/axkGCw0sLHs/maxresdefault.jpg?v=6b210ad1",
+      "liveUrl": "https://www.youtube.com/watch?v=axkGCw0sLHs"
     }
   ],
   "right": [
     {
       "channelName": "펜앤마이크TV",
       "title": "분노한 지역민심...이재명 지지율 15% | 김어준, \"한준호 시즌2 시작, 지지율 폭락 걱정된다\" | Ai로봇 전쟁준비하는 美中...한국은 전작권 전환가속? [이것이 뉴스다]",
-      "viewers": 7219,
+      "viewers": 7192,
       "thumbnail": "https://i.ytimg.com/vi/egexz1iakR8/maxresdefault.jpg?v=6b20f9fa",
       "liveUrl": "https://www.youtube.com/watch?v=egexz1iakR8"
     },
     {
       "channelName": "박민영TV",
       "title": "[박민영의 뉴스브리핑] 2026.12.15",
-      "viewers": 4035,
+      "viewers": 4833,
       "thumbnail": "https://i.ytimg.com/vi/WC5vi92sgYk/maxresdefault.jpg?v=6b21020e",
       "liveUrl": "https://www.youtube.com/watch?v=WC5vi92sgYk"
     },
     {
       "channelName": "정의구현 박완석",
       "title": "현장취재) '제 2의 올공' 국회 앞 실제상황! 장동혁•이진숙•주진우•김태규 합류,  전국 대학생들이 들고 일어났다!!",
-      "viewers": 1340,
+      "viewers": 1287,
       "thumbnail": "https://i.ytimg.com/vi/mVY021DgX1A/maxresdefault.jpg?v=6b20e8f1",
       "liveUrl": "https://www.youtube.com/watch?v=mVY021DgX1A"
     },
     {
       "channelName": "BJ톨",
       "title": "국회 난리났다! 장동혁 중심 민심 총집결.(261215)",
-      "viewers": 890,
+      "viewers": 931,
       "thumbnail": "https://i.ytimg.com/vi/NVTOepR24AA/sddefault.jpg?v=6b20f916",
       "liveUrl": "https://www.youtube.com/watch?v=NVTOepR24AA"
     },
     {
       "channelName": "유재일",
       "title": "[라이브] 박상용 면직 & 이재명 정부는 미쳤다 & 한동훈은 폭행당하고 & 등등",
-      "viewers": 767,
+      "viewers": 900,
       "thumbnail": "https://i.ytimg.com/vi/TngGzBgN7wE/maxresdefault.jpg?v=6b1fed18",
       "liveUrl": "https://www.youtube.com/watch?v=TngGzBgN7wE"
     },
     {
+      "channelName": "가로세로연구소",
+      "title": "[충격분노] 김어준 막말 (저정도 알바 뭐가 대단)",
+      "viewers": 525,
+      "thumbnail": "https://i.ytimg.com/vi/EdX6fp0hcMw/maxresdefault.jpg?v=6b20f0ab",
+      "liveUrl": "https://www.youtube.com/watch?v=EdX6fp0hcMw"
+    },
+    {
       "channelName": "김사랑작가tv",
       "title": "장동혁이 나섰다#모이자# 폭주하는 대법원장 탄핵열차 STOP#조희대#국힘#주진우#이진숙#김태규#김민수#대학교#시국선언#국회앞",
-      "viewers": 422,
-      "thumbnail": "https://i.ytimg.com/vi/GNU_imXYOrM/maxresdefault.jpg?v=10",
+      "viewers": 446,
+      "thumbnail": "https://i.ytimg.com/vi/GNU_imXYOrM/maxresdefault.jpg?v=11",
       "liveUrl": "https://www.youtube.com/watch?v=GNU_imXYOrM"
+    },
+    {
+      "channelName": "성제준",
+      "title": "[26.12.15] 성제준 출연",
+      "viewers": 326,
+      "thumbnail": "https://i.ytimg.com/vi/-8YanUTarZE/maxresdefault.jpg?v=6b210f53",
+      "liveUrl": "https://www.youtube.com/watch?v=-8YanUTarZE"
     },
     {
       "channelName": "만사혁통:공구리1호",
       "title": "[12.15] 국회앞 투쟁현장 : 대법원장 보복탄핵 즉시기각하라",
-      "viewers": 98,
+      "viewers": 101,
       "thumbnail": "https://i.ytimg.com/vi/JEGalWcALPA/maxresdefault.jpg?v=6b210013",
       "liveUrl": "https://www.youtube.com/watch?v=JEGalWcALPA"
     }
   ],
-  "updatedAt": "2026-12-15T09:55:39.674Z"
+  "updatedAt": "2026-12-15T10:00:56.328Z"
 }
