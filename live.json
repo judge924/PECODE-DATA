@@ -1,28 +1,35 @@
 {
   "left": [
     {
+      "channelName": "띵굴TV",
+      "title": "[261217] ‘레임덕’ 언급하기 시작한 언론들",
+      "viewers": 678,
+      "thumbnail": "https://i.ytimg.com/vi/SPedtZ787z4/maxresdefault.jpg?v=6b22f889",
+      "liveUrl": "https://www.youtube.com/watch?v=SPedtZ787z4"
+    },
+    {
       "channelName": "고발뉴스TV",
       "title": "19일 한미정상회담 성사 배경은?..팀김어준 바닥 드러내 개망신..이상호의 뉴스비평 2026년 12월 16일 1,551회 [ft. 오창익, 강미정, 허재현, 노승혜]",
-      "viewers": 426,
+      "viewers": 424,
       "thumbnail": "https://i.ytimg.com/vi/oDojzEehkRA/maxresdefault.jpg?v=6b2265cd",
       "liveUrl": "https://www.youtube.com/watch?v=oDojzEehkRA"
     },
     {
-      "channelName": "띵굴TV",
-      "title": "[261217] ‘레임덕’ 언급하기 시작한 언론들",
-      "viewers": 320,
-      "thumbnail": "https://i.ytimg.com/vi/SPedtZ787z4/maxresdefault.jpg?v=6b22f889",
-      "liveUrl": "https://www.youtube.com/watch?v=SPedtZ787z4"
+      "channelName": "뉴스한땀",
+      "title": "[2026년 12월 17일] 정청래, 조희대 탄핵이 당 단합대회입니까? #새벽브리핑, 오늘의 뉴스- 어제부터 읽다! #뉴스한땀 #국대토크",
+      "viewers": 44,
+      "thumbnail": "https://i.ytimg.com/vi/QJpIQGm66FY/maxresdefault.jpg?v=6b22f1d6",
+      "liveUrl": "https://www.youtube.com/watch?v=QJpIQGm66FY"
     }
   ],
   "right": [
     {
       "channelName": "전광훈TV02",
       "title": "[LIVE] 나라사랑 새벽 예배 (성령세례와 은사) - 황선주 목사 2026.12.17.",
-      "viewers": 294,
-      "thumbnail": "https://i.ytimg.com/vi/amhJWyBl6Ic/maxresdefault.jpg?v=d",
+      "viewers": 245,
+      "thumbnail": "https://i.ytimg.com/vi/amhJWyBl6Ic/maxresdefault.jpg?v=e",
       "liveUrl": "https://www.youtube.com/watch?v=amhJWyBl6Ic"
     }
   ],
-  "updatedAt": "2026-12-16T20:55:34.336Z"
+  "updatedAt": "2026-12-16T21:01:12.213Z"
 }
