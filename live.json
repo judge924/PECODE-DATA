@@ -3,11 +3,19 @@
     {
       "channelName": "고발뉴스TV",
       "title": "19일 한미정상회담 성사 배경은?..팀김어준 바닥 드러내 개망신..이상호의 뉴스비평 2026년 12월 16일 1,551회 [ft. 오창익, 강미정, 허재현, 노승혜]",
-      "viewers": 526,
+      "viewers": 500,
       "thumbnail": "https://i.ytimg.com/vi/oDojzEehkRA/maxresdefault.jpg?v=6b2265cd",
       "liveUrl": "https://www.youtube.com/watch?v=oDojzEehkRA"
     }
   ],
-  "right": [],
-  "updatedAt": "2026-12-16T19:45:42.670Z"
+  "right": [
+    {
+      "channelName": "전광훈TV02",
+      "title": "[LIVE] 나라사랑 새벽 예배 (성령세례와 은사) - 황선주 목사 2026.12.17.",
+      "viewers": 28,
+      "thumbnail": "https://i.ytimg.com/vi/amhJWyBl6Ic/maxresdefault.jpg",
+      "liveUrl": "https://www.youtube.com/watch?v=amhJWyBl6Ic"
+    }
+  ],
+  "updatedAt": "2026-12-16T19:51:18.528Z"
 }
