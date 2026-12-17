@@ -3,47 +3,54 @@
     {
       "channelName": "시사타파TV",
       "title": "[심층분석 LIVE] - 지지율 20% 떨어지니 나타나는 현상... 뉴팔이 평론가, 스피커들 니들 책임",
-      "viewers": 11914,
+      "viewers": 10783,
       "thumbnail": "https://i.ytimg.com/vi/xx46nSotmtc/maxresdefault.jpg?v=6b23e714",
       "liveUrl": "https://www.youtube.com/watch?v=xx46nSotmtc"
     },
     {
       "channelName": "장용진TV",
       "title": "[오밤중NEWS]‘초등생 사칭 시국선언’ 등장/‘존재감 ’이라곤 없는 김민석...일하기 싫다?/대법관 탄핵 외국엔 없다고? 거짓말 딱 걸렸다/헌재, 조희대 탄핵 ‘돈문제’에서 결판",
-      "viewers": 2693,
+      "viewers": 2741,
       "thumbnail": "https://i.ytimg.com/vi/40f9aF6sFO0/sddefault.jpg?v=6b23d9e9",
       "liveUrl": "https://www.youtube.com/watch?v=40f9aF6sFO0"
     },
     {
       "channelName": "고발뉴스TV",
       "title": "망언 정청래 징계 요청..민주당 경위 파악중..제명 가나?..이상호의 뉴스비평 2026년 12월 17일 1,552회 [ft. 박태훈, 정은혜, 정민철, 김지형]",
-      "viewers": 897,
+      "viewers": 870,
       "thumbnail": "https://i.ytimg.com/vi/uRQKOrB_ny4/maxresdefault.jpg?v=6b23bb2e",
       "liveUrl": "https://www.youtube.com/watch?v=uRQKOrB_ny4"
+    },
+    {
+      "channelName": "시사의품격",
+      "title": "[이슈브리핑] '꽃이 피어 있을 때가 봅이다' / 세계 Top 3국가를 향한 이재명 정부의 원대한 비전 [2026.12.17]",
+      "viewers": 237,
+      "thumbnail": "https://i.ytimg.com/vi/QwcugsDgGdI/maxresdefault.jpg?v=6b23fc70",
+      "liveUrl": "https://www.youtube.com/watch?v=QwcugsDgGdI"
     }
   ],
   "right": [
     {
       "channelName": "김사랑작가tv",
       "title": "민족 고대) 총학생회 조희대 대법원장탄핵 규탄",
-      "viewers": 418,
-      "thumbnail": "https://i.ytimg.com/vi/4iaUV4flF5Q/maxresdefault.jpg?v=e",
+      "viewers": 467,
+      "thumbnail": "https://i.ytimg.com/vi/4iaUV4flF5Q/maxresdefault.jpg?v=f",
       "liveUrl": "https://www.youtube.com/watch?v=4iaUV4flF5Q"
     },
     {
       "channelName": "양꾼TV",
       "title": "[ 12월 17일 ] 멸뚜, 윤상현 또 재난길을 걷다 ㅋㅋ",
-      "viewers": 413,
+      "viewers": 417,
       "thumbnail": "https://i.ytimg.com/vi/3JnP741xkXM/maxresdefault.jpg?v=6b23f3b4",
       "liveUrl": "https://www.youtube.com/watch?v=3JnP741xkXM"
     },
     {
       "channelName": "도련님열사 킬문tv4",
       "title": "#도련님열사 킬문 술상현 꼬장 개박살 개쪽#동대문 가발 쇼핑? # 0 0 0 쇼핑?",
-      "viewers": 83,
+      "viewers": 73,
       "thumbnail": "https://i.ytimg.com/vi/aoEsDKbQfss/maxresdefault.jpg?v=6b23eae6",
       "liveUrl": "https://www.youtube.com/watch?v=aoEsDKbQfss"
     }
   ],
-  "updatedAt": "2026-12-17T15:20:49.417Z"
+  "updatedAt": "2026-12-17T15:25:41.746Z"
 }
