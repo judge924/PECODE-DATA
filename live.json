@@ -3,11 +3,19 @@
     {
       "channelName": "고발뉴스TV",
       "title": "망언 정청래 징계 요청..민주당 경위 파악중..제명 가나?..이상호의 뉴스비평 2026년 12월 17일 1,552회 [ft. 박태훈, 정은혜, 정민철, 김지형]",
-      "viewers": 717,
+      "viewers": 697,
       "thumbnail": "https://i.ytimg.com/vi/uRQKOrB_ny4/maxresdefault.jpg?v=6b23bb2e",
       "liveUrl": "https://www.youtube.com/watch?v=uRQKOrB_ny4"
     }
   ],
-  "right": [],
-  "updatedAt": "2026-12-17T19:40:46.681Z"
+  "right": [
+    {
+      "channelName": "전광훈TV02",
+      "title": "[LIVE] 나라사랑 새벽 예배 (주여 열어주소서) - 박상백 목사 2026.12.18.",
+      "viewers": 23,
+      "thumbnail": "https://i.ytimg.com/vi/e80GPmKZ5LY/maxresdefault.jpg",
+      "liveUrl": "https://www.youtube.com/watch?v=e80GPmKZ5LY"
+    }
+  ],
+  "updatedAt": "2026-12-17T19:45:42.984Z"
 }
