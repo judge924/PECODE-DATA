@@ -3,26 +3,33 @@
     {
       "channelName": "띵굴TV",
       "title": "[261219] 지지율 하락 … 솔직히 답이 없다",
-      "viewers": 1191,
+      "viewers": 1397,
       "thumbnail": "https://i.ytimg.com/vi/GILw0taJ07s/maxresdefault.jpg?v=6b259bc9",
       "liveUrl": "https://www.youtube.com/watch?v=GILw0taJ07s"
     },
     {
       "channelName": "고발뉴스TV",
       "title": "하이라이트] 정청래 제명 요청 봇물..외교천재 이재명 대통령 트럼프와 담판",
-      "viewers": 718,
+      "viewers": 728,
       "thumbnail": "https://i.ytimg.com/vi/SfqgDCMUwmE/maxresdefault.jpg?v=6b24e8da",
       "liveUrl": "https://www.youtube.com/watch?v=SfqgDCMUwmE"
+    },
+    {
+      "channelName": "서울의소리 VoiceOfSeoul",
+      "title": "[특집 Keep Going Morning Call] 재판의 독립, 누가 흔들었나? 민복기·양승태·조희대 다큐｜조희대 탄핵반대 고려대 총회, 과연 공정했나?",
+      "viewers": 51,
+      "thumbnail": "https://i.ytimg.com/vi/JrBzZ48NYII/maxresdefault.jpg?v=6b255395",
+      "liveUrl": "https://www.youtube.com/watch?v=JrBzZ48NYII"
     }
   ],
   "right": [
     {
       "channelName": "박상규의 직설",
       "title": "박상규의 직설 오전 라이브 (12월 19일)",
-      "viewers": 3122,
+      "viewers": 3796,
       "thumbnail": "https://i.ytimg.com/vi/EbPORoyn0-k/maxresdefault.jpg?v=6b259ec6",
       "liveUrl": "https://www.youtube.com/watch?v=EbPORoyn0-k"
     }
   ],
-  "updatedAt": "2026-12-18T21:25:40.603Z"
+  "updatedAt": "2026-12-18T21:35:42.281Z"
 }
