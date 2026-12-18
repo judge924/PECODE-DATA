@@ -3,19 +3,33 @@
     {
       "channelName": "고발뉴스TV",
       "title": "하이라이트] 정청래 제명 요청 봇물..외교천재 이재명 대통령 트럼프와 담판",
-      "viewers": 603,
+      "viewers": 551,
       "thumbnail": "https://i.ytimg.com/vi/SfqgDCMUwmE/maxresdefault.jpg?v=6b24e8da",
       "liveUrl": "https://www.youtube.com/watch?v=SfqgDCMUwmE"
+    },
+    {
+      "channelName": "1일0식",
+      "title": "[박영식 라이브] 한미 정상회담, 이번엔 어떤 성과?",
+      "viewers": 339,
+      "thumbnail": "https://i.ytimg.com/vi/OUxyDNd1fac/maxresdefault.jpg?v=6b25c4c6",
+      "liveUrl": "https://www.youtube.com/watch?v=OUxyDNd1fac"
     }
   ],
   "right": [
     {
       "channelName": "홍철기TV",
       "title": "(충격 속보) 한미정상회담서 벌어진 최악의 상황! 트럼프 '주한미군 철수하겠다' 이재명 '우리가 스스로 방어' 아... 이재명의 정체를 몰랐던 트럼프...",
-      "viewers": 949,
+      "viewers": 944,
       "thumbnail": "https://i.ytimg.com/vi/kWBnCiZHEe0/maxresdefault.jpg?v=6b25acbe",
       "liveUrl": "https://www.youtube.com/watch?v=kWBnCiZHEe0"
+    },
+    {
+      "channelName": "김사랑작가tv",
+      "title": "(대구2.28중앙공원)#장동혁떴다2#조희대 대법원장 탄핵규탄 #삼권분립 수호#국힘",
+      "viewers": 105,
+      "thumbnail": "https://i.ytimg.com/vi/_hnnTNIPHwM/maxresdefault.jpg?v=1",
+      "liveUrl": "https://www.youtube.com/watch?v=_hnnTNIPHwM"
     }
   ],
-  "updatedAt": "2026-12-18T23:50:40.258Z"
+  "updatedAt": "2026-12-18T23:55:52.522Z"
 }
