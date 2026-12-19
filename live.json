@@ -3,35 +3,35 @@
     {
       "channelName": "시사타파TV",
       "title": "[심층분석 LIVE] - 1.한미정상회담 분석... 안하니만 못했다. 2.민심과 멀어지는 청와대, 돌파구찾기 힘든 무능한 민주당...",
-      "viewers": 9604,
+      "viewers": 9516,
       "thumbnail": "https://i.ytimg.com/vi/vkmnRi0ygOk/maxresdefault.jpg?v=6b268773",
       "liveUrl": "https://www.youtube.com/watch?v=vkmnRi0ygOk"
     },
     {
       "channelName": "장용진TV",
       "title": "[오밤중NEWS]고대 ‘햄버거 학생총회’ 거센 비난 황당 변명/김남희 ‘탄핵사과’, 목적은 ‘김민석 구하기’..?/확 바뀐 ‘판사회의’ 분위기‘헌재는 최고법원 판단 기다려보자’",
-      "viewers": 2920,
+      "viewers": 3082,
       "thumbnail": "https://i.ytimg.com/vi/jo0n4Pvw6wg/sddefault.jpg?v=6b2686f8",
       "liveUrl": "https://www.youtube.com/watch?v=jo0n4Pvw6wg"
     },
     {
       "channelName": "시사의품격",
       "title": "[이슈브리핑] 한미 정상회담 주요 의제 정리 '이토록 당당한 대통령이 있었는가' / 정청래가 끼치는 해악 / 지지율을 회복하는 방법은 의외로 간단합니다! [2026.12.19]",
-      "viewers": 2050,
+      "viewers": 2149,
       "thumbnail": "https://i.ytimg.com/vi/f1bijIiyZ0Q/maxresdefault.jpg?v=6b268db1",
       "liveUrl": "https://www.youtube.com/watch?v=f1bijIiyZ0Q"
     },
     {
       "channelName": "고발뉴스TV",
       "title": "하이라이트] 정청래 제명 요청 봇물..외교천재 이재명 대통령 트럼프와 담판",
-      "viewers": 414,
+      "viewers": 404,
       "thumbnail": "https://i.ytimg.com/vi/SfqgDCMUwmE/maxresdefault.jpg?v=6b24e8da",
       "liveUrl": "https://www.youtube.com/watch?v=SfqgDCMUwmE"
     },
     {
       "channelName": "[공식] 새날",
       "title": "[일주일몰아보기] 한준호 임명 조희대 탄핵  / 어질어질 했던 지지율",
-      "viewers": 404,
+      "viewers": 388,
       "thumbnail": "https://i.ytimg.com/vi/T2zbPxOpkg4/maxresdefault.jpg?v=6b267d82",
       "liveUrl": "https://www.youtube.com/watch?v=T2zbPxOpkg4"
     }
@@ -40,9 +40,16 @@
     {
       "channelName": "젊은시각",
       "title": "[🔴LIVE] 길거리 분위기가 달라졌다, 이재명 올해 못 버틸듯..?",
-      "viewers": 11233,
+      "viewers": 11252,
       "thumbnail": "https://i.ytimg.com/vi/LsC7N_Zio2c/maxresdefault.jpg?v=6b268bf1",
       "liveUrl": "https://www.youtube.com/watch?v=LsC7N_Zio2c"
+    },
+    {
+      "channelName": "유재일",
+      "title": "[라이브] 헌재는 탄핵을 기각하라 & 시대의 전환 & 똥팔육 세대의 몰락 & 등등",
+      "viewers": 473,
+      "thumbnail": "https://i.ytimg.com/vi/-tm3F9Yxok0/maxresdefault.jpg?v=6b2424a5",
+      "liveUrl": "https://www.youtube.com/watch?v=-tm3F9Yxok0"
     },
     {
       "channelName": "양꾼TV",
@@ -52,19 +59,12 @@
       "liveUrl": "https://www.youtube.com/watch?v=gcXHeOUkga4"
     },
     {
-      "channelName": "유재일",
-      "title": "[라이브] 헌재는 탄핵을 기각하라 & 시대의 전환 & 똥팔육 세대의 몰락 & 등등",
-      "viewers": 296,
-      "thumbnail": "https://i.ytimg.com/vi/-tm3F9Yxok0/maxresdefault.jpg?v=6b2424a5",
-      "liveUrl": "https://www.youtube.com/watch?v=-tm3F9Yxok0"
-    },
-    {
       "channelName": "도련님열사 킬문tv4",
       "title": "도련님열사 킬문tv4님의 라이브 방송",
-      "viewers": 84,
-      "thumbnail": "https://i.ytimg.com/vi/xE8OccnTiSc/maxresdefault.jpg?v=9",
+      "viewers": 73,
+      "thumbnail": "https://i.ytimg.com/vi/xE8OccnTiSc/maxresdefault.jpg?v=a",
       "liveUrl": "https://www.youtube.com/watch?v=xE8OccnTiSc"
     }
   ],
-  "updatedAt": "2026-12-19T15:15:45.012Z"
+  "updatedAt": "2026-12-19T15:20:51.119Z"
 }
