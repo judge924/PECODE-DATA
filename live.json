@@ -1,28 +1,20 @@
 {
   "left": [
     {
-      "channelName": "[공식] 새날",
-      "title": "[일주일몰아보기] 한준호 임명 조희대 탄핵  / 어질어질 했던 지지율",
-      "viewers": 558,
-      "thumbnail": "https://i.ytimg.com/vi/T2zbPxOpkg4/maxresdefault.jpg?v=6b267d82",
-      "liveUrl": "https://www.youtube.com/watch?v=T2zbPxOpkg4"
-    },
-    {
       "channelName": "고발뉴스TV",
       "title": "하이라이트] 정청래 제명 요청 봇물..외교천재 이재명 대통령 트럼프와 담판",
       "viewers": 534,
       "thumbnail": "https://i.ytimg.com/vi/SfqgDCMUwmE/maxresdefault.jpg?v=6b24e8da",
       "liveUrl": "https://www.youtube.com/watch?v=SfqgDCMUwmE"
-    }
-  ],
-  "right": [
+    },
     {
-      "channelName": "[정광용 TV]레지스탕스TV",
-      "title": "[긴급/분석-495] 민주당 지지율 폭락에 국민배당 1인당 150만원? 그래. 한 번 뿌려봐라. 드디어 미쳤구나! [정광용TV, 레지스탕스TV]",
-      "viewers": 1702,
-      "thumbnail": "https://i.ytimg.com/vi/1fjgXUEOuuY/maxresdefault.jpg?v=6b270f70",
-      "liveUrl": "https://www.youtube.com/watch?v=1fjgXUEOuuY"
+      "channelName": "[공식] 새날",
+      "title": "[일주일몰아보기] 한준호 임명 조희대 탄핵  / 어질어질 했던 지지율",
+      "viewers": 518,
+      "thumbnail": "https://i.ytimg.com/vi/T2zbPxOpkg4/maxresdefault.jpg?v=6b267d82",
+      "liveUrl": "https://www.youtube.com/watch?v=T2zbPxOpkg4"
     }
   ],
-  "updatedAt": "2026-12-19T23:25:48.747Z"
+  "right": [],
+  "updatedAt": "2026-12-19T23:28:50.253Z"
 }
