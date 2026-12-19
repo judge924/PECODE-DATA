@@ -1,16 +1,9 @@
 {
   "left": [
     {
-      "channelName": "시사타파TV",
-      "title": "[MUSIC LIVE] - 올드팝 느낌 그대로~",
-      "viewers": 595,
-      "thumbnail": "https://i.ytimg.com/vi/b8ELiAa2BOs/maxresdefault.jpg?v=6b26af06",
-      "liveUrl": "https://www.youtube.com/watch?v=b8ELiAa2BOs"
-    },
-    {
       "channelName": "고발뉴스TV",
       "title": "하이라이트] 정청래 제명 요청 봇물..외교천재 이재명 대통령 트럼프와 담판",
-      "viewers": 544,
+      "viewers": 556,
       "thumbnail": "https://i.ytimg.com/vi/SfqgDCMUwmE/maxresdefault.jpg?v=6b24e8da",
       "liveUrl": "https://www.youtube.com/watch?v=SfqgDCMUwmE"
     },
@@ -23,5 +16,5 @@
     }
   ],
   "right": [],
-  "updatedAt": "2026-12-19T18:30:53.529Z"
+  "updatedAt": "2026-12-19T18:35:38.565Z"
 }
