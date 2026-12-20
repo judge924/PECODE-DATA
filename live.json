@@ -3,33 +3,47 @@
     {
       "channelName": "시사의품격",
       "title": "[막후TALK] 그는 가장 어려운 순간에 가장 위대했던 대통령으로 남을 것입니다! [2026.12.20]",
-      "viewers": 980,
+      "viewers": 916,
       "thumbnail": "https://i.ytimg.com/vi/KlE0JwZPmF4/maxresdefault.jpg?v=6b27e304",
       "liveUrl": "https://www.youtube.com/watch?v=KlE0JwZPmF4"
     },
     {
+      "channelName": "띵굴TV",
+      "title": "[261221] 조희대 ‘전관 특혜’ - 언론의 문제의식은 ‘제로’",
+      "viewers": 593,
+      "thumbnail": "https://i.ytimg.com/vi/RIYOdOAN7KA/maxresdefault.jpg?v=6b283e98",
+      "liveUrl": "https://www.youtube.com/watch?v=RIYOdOAN7KA"
+    },
+    {
       "channelName": "고발뉴스TV",
       "title": "하이라이트] 정청래 제명 요청 봇물..외교천재 이재명 대통령 트럼프와 담판",
-      "viewers": 453,
+      "viewers": 439,
       "thumbnail": "https://i.ytimg.com/vi/SfqgDCMUwmE/maxresdefault.jpg?v=6b24e8da",
       "liveUrl": "https://www.youtube.com/watch?v=SfqgDCMUwmE"
     },
     {
-      "channelName": "띵굴TV",
-      "title": "[261221] 조희대 ‘전관 특혜’ - 언론의 문제의식은 ‘제로’",
-      "viewers": 277,
-      "thumbnail": "https://i.ytimg.com/vi/RIYOdOAN7KA/maxresdefault.jpg?v=6b283e98",
-      "liveUrl": "https://www.youtube.com/watch?v=RIYOdOAN7KA"
+      "channelName": "뉴스한땀",
+      "title": "[2026년 12월 21일] 정청래 ‘당 분위기’ 발언에 김민석 “너무 가벼운 생각”｜오늘 최민희 재심·조희대 답변서 제출 시한 #새벽브리핑 #뉴스한땀 #국대토크",
+      "viewers": 3,
+      "thumbnail": "https://i.ytimg.com/vi/9wBWzEqYRmo/maxresdefault.jpg?v=6b2838b9",
+      "liveUrl": "https://www.youtube.com/watch?v=9wBWzEqYRmo"
     }
   ],
   "right": [
     {
       "channelName": "전광훈TV02",
       "title": "[LIVE] 나라사랑 새벽 예배 (사랑하시되 끝까지 사랑하시니라!) - 이영한 목사 2026.12.21.",
-      "viewers": 231,
-      "thumbnail": "https://i.ytimg.com/vi/MIHWebhVNZw/maxresdefault.jpg?v=c",
+      "viewers": 214,
+      "thumbnail": "https://i.ytimg.com/vi/MIHWebhVNZw/maxresdefault.jpg?v=d",
       "liveUrl": "https://www.youtube.com/watch?v=MIHWebhVNZw"
+    },
+    {
+      "channelName": "박상규의 직설",
+      "title": "박상규의 직설 오전 라이브 (12월 21일)",
+      "viewers": 109,
+      "thumbnail": "https://i.ytimg.com/vi/OElpHWuFTpw/maxresdefault.jpg?v=6b2841c8",
+      "liveUrl": "https://www.youtube.com/watch?v=OElpHWuFTpw"
     }
   ],
-  "updatedAt": "2026-12-20T20:55:38.502Z"
+  "updatedAt": "2026-12-20T21:01:00.349Z"
 }
