@@ -3,26 +3,33 @@
     {
       "channelName": "시사의품격",
       "title": "[막후TALK] 그는 가장 어려운 순간에 가장 위대했던 대통령으로 남을 것입니다! [2026.12.20]",
-      "viewers": 1003,
+      "viewers": 977,
       "thumbnail": "https://i.ytimg.com/vi/KlE0JwZPmF4/maxresdefault.jpg?v=6b27e304",
       "liveUrl": "https://www.youtube.com/watch?v=KlE0JwZPmF4"
     },
     {
       "channelName": "고발뉴스TV",
       "title": "하이라이트] 정청래 제명 요청 봇물..외교천재 이재명 대통령 트럼프와 담판",
-      "viewers": 460,
+      "viewers": 478,
       "thumbnail": "https://i.ytimg.com/vi/SfqgDCMUwmE/maxresdefault.jpg?v=6b24e8da",
       "liveUrl": "https://www.youtube.com/watch?v=SfqgDCMUwmE"
+    },
+    {
+      "channelName": "띵굴TV",
+      "title": "[261221] 조희대 ‘전관 특혜’ - 언론의 문제의식은 ‘제로’",
+      "viewers": 33,
+      "thumbnail": "https://i.ytimg.com/vi/RIYOdOAN7KA/maxresdefault.jpg?v=6b283e98",
+      "liveUrl": "https://www.youtube.com/watch?v=RIYOdOAN7KA"
     }
   ],
   "right": [
     {
       "channelName": "전광훈TV02",
       "title": "[LIVE] 나라사랑 새벽 예배 (사랑하시되 끝까지 사랑하시니라!) - 이영한 목사 2026.12.21.",
-      "viewers": 263,
-      "thumbnail": "https://i.ytimg.com/vi/MIHWebhVNZw/maxresdefault.jpg?v=a",
+      "viewers": 253,
+      "thumbnail": "https://i.ytimg.com/vi/MIHWebhVNZw/maxresdefault.jpg?v=b",
       "liveUrl": "https://www.youtube.com/watch?v=MIHWebhVNZw"
     }
   ],
-  "updatedAt": "2026-12-20T20:45:43.574Z"
+  "updatedAt": "2026-12-20T20:50:45.541Z"
 }
