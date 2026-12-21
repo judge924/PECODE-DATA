@@ -3,68 +3,61 @@
     {
       "channelName": "[팟빵] 최욱의 매불쇼",
       "title": "●12월 21일 월요일 [LIVE] - 뉴스(곽수산,김준형,김희교,조용근,주진우,김대호,정필승,이택수),특집(장준영,태미),특집(박상인,김상조,조셉)",
-      "viewers": 68048,
+      "viewers": 69650,
       "thumbnail": "https://i.ytimg.com/vi/5R4tH8swUME/maxresdefault.jpg?v=6b28a228",
       "liveUrl": "https://www.youtube.com/watch?v=5R4tH8swUME"
     },
     {
       "channelName": "김용민TV",
       "title": "[뉴잼스] LIVE🔴 칼 빼든 김민석 \"싫으면 무소속!\"ㅣ정청래·조국 훈수 딱 자르고 최민희 재심까지 원칙대로 정면돌파ㅣ김묘성·신인규·이석현",
-      "viewers": 8522,
+      "viewers": 8558,
       "thumbnail": "https://i.ytimg.com/vi/7vZHE93M7mo/maxresdefault.jpg?v=6b28bd84",
       "liveUrl": "https://www.youtube.com/watch?v=7vZHE93M7mo"
+    },
+    {
+      "channelName": "최한욱TV",
+      "title": "유령당원 정리한다/이재명 대통령, 김민석부터 챙겼다/민주당, 선택적 모병제 추진 등/압도적 까리스마 까왕쇼 79화",
+      "viewers": 624,
+      "thumbnail": "https://i.ytimg.com/vi/mrFifcP41kg/maxresdefault.jpg?v=6b28bab2",
+      "liveUrl": "https://www.youtube.com/watch?v=mrFifcP41kg"
     }
   ],
   "right": [
     {
-      "channelName": "성제준",
-      "title": "[26.12.21] 성제준 윤희석 대변인 출연",
-      "viewers": 6427,
-      "thumbnail": "https://i.ytimg.com/vi/VptSR51QBvw/maxresdefault.jpg?v=6b28b24b",
-      "liveUrl": "https://www.youtube.com/watch?v=VptSR51QBvw"
-    },
-    {
       "channelName": "전광훈TV02",
       "title": "[LIVE] 천만 광화문 국민대회를 위한 특별 생방송!! - 2026.12.21",
-      "viewers": 1087,
+      "viewers": 1128,
       "thumbnail": "https://i.ytimg.com/vi/jUvYtsLZ7PU/sddefault.jpg?v=6b289efc",
       "liveUrl": "https://www.youtube.com/watch?v=jUvYtsLZ7PU"
     },
     {
       "channelName": "정의구현 박완석",
       "title": "현장취재) 장동혁 방금 도착, 김포 전호리 연탄봉사 실시간 중계!!",
-      "viewers": 1008,
+      "viewers": 940,
       "thumbnail": "https://i.ytimg.com/vi/Lf5u7feS9X8/maxresdefault.jpg?v=6b28a835",
       "liveUrl": "https://www.youtube.com/watch?v=Lf5u7feS9X8"
     },
     {
-      "channelName": "[정광용 TV]레지스탕스TV",
-      "title": "[긴급/속보-507] 누구냐? 지시한 자.. 아이유 선결제는 미담? 고려대 간식 후원자는 법률 문제 직면? [정광용TV, 레지스탕스TV]",
-      "viewers": 701,
-      "thumbnail": "https://i.ytimg.com/vi/CkB7fUHVi5E/maxresdefault.jpg?v=6b28bab1",
-      "liveUrl": "https://www.youtube.com/watch?v=CkB7fUHVi5E"
-    },
-    {
       "channelName": "김사랑작가tv",
       "title": "(김포)장동혁 대표 연탄봉사 떴다#청년 레드윙#김사랑작가TV",
-      "viewers": 605,
-      "thumbnail": "https://i.ytimg.com/vi/KWFTKBZ1lNM/maxresdefault.jpg?v=16",
+      "viewers": 571,
+      "thumbnail": "https://i.ytimg.com/vi/KWFTKBZ1lNM/maxresdefault.jpg?v=17",
       "liveUrl": "https://www.youtube.com/watch?v=KWFTKBZ1lNM"
-    },
-    {
-      "channelName": "청년의소리TV",
-      "title": "[LIVE] 추워진 겨울 마음을 녹이는 연탄 봉사! 장동혁 대표 민생 행보, 국민의힘 청년들과 함께",
-      "viewers": 442,
-      "thumbnail": "https://i.ytimg.com/vi/wqt2I7-xGN0/maxresdefault.jpg?v=6b28a650",
-      "liveUrl": "https://www.youtube.com/watch?v=wqt2I7-xGN0"
     },
     {
       "channelName": "망기토TV",
       "title": "[중앙지법 LIVE] 윤석열 대통령 즉각 석방하라, 재판 응원",
-      "viewers": 425,
+      "viewers": 496,
       "thumbnail": "https://i.ytimg.com/vi/ZuVOTjpsSVo/maxresdefault.jpg?v=6b28ba6f",
       "liveUrl": "https://www.youtube.com/watch?v=ZuVOTjpsSVo"
+    },
+    {
+      "channelName": "청년의소리TV",
+      "title": "[LIVE] 추워진 겨울 마음을 녹이는 연탄 봉사! 장동혁 대표 민생 행보, 국민의힘 청년들과 함께",
+      "viewers": 461,
+      "thumbnail": "https://i.ytimg.com/vi/wqt2I7-xGN0/maxresdefault.jpg?v=6b28a650",
+      "liveUrl": "https://www.youtube.com/watch?v=wqt2I7-xGN0"
     }
   ],
-  "updatedAt": "2026-12-21T05:50:45.516Z"
+  "updatedAt": "2026-12-21T05:55:40.598Z"
 }
