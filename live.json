@@ -1,84 +1,84 @@
 {
   "left": [
     {
-      "channelName": "고발뉴스TV",
-      "title": "김민석 강한 민주당 선언..왜 지금?..실패라고? 한미회담 성공인 이유..이상호의 뉴스비평 2026년 12월 21일 1,553회 [ft. 정민철, 정은혜, 허재현, 노승혜]",
-      "viewers": 4778,
-      "thumbnail": "https://i.ytimg.com/vi/E7hwEhuagYs/maxresdefault.jpg?v=6b28d63d",
-      "liveUrl": "https://www.youtube.com/watch?v=E7hwEhuagYs"
-    },
-    {
       "channelName": "1일0식",
       "title": "[속보] 최민희 재심, 관용은 없다!",
-      "viewers": 2997,
+      "viewers": 3193,
       "thumbnail": "https://i.ytimg.com/vi/afm5ZM2qkZU/hqdefault.jpg?v=6b28f163",
       "liveUrl": "https://www.youtube.com/watch?v=afm5ZM2qkZU"
+    },
+    {
+      "channelName": "박시영TV",
+      "title": "[LIVE] 정청래 출연 & 최민희 징계 / 한준호 사퇴 없이 지지율 회복 불가 (ft. 정청래, 박규환, 김영환)",
+      "viewers": 179,
+      "thumbnail": "https://i.ytimg.com/vi/eHlSU8PQKQU/maxresdefault.jpg?v=6b28f256",
+      "liveUrl": "https://www.youtube.com/watch?v=eHlSU8PQKQU"
     }
   ],
   "right": [
     {
       "channelName": "펜앤마이크TV",
       "title": "대법관 일갈에 서영교 깜짝...\"당신들은 직권남용\" | 이재명 모교 중앙대도 일어선다... | 박상용 검사 헌재 앞 1인시위, \"대법원장을 돌려주십시오\" [이것이 뉴스다]",
-      "viewers": 8445,
+      "viewers": 9078,
       "thumbnail": "https://i.ytimg.com/vi/muwZ6FyiBSY/maxresdefault.jpg?v=6b28df1a",
       "liveUrl": "https://www.youtube.com/watch?v=muwZ6FyiBSY"
     },
     {
       "channelName": "박민영TV",
       "title": "[박민영의 뉴스브리핑] 2026.12.21",
-      "viewers": 4567,
+      "viewers": 5456,
       "thumbnail": "https://i.ytimg.com/vi/kTP80QwLDqE/maxresdefault.jpg?v=6b28ef34",
       "liveUrl": "https://www.youtube.com/watch?v=kTP80QwLDqE"
     },
     {
       "channelName": "주진우의 이슈해설",
       "title": "[주진우의 5후 LIVE] 와이프 골프? 멀뚱 외교 이재명",
-      "viewers": 3570,
+      "viewers": 2576,
       "thumbnail": "https://i.ytimg.com/vi/LljFzk7Xw0Y/maxresdefault.jpg?v=6b28d5f8",
       "liveUrl": "https://www.youtube.com/watch?v=LljFzk7Xw0Y"
     },
     {
       "channelName": "BJ톨",
       "title": "장동혁 중대발표! 이재명 끝났다! 영등포역 현장 난리났다.(261221)",
-      "viewers": 2158,
+      "viewers": 2055,
       "thumbnail": "https://i.ytimg.com/vi/lkqYmeneXrg/sddefault.jpg?v=6b288810",
       "liveUrl": "https://www.youtube.com/watch?v=lkqYmeneXrg"
     },
     {
       "channelName": "가로세로연구소",
       "title": "[현장출동] 이재명 모교 '독재 규탄' 학생총회 (중앙대 잔디광장)",
-      "viewers": 1890,
+      "viewers": 2017,
       "thumbnail": "https://i.ytimg.com/vi/2HayU2WWthA/maxresdefault.jpg?v=6b28bb8d",
       "liveUrl": "https://www.youtube.com/watch?v=2HayU2WWthA"
     },
     {
-      "channelName": "김태규TV",
-      "title": "거창군 당협 특강을 마치고 복귀하며 [불쑥 LIVE] 2026.12.21.",
-      "viewers": 738,
-      "thumbnail": "https://i.ytimg.com/vi/Vh5Ol6n2m6I/maxresdefault.jpg?v=6b28f3e3",
-      "liveUrl": "https://www.youtube.com/watch?v=Vh5Ol6n2m6I"
-    },
-    {
       "channelName": "정의구현 박완석",
       "title": "현장취재) 장동혁 방금 영등포역 광장에 도착! '흙탕물' 한동훈 멘붕, 진짜민심 현장에서 확인!!",
-      "viewers": 662,
+      "viewers": 639,
       "thumbnail": "https://i.ytimg.com/vi/aMJBwrComM8/maxresdefault.jpg?v=6b28d4f0",
       "liveUrl": "https://www.youtube.com/watch?v=aMJBwrComM8"
     },
     {
       "channelName": "[정광용 TV]레지스탕스TV",
       "title": "[긴급/중계-509] 중앙대/부산대 학생총회. [정광용TV, 레지스탕스TV]",
-      "viewers": 565,
+      "viewers": 612,
       "thumbnail": "https://i.ytimg.com/vi/tJODgQ4ZS0k/maxresdefault.jpg?v=6b28f115",
       "liveUrl": "https://www.youtube.com/watch?v=tJODgQ4ZS0k"
     },
     {
       "channelName": "망기토TV",
       "title": "[중앙지법 LIVE] 윤석열 대통령 즉각 석방하라, 재판 응원",
-      "viewers": 173,
+      "viewers": 176,
       "thumbnail": "https://i.ytimg.com/vi/ZuVOTjpsSVo/maxresdefault.jpg?v=6b28ba6f",
       "liveUrl": "https://www.youtube.com/watch?v=ZuVOTjpsSVo"
+    },
+    {
+      "channelName": "김사랑작가tv",
+      "title": "(중앙대 학생총회 힘내라)반드시 성사시키자 #조희대 대법원장 탄핵반대 김사랑작가TV",
+      "viewers": 112,
+      "thumbnail": "https://i.ytimg.com/vi/5NNYs_r7h7s/maxresdefault.jpg?v=1",
+      "liveUrl": "https://www.youtube.com/watch?v=5NNYs_r7h7s"
     }
   ],
-  "updatedAt": "2026-12-21T09:45:46.780Z"
+  "updatedAt": "2026-12-21T09:50:44.281Z"
 }
