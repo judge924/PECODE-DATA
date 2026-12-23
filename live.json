@@ -3,35 +3,35 @@
     {
       "channelName": "시사건건",
       "title": "지지율 대폭락! 또 20%대 지지율 나왔다! 모든 질문에 국민들 부정적대답! 조희대 탄핵 때문이라고? 웃기지 마라.",
-      "viewers": 10515,
+      "viewers": 10342,
       "thumbnail": "https://i.ytimg.com/vi/nF35nA4PikA/maxresdefault.jpg?v=6b2b41af",
       "liveUrl": "https://www.youtube.com/watch?v=nF35nA4PikA"
     },
     {
+      "channelName": "[팟빵] 최욱의 매불쇼",
+      "title": "●12월 23일 수요일 [LIVE] - 뉴스(민동기,최강욱,박구용,봉지욱,엑소)",
+      "viewers": 8550,
+      "thumbnail": "https://i.ytimg.com/vi/KHmztvvAspI/maxresdefault.jpg?v=6b2b50ba",
+      "liveUrl": "https://www.youtube.com/watch?v=KHmztvvAspI"
+    },
+    {
       "channelName": "봉지욱의 오프더레코드",
       "title": "[🔥매봉쇼] 이재명 정부에 전면전 선포한 사람들",
-      "viewers": 8095,
+      "viewers": 7781,
       "thumbnail": "https://i.ytimg.com/vi/cMICqyBjlcA/maxresdefault.jpg?v=6b2b3ad8",
       "liveUrl": "https://www.youtube.com/watch?v=cMICqyBjlcA"
     },
     {
       "channelName": "강성범tv",
       "title": "[봐뉴스 LIVE🔴 935회 / 강성필&박영식] ㅋ조희대 쫄? 그날 밤 함께 있던 사람들이 입을 열면?",
-      "viewers": 7870,
+      "viewers": 7655,
       "thumbnail": "https://i.ytimg.com/vi/c_ZNnvGaquQ/maxresdefault.jpg?v=6b2b3d0a",
       "liveUrl": "https://www.youtube.com/watch?v=c_ZNnvGaquQ"
     },
     {
-      "channelName": "[팟빵] 최욱의 매불쇼",
-      "title": "●12월 23일 수요일 [LIVE] - 뉴스(민동기,최강욱,박구용,봉지욱,엑소)",
-      "viewers": 2054,
-      "thumbnail": "https://i.ytimg.com/vi/KHmztvvAspI/maxresdefault.jpg?v=6b2b50ba",
-      "liveUrl": "https://www.youtube.com/watch?v=KHmztvvAspI"
-    },
-    {
       "channelName": "뉴스한땀",
       "title": "[생방송 #투목쇼] 정청래, 조희대 답변서에 강력한 근거 제공? 입을 열면 받아 적는다! #국대토크 #최진봉 #김용민 (26. 12. 23, 11:00~)",
-      "viewers": 878,
+      "viewers": 832,
       "thumbnail": "https://i.ytimg.com/vi/DNuxGw4XChU/maxresdefault.jpg?v=6b2b1463",
       "liveUrl": "https://www.youtube.com/watch?v=DNuxGw4XChU"
     }
@@ -40,38 +40,73 @@
     {
       "channelName": "학소",
       "title": "전남대학교 학생총회에 왔습니다.",
-      "viewers": 1795,
-      "thumbnail": "https://i.ytimg.com/vi/7_MhxgeZjJM/maxresdefault.jpg?v=6b2b5013",
+      "viewers": 1845,
+      "thumbnail": "https://i.ytimg.com/vi/7_MhxgeZjJM/maxresdefault.jpg?v=6b2b5511",
       "liveUrl": "https://www.youtube.com/watch?v=7_MhxgeZjJM"
-    },
-    {
-      "channelName": "뉴스엔진 정답은없다",
-      "title": "[🔴LIVE] 한동훈 오늘 '제명 가처분' 첫 심문…장동혁 법정 출석해 변론",
-      "viewers": 1746,
-      "thumbnail": "https://i.ytimg.com/vi/mzyGjkw-zn8/maxresdefault.jpg?v=6b2b2b3c",
-      "liveUrl": "https://www.youtube.com/watch?v=mzyGjkw-zn8"
     },
     {
       "channelName": "[정광용 TV]레지스탕스TV",
       "title": "[전부/중계-512] 드디어 오늘이 D-DAY? 30+ 대학 공동행동 총궐기, 가두행진, 12개 대학 학생총회. 하루 종일 몽땅 중계. [정광용TV, 레지스탕스TV]",
-      "viewers": 1612,
+      "viewers": 1571,
       "thumbnail": "https://i.ytimg.com/vi/Gg1x8PhQLVE/maxresdefault.jpg?v=6b2b2582",
       "liveUrl": "https://www.youtube.com/watch?v=Gg1x8PhQLVE"
     },
     {
+      "channelName": "뉴스엔진 정답은없다",
+      "title": "[🔴LIVE] 한동훈 오늘 '제명 가처분' 첫 심문…장동혁 법정 출석해 변론",
+      "viewers": 1487,
+      "thumbnail": "https://i.ytimg.com/vi/mzyGjkw-zn8/maxresdefault.jpg?v=6b2b2b3c",
+      "liveUrl": "https://www.youtube.com/watch?v=mzyGjkw-zn8"
+    },
+    {
+      "channelName": "성제준",
+      "title": "[26.12.23] 성제준 출연",
+      "viewers": 580,
+      "thumbnail": "https://i.ytimg.com/vi/CHpNNeldnyE/maxresdefault.jpg?v=6b2b540d",
+      "liveUrl": "https://www.youtube.com/watch?v=CHpNNeldnyE"
+    },
+    {
+      "channelName": "김사랑작가tv",
+      "title": "(남부지법) 장동혁 한동훈 당원게시판 관련 출석및 진술#심문기일# 김사랑작가TV",
+      "viewers": 149,
+      "thumbnail": "https://i.ytimg.com/vi/n2E4uFOAey0/maxresdefault.jpg?v=2",
+      "liveUrl": "https://www.youtube.com/watch?v=n2E4uFOAey0"
+    },
+    {
       "channelName": "국민의힘TV",
       "title": "[Live] 12월 23일 사법독립 수호 무제한 토론 ㅣ 조정훈 국회의원",
-      "viewers": 77,
+      "viewers": 75,
       "thumbnail": "https://i.ytimg.com/vi/yqyjsQAL9zY/maxresdefault.jpg?v=6b2a786e",
       "liveUrl": "https://www.youtube.com/watch?v=yqyjsQAL9zY"
     },
     {
       "channelName": "도련님열사 킬문tv4",
       "title": "#장동혁 배신자 가처분 심사  출석 복당불가 대머리는 지옥으로",
-      "viewers": 41,
+      "viewers": 47,
       "thumbnail": "https://i.ytimg.com/vi/HZY33IYWrtE/maxresdefault.jpg?v=6b2b4904",
       "liveUrl": "https://www.youtube.com/watch?v=HZY33IYWrtE"
+    },
+    {
+      "channelName": "펜앤마이크TV",
+      "title": "[전남대 학생총회] \"부모와 의절할 각오로 나온다\"…전남대 조희대 탄핵 규탄 의결 학생총회",
+      "viewers": 26,
+      "thumbnail": "https://i.ytimg.com/vi/qjFplfq6wTw/maxresdefault.jpg?v=6b2b3ff9",
+      "liveUrl": "https://www.youtube.com/watch?v=qjFplfq6wTw"
+    },
+    {
+      "channelName": "위풍당당이진숙",
+      "title": "[🔴LIVE] 이진숙, 긴급 기자회견ㅣ26.12.23 방통위원장 자동면직(사실상 해임) 헌법소원에 대한 선고 관련",
+      "viewers": 18,
+      "thumbnail": "https://i.ytimg.com/vi/RKUDD2fnWG0/maxresdefault.jpg?v=6b2b493b",
+      "liveUrl": "https://www.youtube.com/watch?v=RKUDD2fnWG0"
+    },
+    {
+      "channelName": "VON뉴스",
+      "title": "5·18 거짓 성역화 시대 불의가 침묵을 강요할 때 진실은 저항이 된다! 한국의 에밀 졸라 김규나 작가 | 이지현 NPK 사무총장 | [VON 인터뷰]",
+      "viewers": 4,
+      "thumbnail": "https://i.ytimg.com/vi/v0_y4yU8Mmk/maxresdefault.jpg?v=6b2b4630",
+      "liveUrl": "https://www.youtube.com/watch?v=v0_y4yU8Mmk"
     }
   ],
-  "updatedAt": "2026-12-23T04:55:45.781Z"
+  "updatedAt": "2026-12-23T05:01:07.618Z"
 }
