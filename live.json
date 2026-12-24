@@ -1,63 +1,63 @@
 {
   "left": [
     {
-      "channelName": "이동형TV",
-      "title": "[저널리즘M] 12/24 생방송",
-      "viewers": 9317,
-      "thumbnail": "https://i.ytimg.com/vi/oIvwELUHWVo/maxresdefault.jpg?v=6b2cf6ae",
-      "liveUrl": "https://www.youtube.com/watch?v=oIvwELUHWVo"
-    },
-    {
       "channelName": "신인규 박영식의 시방쇼",
       "title": "이러나 저러나 정부는 일한다..! 이재명 대통령 \"실질적 경제 개선 중요…효율적 방법 창의적으로 찾아야\"",
-      "viewers": 2979,
+      "viewers": 3426,
       "thumbnail": "https://i.ytimg.com/vi/nikdrxAnK_A/maxresdefault.jpg?v=6b2cf99f",
       "liveUrl": "https://www.youtube.com/watch?v=nikdrxAnK_A"
     },
     {
       "channelName": "고발뉴스TV",
       "title": "모두의AI 세계가 놀라는 이유는?..조희대 탄핵 재판에 청신호..이상호의 뉴스비평 2026년 12월 24일 1,556회 [ft. 박태훈, 정은혜, 정민철, 조은나래]",
-      "viewers": 631,
+      "viewers": 654,
       "thumbnail": "https://i.ytimg.com/vi/2Cz7CMvx2ZQ/maxresdefault.jpg?v=6b2cf4ef",
       "liveUrl": "https://www.youtube.com/watch?v=2Cz7CMvx2ZQ"
+    },
+    {
+      "channelName": "최한욱TV",
+      "title": "헌기야, 정신줄은 못 챙겨도 싸가지는 챙기자!/이재명 대통령, 기득권 저항 주저 않는다/김의겸, 반탄여론이 대통령 책임?/이언주, 현수막 내렸다 등/독썰나이트 959화",
+      "viewers": 395,
+      "thumbnail": "https://i.ytimg.com/vi/tNsImwMPna8/sddefault.jpg?v=6b2d03a6",
+      "liveUrl": "https://www.youtube.com/watch?v=tNsImwMPna8"
     }
   ],
   "right": [
     {
       "channelName": "송국건의 혼술",
       "title": "★尹 “무죄”에 한동훈 기겁! 왜? ★한준호 감싸는 배현진 “수상” ★총궐기 대학생 다음 행동은? ★김민석-김민웅 형제의 “반역”",
-      "viewers": 9816,
+      "viewers": 10059,
       "thumbnail": "https://i.ytimg.com/vi/nQ6dju7NP5M/maxresdefault.jpg?v=6b2cf307",
       "liveUrl": "https://www.youtube.com/watch?v=nQ6dju7NP5M"
     },
     {
       "channelName": "BJ톨",
       "title": "장동혁 기적을 만든다! 국토대장정 공주 천안 50km! 이재명 재판재개. 조희대 탄핵기각.(261224)",
-      "viewers": 2398,
+      "viewers": 2409,
       "thumbnail": "https://i.ytimg.com/vi/l2x55Tj0kC4/sddefault.jpg?v=6b2c3da4",
       "liveUrl": "https://www.youtube.com/watch?v=l2x55Tj0kC4"
     },
     {
       "channelName": "국민의힘TV",
       "title": "[Live] 12월 24일 삼권분립과 민주주의 수호를 위한 청년 행진 : 2부",
-      "viewers": 475,
+      "viewers": 442,
       "thumbnail": "https://i.ytimg.com/vi/Hlr5R3M-9L4/maxresdefault.jpg?v=6b2cfebd",
       "liveUrl": "https://www.youtube.com/watch?v=Hlr5R3M-9L4"
     },
     {
       "channelName": "김사랑작가tv",
       "title": "(공주~천안)  장동혁과 함께하는 청년행진2#삼권분립#민주주의 수호#조희대 탄핵 규탄 김사랑작가TV#전남대#제주대",
-      "viewers": 323,
-      "thumbnail": "https://i.ytimg.com/vi/LOTlH6SL0rM/maxresdefault.jpg?v=76",
+      "viewers": 331,
+      "thumbnail": "https://i.ytimg.com/vi/LOTlH6SL0rM/maxresdefault.jpg?v=77",
       "liveUrl": "https://www.youtube.com/watch?v=LOTlH6SL0rM"
     },
     {
       "channelName": "만사혁통:공구리1호",
       "title": "[12.24] 모여라, 국토대장정🔥",
-      "viewers": 179,
+      "viewers": 174,
       "thumbnail": "https://i.ytimg.com/vi/DEXuDtKYYfg/maxresdefault.jpg?v=6b2c5d4a",
       "liveUrl": "https://www.youtube.com/watch?v=DEXuDtKYYfg"
     }
   ],
-  "updatedAt": "2026-12-24T11:50:48.289Z"
+  "updatedAt": "2026-12-24T11:55:39.633Z"
 }
