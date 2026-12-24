@@ -2,29 +2,29 @@
   "left": [
     {
       "channelName": "이동형TV",
-      "title": "[이동형의 촉] 12/24 생방송",
-      "viewers": 12451,
+      "title": "[저널리즘M] 12/24 생방송",
+      "viewers": 11852,
       "thumbnail": "https://i.ytimg.com/vi/oIvwELUHWVo/maxresdefault.jpg?v=6b2ceba3",
       "liveUrl": "https://www.youtube.com/watch?v=oIvwELUHWVo"
     },
     {
       "channelName": "박시영TV",
       "title": "[LIVE] 진보 폭망, 누구의 책임인가 / 어디서부터 바꿀 것인가? (ft. 김승현, 김대호, 이혜연)",
-      "viewers": 11186,
+      "viewers": 11431,
       "thumbnail": "https://i.ytimg.com/vi/swcERcF2eOU/maxresdefault.jpg?v=6b2ce897",
       "liveUrl": "https://www.youtube.com/watch?v=swcERcF2eOU"
     },
     {
       "channelName": "김어준의 겸손은힘들다 뉴스공장",
       "title": "[주기자라이브] l 혹시 불법 여론조사할 일 있으세요? 대납하시면 무죄입니다 (김예니 / 안정은, 박근하, 하명진, 박정훈) l 2026년 12월 24일 (목)",
-      "viewers": 3756,
+      "viewers": 3672,
       "thumbnail": "https://i.ytimg.com/vi/b8pz3EAFdCo/maxresdefault.jpg?v=6b2ce897",
       "liveUrl": "https://www.youtube.com/watch?v=b8pz3EAFdCo"
     },
     {
       "channelName": "고발뉴스TV",
       "title": "모두의AI 세계가 놀라는 이유는?..조희대 탄핵 재판에 청신호..이상호의 뉴스비평 2026년 12월 24일 1,556회 [ft. 박태훈, 정은혜, 정민철, 조은나래]",
-      "viewers": 150,
+      "viewers": 263,
       "thumbnail": "https://i.ytimg.com/vi/2Cz7CMvx2ZQ/maxresdefault.jpg?v=6b2cf4ef",
       "liveUrl": "https://www.youtube.com/watch?v=2Cz7CMvx2ZQ"
     }
@@ -33,52 +33,52 @@
     {
       "channelName": "박민영TV",
       "title": "[박민영의 뉴스브리핑] 2026.12.24",
-      "viewers": 7656,
+      "viewers": 7247,
       "thumbnail": "https://i.ytimg.com/vi/p55dEjYbl-U/maxresdefault.jpg?v=6b2cdeb1",
       "liveUrl": "https://www.youtube.com/watch?v=p55dEjYbl-U"
     },
     {
       "channelName": "가로세로연구소",
       "title": "[성탄특집] 내로남불 좌이유리 (아이유, 소녀시대 유리)",
-      "viewers": 3719,
+      "viewers": 4022,
       "thumbnail": "https://i.ytimg.com/vi/_6L8hfwDK9c/maxresdefault.jpg?v=6b2ccc22",
       "liveUrl": "https://www.youtube.com/watch?v=_6L8hfwDK9c"
     },
     {
       "channelName": "BJ톨",
       "title": "장동혁 기적을 만든다! 국토대장정 공주 천안 50km! 이재명 재판재개. 조희대 탄핵기각.(261224)",
-      "viewers": 1766,
+      "viewers": 2012,
       "thumbnail": "https://i.ytimg.com/vi/l2x55Tj0kC4/sddefault.jpg?v=6b2c3da4",
       "liveUrl": "https://www.youtube.com/watch?v=l2x55Tj0kC4"
     },
     {
       "channelName": "국민의힘TV",
       "title": "[Live] 12월 24일 삼권분립과 민주주의 수호를 위한 청년 행진 : 1부 (공주시 산성시장 출발)",
-      "viewers": 518,
+      "viewers": 341,
       "thumbnail": "https://i.ytimg.com/vi/MMmr0VB0-KE/maxresdefault.jpg?v=6b2bba98",
       "liveUrl": "https://www.youtube.com/watch?v=MMmr0VB0-KE"
     },
     {
       "channelName": "김사랑작가tv",
       "title": "(공주~천안)  장동혁과 함께하는 청년행진2#삼권분립#민주주의 수호#조희대 탄핵 규탄 김사랑작가TV#전남대#제주대",
-      "viewers": 221,
-      "thumbnail": "https://i.ytimg.com/vi/LOTlH6SL0rM/maxresdefault.jpg?v=67",
+      "viewers": 235,
+      "thumbnail": "https://i.ytimg.com/vi/LOTlH6SL0rM/maxresdefault.jpg?v=68",
       "liveUrl": "https://www.youtube.com/watch?v=LOTlH6SL0rM"
     },
     {
       "channelName": "서울미디어",
       "title": "[🔴김혜인 앵커의 시사 분석!] 서울미디어 50만 기념, 학생총회 개최 방송! 대학생 총궐기, 사실은 쁘락치가 있었다? 파묘 방송!!",
-      "viewers": 150,
+      "viewers": 185,
       "thumbnail": "https://i.ytimg.com/vi/R9e7M-oahPk/maxresdefault.jpg?v=6b2ce59b",
       "liveUrl": "https://www.youtube.com/watch?v=R9e7M-oahPk"
     },
     {
       "channelName": "만사혁통:공구리1호",
       "title": "[12.24] 모여라, 국토대장정🔥",
-      "viewers": 140,
+      "viewers": 139,
       "thumbnail": "https://i.ytimg.com/vi/DEXuDtKYYfg/maxresdefault.jpg?v=6b2c5d4a",
       "liveUrl": "https://www.youtube.com/watch?v=DEXuDtKYYfg"
     }
   ],
-  "updatedAt": "2026-12-24T10:35:43.756Z"
+  "updatedAt": "2026-12-24T10:40:48.224Z"
 }
