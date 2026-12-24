@@ -1,56 +1,48 @@
 {
-  "left": [
-    {
-      "channelName": "고발뉴스TV",
-      "title": "조희대 탄핵 재판에 청신호..모두의AI 세계가 놀라는 이유는?..이상호의 뉴스비평 2026년 12월 24일 1,556회 [ft. 박태훈, 정은혜, 정민철, 조은나래]",
-      "viewers": 4151,
-      "thumbnail": "https://i.ytimg.com/vi/dpxEnBuvMDk/maxresdefault.jpg?v=6b2cc95d",
-      "liveUrl": "https://www.youtube.com/watch?v=dpxEnBuvMDk"
-    }
-  ],
+  "left": [],
   "right": [
-    {
-      "channelName": "펜앤마이크TV",
-      "title": "미쳤다! 대학가 짓밟는 막가파 정권 | 조희대 다음? 이재명, 중앙은행 공격 | 초비상! 주한미군 철수 속도내나? [이것이 뉴스다]",
-      "viewers": 6068,
-      "thumbnail": "https://i.ytimg.com/vi/cSXDAqSVY5A/maxresdefault.jpg?v=6b2cdaff",
-      "liveUrl": "https://www.youtube.com/watch?v=cSXDAqSVY5A"
-    },
     {
       "channelName": "박민영TV",
       "title": "[박민영의 뉴스브리핑] 2026.12.24",
-      "viewers": 5977,
+      "viewers": 6933,
       "thumbnail": "https://i.ytimg.com/vi/p55dEjYbl-U/maxresdefault.jpg?v=6b2cdeb1",
       "liveUrl": "https://www.youtube.com/watch?v=p55dEjYbl-U"
     },
     {
+      "channelName": "펜앤마이크TV",
+      "title": "미쳤다! 대학가 짓밟는 막가파 정권 | 조희대 다음? 이재명, 중앙은행 공격 | 초비상! 주한미군 철수 속도내나? [이것이 뉴스다]",
+      "viewers": 5342,
+      "thumbnail": "https://i.ytimg.com/vi/cSXDAqSVY5A/maxresdefault.jpg?v=6b2cdaff",
+      "liveUrl": "https://www.youtube.com/watch?v=cSXDAqSVY5A"
+    },
+    {
       "channelName": "BJ톨",
       "title": "장동혁 기적을 만든다! 국토대장정 공주 천안 50km! 이재명 재판재개. 조희대 탄핵기각.(261224)",
-      "viewers": 1688,
+      "viewers": 1793,
       "thumbnail": "https://i.ytimg.com/vi/l2x55Tj0kC4/sddefault.jpg?v=6b2c3da4",
       "liveUrl": "https://www.youtube.com/watch?v=l2x55Tj0kC4"
     },
     {
       "channelName": "국민의힘TV",
       "title": "[Live] 12월 24일 삼권분립과 민주주의 수호를 위한 청년 행진 : 1부 (공주시 산성시장 출발)",
-      "viewers": 457,
+      "viewers": 408,
       "thumbnail": "https://i.ytimg.com/vi/MMmr0VB0-KE/maxresdefault.jpg?v=6b2bba98",
       "liveUrl": "https://www.youtube.com/watch?v=MMmr0VB0-KE"
     },
     {
       "channelName": "김사랑작가tv",
       "title": "(공주~천안)  장동혁과 함께하는 청년행진2#삼권분립#민주주의 수호#조희대 탄핵 규탄 김사랑작가TV#전남대#제주대",
-      "viewers": 286,
-      "thumbnail": "https://i.ytimg.com/vi/LOTlH6SL0rM/maxresdefault.jpg?v=5d",
+      "viewers": 323,
+      "thumbnail": "https://i.ytimg.com/vi/LOTlH6SL0rM/maxresdefault.jpg?v=5e",
       "liveUrl": "https://www.youtube.com/watch?v=LOTlH6SL0rM"
     },
     {
       "channelName": "만사혁통:공구리1호",
       "title": "[12.24] 모여라, 국토대장정🔥",
-      "viewers": 131,
+      "viewers": 152,
       "thumbnail": "https://i.ytimg.com/vi/DEXuDtKYYfg/maxresdefault.jpg?v=6b2c5d4a",
       "liveUrl": "https://www.youtube.com/watch?v=DEXuDtKYYfg"
     }
   ],
-  "updatedAt": "2026-12-24T09:45:47.256Z"
+  "updatedAt": "2026-12-24T09:50:46.030Z"
 }
