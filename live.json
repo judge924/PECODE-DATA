@@ -1,34 +1,49 @@
 {
-  "left": [],
+  "left": [
+    {
+      "channelName": "최한욱TV",
+      "title": "조희대 탄핵, 인용된다/이재명 대통령, 국민께 성과로 보답/한국은행의 무리수, 판 뒤집힌다 등/압도적 까리스마 까왕쇼 81화",
+      "viewers": 1167,
+      "thumbnail": "https://i.ytimg.com/vi/bnopbbcboNo/maxresdefault.jpg?v=6b2dffcd",
+      "liveUrl": "https://www.youtube.com/watch?v=bnopbbcboNo"
+    }
+  ],
   "right": [
     {
       "channelName": "BJ톨",
       "title": "기적의 사나이 장동혁. 국도대장정 천안 평택! 이재명 재판재개 여론 급등.(261225)",
-      "viewers": 2927,
+      "viewers": 3125,
       "thumbnail": "https://i.ytimg.com/vi/gjGBJV8351M/sddefault.jpg?v=6b2d8873",
       "liveUrl": "https://www.youtube.com/watch?v=gjGBJV8351M"
     },
     {
       "channelName": "망기토TV",
       "title": "[LIVE] 민주당 독재, 탄핵반대 국토대장정",
-      "viewers": 1862,
+      "viewers": 1993,
       "thumbnail": "https://i.ytimg.com/vi/GTzLUGo7fMI/maxresdefault.jpg?v=6b2ded05",
       "liveUrl": "https://www.youtube.com/watch?v=GTzLUGo7fMI"
     },
     {
       "channelName": "국민의힘TV",
       "title": "[Live] 12월 25일 삼권분립과 민주주의 수호를 위한 청년 행진 (천안역 출발)",
-      "viewers": 1142,
+      "viewers": 1155,
       "thumbnail": "https://i.ytimg.com/vi/P2GlSjTCaso/maxresdefault.jpg?v=6b2de70d",
       "liveUrl": "https://www.youtube.com/watch?v=P2GlSjTCaso"
     },
     {
       "channelName": "김사랑작가tv",
       "title": "(천안~평택#진위역)  장동혁과 함께하는 청년행진#삼권분립#민주주의 수호#조희대 탄핵 규탄 김사랑작가TV#전남대#제주대#한국은행#노조",
-      "viewers": 494,
-      "thumbnail": "https://i.ytimg.com/vi/X7upOc_Z1pc/maxresdefault.jpg?v=18",
+      "viewers": 433,
+      "thumbnail": "https://i.ytimg.com/vi/X7upOc_Z1pc/maxresdefault.jpg?v=19",
       "liveUrl": "https://www.youtube.com/watch?v=X7upOc_Z1pc"
+    },
+    {
+      "channelName": "김태규TV",
+      "title": "🎄 [LIVE] 김태규TV 크리스마스 깜짝 라이브",
+      "viewers": 30,
+      "thumbnail": "https://i.ytimg.com/vi/cxSQSg6GkFI/maxresdefault.jpg?v=6b2e02f9",
+      "liveUrl": "https://www.youtube.com/watch?v=cxSQSg6GkFI"
     }
   ],
-  "updatedAt": "2026-12-25T05:55:39.404Z"
+  "updatedAt": "2026-12-25T06:00:56.640Z"
 }
