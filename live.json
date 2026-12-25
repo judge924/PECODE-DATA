@@ -3,47 +3,54 @@
     {
       "channelName": "시사타파TV",
       "title": "[LIVE] 2026 시사타파 송년의밤(후원의밤) | 한 해를 버틴 우리",
-      "viewers": 10745,
+      "viewers": 10712,
       "thumbnail": "https://i.ytimg.com/vi/hDS4wL_MuKY/maxresdefault.jpg?v=6b2e2543",
       "liveUrl": "https://www.youtube.com/watch?v=hDS4wL_MuKY"
     },
     {
       "channelName": "고발뉴스TV",
       "title": "하이라이트] 공공기관 이전에 여론 급반전..헌재 돌직구 조희대 캠프 망했다",
-      "viewers": 1937,
+      "viewers": 2037,
       "thumbnail": "https://i.ytimg.com/vi/ih_nxUcB2xM/maxresdefault.jpg?v=6b2e1230",
       "liveUrl": "https://www.youtube.com/watch?v=ih_nxUcB2xM"
+    },
+    {
+      "channelName": "김어준의 겸손은힘들다 뉴스공장",
+      "title": "[주기자라이브] l [크리스마스 특집] 산타 진우와 루돌프 예니가 스님들과 함께하는 크리스마스 (수안스님, 탄명스님, 김예니) l 2026년 12월 25일 (금)",
+      "viewers": 1036,
+      "thumbnail": "https://i.ytimg.com/vi/sYWuu5RdrsY/maxresdefault.jpg?v=6b2e3a20",
+      "liveUrl": "https://www.youtube.com/watch?v=sYWuu5RdrsY"
     }
   ],
   "right": [
     {
       "channelName": "박민영TV",
       "title": "[박민영의 뉴스브리핑] 2026.12.25",
-      "viewers": 6653,
+      "viewers": 6817,
       "thumbnail": "https://i.ytimg.com/vi/5mXCYVGxGmY/maxresdefault.jpg?v=6b2e34f0",
       "liveUrl": "https://www.youtube.com/watch?v=5mXCYVGxGmY"
     },
     {
+      "channelName": "GROUND C 그라운드씨",
+      "title": "[LIVE] 실성한 좌파들 연쇄 자폭!ㅣ망언 릴레이 \"파시즘\" \"버릇 없다\" \"멍청\"ㅣ민주당, 이재명 제거 시작ㅣ청소년들도 총궐기!ㅣ호남서 李 재판 재개 폭등!ㅣ윤 대통령 무죄",
+      "viewers": 1527,
+      "thumbnail": "https://i.ytimg.com/vi/TuBnuLLhuto/maxresdefault.jpg?v=6b2e305a",
+      "liveUrl": "https://www.youtube.com/watch?v=TuBnuLLhuto"
+    },
+    {
       "channelName": "망기토TV",
       "title": "[LIVE] 민주당 독재, 탄핵반대 국토대장정",
-      "viewers": 889,
+      "viewers": 703,
       "thumbnail": "https://i.ytimg.com/vi/GTzLUGo7fMI/maxresdefault.jpg?v=6b2ded05",
       "liveUrl": "https://www.youtube.com/watch?v=GTzLUGo7fMI"
     },
     {
       "channelName": "청년의소리TV",
       "title": "[LIVE] 크리스마스에도 여전히 이재명 재판재개!",
-      "viewers": 274,
+      "viewers": 289,
       "thumbnail": "https://i.ytimg.com/vi/iVw7UOZPUXM/maxresdefault.jpg?v=6b2e1230",
       "liveUrl": "https://www.youtube.com/watch?v=iVw7UOZPUXM"
-    },
-    {
-      "channelName": "전광훈TV02",
-      "title": "[신학자토크] 요한복음에 나타난 예수그리스도(21장) 삶의 현장에 함께 하시는 예수  2026.12.25",
-      "viewers": 195,
-      "thumbnail": "https://i.ytimg.com/vi/ZTSCy3cOIFE/maxresdefault.jpg?v=1b",
-      "liveUrl": "https://www.youtube.com/watch?v=ZTSCy3cOIFE"
     }
   ],
-  "updatedAt": "2026-12-25T09:55:38.841Z"
+  "updatedAt": "2026-12-25T10:01:00.108Z"
 }
