@@ -3,14 +3,14 @@
     {
       "channelName": "고발뉴스TV",
       "title": "하이라이트] 공공기관 이전에 여론 급반전..헌재 돌직구 조희대 캠프 망했다",
-      "viewers": 658,
+      "viewers": 593,
       "thumbnail": "https://i.ytimg.com/vi/ih_nxUcB2xM/maxresdefault.jpg?v=6b2e1230",
       "liveUrl": "https://www.youtube.com/watch?v=ih_nxUcB2xM"
     },
     {
       "channelName": "뉴스토마토",
       "title": "🔴[LIVE] 이 대통령에게 책임 떠미는 강경파! 하지만 여론은 달랐다? 민주당의 진짜 문제 (김종욱 성치훈 박창환 이지혜) #뉴스토마토 #끝장뉴스 #이재명 (1226_토)",
-      "viewers": 400,
+      "viewers": 325,
       "thumbnail": "https://i.ytimg.com/vi/HohmO8gZGEg/maxresdefault.jpg?v=6b2f7006",
       "liveUrl": "https://www.youtube.com/watch?v=HohmO8gZGEg"
     }
@@ -19,52 +19,59 @@
     {
       "channelName": "BJ톨",
       "title": "장동혁 경기도 뒤집었다! 국토대장정 진위 수원 출격 난리났다.(261226)",
-      "viewers": 3245,
+      "viewers": 3401,
       "thumbnail": "https://i.ytimg.com/vi/ygBt-U1VjAM/sddefault.jpg?v=6b2ee038",
       "liveUrl": "https://www.youtube.com/watch?v=ygBt-U1VjAM"
     },
     {
       "channelName": "[정광용 TV]레지스탕스TV",
       "title": "[긴급/중계-519] 체감온도 영하 20도.. 오늘도 계속되는 학생총회. 대구경북과학기술원(DGIST/동국대학교. [정광용TV, 레지스탕스TV]",
-      "viewers": 1363,
+      "viewers": 1474,
       "thumbnail": "https://i.ytimg.com/vi/hfK6uAnVpYI/maxresdefault.jpg?v=6b2f84f5",
       "liveUrl": "https://www.youtube.com/watch?v=hfK6uAnVpYI"
     },
     {
       "channelName": "1waynews 한길뉴스",
       "title": "[LIVE] 전한길의 탄핵실록 서울 북콘서트 I 18시 I 서울 은평제일교회",
-      "viewers": 1160,
+      "viewers": 1154,
       "thumbnail": "https://i.ytimg.com/vi/8H4ykVjy_ok/maxresdefault.jpg?v=6b2f836a",
       "liveUrl": "https://www.youtube.com/watch?v=8H4ykVjy_ok"
     },
     {
-      "channelName": "청년의소리TV",
-      "title": "[LIVE] 강추위에도 이재명 재판 재개를 위한 염원",
-      "viewers": 452,
-      "thumbnail": "https://i.ytimg.com/vi/-jBKuXwoCDs/maxresdefault.jpg?v=6b2f80c5",
-      "liveUrl": "https://www.youtube.com/watch?v=-jBKuXwoCDs"
-    },
-    {
       "channelName": "망기토TV",
       "title": "[헌법수호 LIVE] 이재명 민주당 독재, 삼권분립 수호 대행진",
-      "viewers": 399,
+      "viewers": 404,
       "thumbnail": "https://i.ytimg.com/vi/o1zhJIEPvzE/maxresdefault.jpg?v=6b2f3cd2",
       "liveUrl": "https://www.youtube.com/watch?v=o1zhJIEPvzE"
     },
     {
+      "channelName": "청년의소리TV",
+      "title": "[LIVE] 강추위에도 이재명 재판 재개를 위한 염원",
+      "viewers": 381,
+      "thumbnail": "https://i.ytimg.com/vi/-jBKuXwoCDs/maxresdefault.jpg?v=6b2f80c5",
+      "liveUrl": "https://www.youtube.com/watch?v=-jBKuXwoCDs"
+    },
+    {
       "channelName": "김사랑작가tv",
       "title": "(오산~수원)장동혁 대표와 청년들이 함께하는 삼권분립과 민주주의 수호를 도보행진#공공기관 이전#한국은행#노조#이재명",
-      "viewers": 373,
-      "thumbnail": "https://i.ytimg.com/vi/7VOfSfbkj28/maxresdefault.jpg?v=7a",
+      "viewers": 374,
+      "thumbnail": "https://i.ytimg.com/vi/7VOfSfbkj28/maxresdefault.jpg?v=7b",
       "liveUrl": "https://www.youtube.com/watch?v=7VOfSfbkj28"
     },
     {
       "channelName": "만사혁통:공구리1호",
       "title": "[12.26] 평택~수원 : 청년행진",
-      "viewers": 183,
+      "viewers": 168,
       "thumbnail": "https://i.ytimg.com/vi/Cg_6nE78UuY/maxresdefault.jpg?v=6b2efd93",
       "liveUrl": "https://www.youtube.com/watch?v=Cg_6nE78UuY"
+    },
+    {
+      "channelName": "한길록 Hangilog",
+      "title": "전한길 탄핵실록 제3차 북콘서트 I 서울 은평제일교회",
+      "viewers": 95,
+      "thumbnail": "https://i.ytimg.com/vi/c617FcLqvdQ/maxresdefault.jpg?v=1",
+      "liveUrl": "https://www.youtube.com/watch?v=c617FcLqvdQ"
     }
   ],
-  "updatedAt": "2026-12-26T09:50:48.508Z"
+  "updatedAt": "2026-12-26T09:55:42.527Z"
 }
