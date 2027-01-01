@@ -3,61 +3,54 @@
     {
       "channelName": "이동형TV",
       "title": "[측면승부Ⅰ] 01/01 생방송 2027년 새해 복 많이 받으세요~",
-      "viewers": 3828,
+      "viewers": 4297,
       "thumbnail": "https://i.ytimg.com/vi/40UuzVEkmeM/maxresdefault.jpg?v=6b371ddd",
       "liveUrl": "https://www.youtube.com/watch?v=40UuzVEkmeM"
     },
     {
       "channelName": "김두일tv",
       "title": "정규방송 489회: 2027년 정미년 첫 방송 - \"일두법사가 여러분의 소원을 읽어(들어) 드립니다.\"",
-      "viewers": 1934,
+      "viewers": 1960,
       "thumbnail": "https://i.ytimg.com/vi/dFpzv2RZ3WU/maxresdefault.jpg?v=6b36fb96",
       "liveUrl": "https://www.youtube.com/watch?v=dFpzv2RZ3WU"
-    },
-    {
-      "channelName": "대안뉴스",
-      "title": "혼인지원금부터 월세 공제까지! 모르면 손해 보는 2027년 달라지는 정책들 [대안뉴스]",
-      "viewers": 876,
-      "thumbnail": "https://i.ytimg.com/vi/tjCQHSrGZlk/maxresdefault.jpg?v=6b36f633",
-      "liveUrl": "https://www.youtube.com/watch?v=tjCQHSrGZlk"
     }
   ],
   "right": [
     {
       "channelName": "멸콩TV",
       "title": "[여의도 검문소] 1부:유동규&박상규 2부:강대규&강전애",
-      "viewers": 5154,
+      "viewers": 5061,
       "thumbnail": "https://i.ytimg.com/vi/CgMLqPT4Pz8/maxresdefault.jpg?v=6b370b16",
       "liveUrl": "https://www.youtube.com/watch?v=CgMLqPT4Pz8"
     },
     {
       "channelName": "BJ톨",
       "title": "장동혁 새해 첫날 부터 봉사활동! 국민을 위한 진정한 리더.(270101)",
-      "viewers": 2462,
+      "viewers": 2667,
       "thumbnail": "https://i.ytimg.com/vi/WBltyQ5oXqk/sddefault.jpg?v=6b36deb6",
       "liveUrl": "https://www.youtube.com/watch?v=WBltyQ5oXqk"
     },
     {
       "channelName": "김사랑작가tv",
       "title": "(남양주) 장동혁 대표 새해맞이 떡국 나눔 배식 봉사#국힘#조광한#평내호평 무료급식소",
-      "viewers": 583,
-      "thumbnail": "https://i.ytimg.com/vi/FyGnPgcoKbM/maxresdefault.jpg?v=14",
+      "viewers": 643,
+      "thumbnail": "https://i.ytimg.com/vi/FyGnPgcoKbM/maxresdefault.jpg?v=15",
       "liveUrl": "https://www.youtube.com/watch?v=FyGnPgcoKbM"
-    },
-    {
-      "channelName": "도련님열사 킬문tv4",
-      "title": "#장동혁 당대표 새해 첫날#호평 무료급식 봉사",
-      "viewers": 61,
-      "thumbnail": "https://i.ytimg.com/vi/EwsF5LRv81s/maxresdefault.jpg?v=6b36f384",
-      "liveUrl": "https://www.youtube.com/watch?v=EwsF5LRv81s"
     },
     {
       "channelName": "뉴스엔진 정답은없다",
       "title": "[신년🔴특집] 우리가 기억하는 2026년 한동훈!",
-      "viewers": 40,
+      "viewers": 95,
       "thumbnail": "https://i.ytimg.com/vi/x_36a1RkAaQ/maxresdefault.jpg?v=6b364364",
       "liveUrl": "https://www.youtube.com/watch?v=x_36a1RkAaQ"
+    },
+    {
+      "channelName": "도련님열사 킬문tv4",
+      "title": "#장동혁 당대표 새해 첫날#호평 무료급식 봉사",
+      "viewers": 50,
+      "thumbnail": "https://i.ytimg.com/vi/EwsF5LRv81s/maxresdefault.jpg?v=6b36f384",
+      "liveUrl": "https://www.youtube.com/watch?v=EwsF5LRv81s"
     }
   ],
-  "updatedAt": "2027-01-01T03:50:41.110Z"
+  "updatedAt": "2027-01-01T03:55:37.560Z"
 }
