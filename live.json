@@ -3,61 +3,54 @@
     {
       "channelName": "이동형TV",
       "title": "[측면승부Ⅰ] 01/01 생방송 2027년 새해 복 많이 받으세요~",
-      "viewers": 6171,
+      "viewers": 6277,
       "thumbnail": "https://i.ytimg.com/vi/40UuzVEkmeM/maxresdefault.jpg?v=6b371ddd",
       "liveUrl": "https://www.youtube.com/watch?v=40UuzVEkmeM"
     },
     {
       "channelName": "시사건건",
       "title": "이화영 부인 \"왜 이재명 정권에서도 우리 남편은 차디찬 감옥에 있는가\" 검찰의 회유에서 이재명을 지켰지만 그 댓가는...",
-      "viewers": 5370,
+      "viewers": 5579,
       "thumbnail": "https://i.ytimg.com/vi/1XXfTbS-HtE/maxresdefault.jpg?v=6b37222a",
       "liveUrl": "https://www.youtube.com/watch?v=1XXfTbS-HtE"
-    },
-    {
-      "channelName": "김두일tv",
-      "title": "정규방송 489회: 2027년 정미년 첫 방송 - \"일두법사가 여러분의 소원을 읽어(들어) 드립니다.\"",
-      "viewers": 1435,
-      "thumbnail": "https://i.ytimg.com/vi/dFpzv2RZ3WU/maxresdefault.jpg?v=6b36fb96",
-      "liveUrl": "https://www.youtube.com/watch?v=dFpzv2RZ3WU"
     }
   ],
   "right": [
     {
-      "channelName": "멸콩TV",
-      "title": "[여의도 검문소] 1부:유동규&박상규 2부:강대규&강전애",
-      "viewers": 3991,
-      "thumbnail": "https://i.ytimg.com/vi/CgMLqPT4Pz8/maxresdefault.jpg?v=6b370b16",
-      "liveUrl": "https://www.youtube.com/watch?v=CgMLqPT4Pz8"
-    },
-    {
       "channelName": "홍철기TV",
       "title": "새해 맞이 방송! 이재명 끝났다! 올해 안에 끌어내린다! 김민석도 정신나간듯?!",
-      "viewers": 578,
+      "viewers": 595,
       "thumbnail": "https://i.ytimg.com/vi/mPt-CmifNwI/maxresdefault.jpg?v=6b371c98",
       "liveUrl": "https://www.youtube.com/watch?v=mPt-CmifNwI"
     },
     {
       "channelName": "뉴스엔진 정답은없다",
       "title": "[신년🔴특집] 우리가 기억하는 2026년 한동훈!",
-      "viewers": 385,
+      "viewers": 410,
       "thumbnail": "https://i.ytimg.com/vi/x_36a1RkAaQ/maxresdefault.jpg?v=6b364364",
       "liveUrl": "https://www.youtube.com/watch?v=x_36a1RkAaQ"
     },
     {
       "channelName": "대안연대",
       "title": "[신년특집 최수용의 비밀공작소] 2027년 대한민국의 과제! 선거 의혹 규명부터 한반도 안보까지",
-      "viewers": 182,
+      "viewers": 193,
       "thumbnail": "https://i.ytimg.com/vi/9LS_YwIdLc4/maxresdefault.jpg?v=6b333b2e",
       "liveUrl": "https://www.youtube.com/watch?v=9LS_YwIdLc4"
     },
     {
       "channelName": "도련님열사 킬문tv4",
       "title": "#장동혁 당대표 새해 첫날#호평 무료급식 봉사",
-      "viewers": 35,
+      "viewers": 55,
       "thumbnail": "https://i.ytimg.com/vi/EwsF5LRv81s/maxresdefault.jpg?v=6b36f384",
       "liveUrl": "https://www.youtube.com/watch?v=EwsF5LRv81s"
+    },
+    {
+      "channelName": "전광훈TV02",
+      "title": "[특별 LIVE] 2027 신년 축복 대성회 (4_오후) - 2027.1.1.",
+      "viewers": 2,
+      "thumbnail": "https://i.ytimg.com/vi/ifYiF5tfno8/maxresdefault.jpg",
+      "liveUrl": "https://www.youtube.com/watch?v=ifYiF5tfno8"
     }
   ],
-  "updatedAt": "2027-01-01T04:30:55.116Z"
+  "updatedAt": "2027-01-01T04:35:34.780Z"
 }
