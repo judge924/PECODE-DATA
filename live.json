@@ -3,14 +3,14 @@
     {
       "channelName": "김두일tv",
       "title": "토요 라이브 272회: 김작가에게 무엇이든 물어보세요",
-      "viewers": 2199,
+      "viewers": 2147,
       "thumbnail": "https://i.ytimg.com/vi/n2dDnr2oykg/maxresdefault.jpg?v=6b38545d",
       "liveUrl": "https://www.youtube.com/watch?v=n2dDnr2oykg"
     },
     {
       "channelName": "고발뉴스TV",
       "title": "하이라이트] 김어준의 뉴스공장 청와대 출입 정지 위기..왜?..돌멩이 대결집..지지율 반등",
-      "viewers": 320,
+      "viewers": 313,
       "thumbnail": "https://i.ytimg.com/vi/wWk9-8-sIi4/maxresdefault.jpg?v=6b3754fd",
       "liveUrl": "https://www.youtube.com/watch?v=wWk9-8-sIi4"
     }
@@ -19,17 +19,24 @@
     {
       "channelName": "전광훈TV02",
       "title": "[광화문 현장 LIVE] 2027 1.2 국민대회, \"이재명은 하야하라!!\" - 2027.1.2.",
-      "viewers": 2987,
+      "viewers": 2829,
       "thumbnail": "https://i.ytimg.com/vi/6h6Azkoh4yA/maxresdefault.jpg?v=6b37d7a1",
       "liveUrl": "https://www.youtube.com/watch?v=6h6Azkoh4yA"
     },
     {
       "channelName": "청년의소리TV",
       "title": "[LIVE] 새해 첫 주말집회! 새해 소망은 역시 이재명 재판재개!",
-      "viewers": 282,
+      "viewers": 314,
       "thumbnail": "https://i.ytimg.com/vi/2V46yDJURX0/maxresdefault.jpg?v=6b387ead",
       "liveUrl": "https://www.youtube.com/watch?v=2V46yDJURX0"
+    },
+    {
+      "channelName": "자유대한호국단",
+      "title": "[실시간] 14차 이재명 재판 재개하라!_강남역_20270102_자유대한호국단",
+      "viewers": 1,
+      "thumbnail": "https://i.ytimg.com/vi/gJ0jHLHmLA8/maxresdefault.jpg",
+      "liveUrl": "https://www.youtube.com/watch?v=gJ0jHLHmLA8"
     }
   ],
-  "updatedAt": "2027-01-02T04:55:39.015Z"
+  "updatedAt": "2027-01-02T05:00:56.089Z"
 }
