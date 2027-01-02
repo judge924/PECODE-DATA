@@ -1,5 +1,7 @@
 {
-  "today": [
+  "today": [],
+  "upcoming": [],
+  "past": [
     {
       "scheduleId": "SCH_20270101_0830_2027년신년행사ndash현충원참배",
       "date": "2027-01-01",
@@ -7,10 +9,7 @@
       "title": "2027년 신년 행사 &ndash; 현충원 참배",
       "location": "",
       "rawContent": "2027년 신년 행사 &ndash; 현충원 참배"
-    }
-  ],
-  "upcoming": [],
-  "past": [
+    },
     {
       "scheduleId": "SCH_20261231_0000_국회본회의",
       "date": "2026-12-31",
@@ -476,5 +475,5 @@
       "rawContent": "2027년 예산안 토론회 격려사  / 의원회관 제1소회의실"
     }
   ],
-  "updatedAt": "2027-01-01T17:48:02.982Z"
+  "updatedAt": "2027-01-02T00:30:46.832Z"
 }
